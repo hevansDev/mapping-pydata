@@ -57,7 +57,7 @@ MY_GROUPS = {
     "https://www.meetup.com/pydata-southampton":       ("unvisited", None,          None),  # talk on 2026-11-17 did not happen
     # "https://www.meetup.com/pydata-surrey":            ("unvisited", None,          None),
     # "https://www.meetup.com/pydata-kent":              ("unvisited", None,          None),
-    # "https://www.meetup.com/pydata-edinburgh":         ("unvisited", None,          None),
+    "https://www.meetup.com/pydata-edinburgh":         ("unvisited", None,          None),
 }
 
 STADIA_API_KEY = os.environ.get("STADIA_API_KEY", "your-key-here")
