@@ -1512,6 +1512,26 @@
       "lat": 12.11,
       "lon": -86.25,
       "display_name": "Managua, 10000, Nicaragua"
+    },
+    "Phoenix": {
+      "lat": 33.4484367,
+      "lon": -112.074141,
+      "display_name": "Phoenix, Maricopa County, Arizona, United States"
+    },
+    "Cali": {
+      "lat": 3.4108435,
+      "lon": -76.5812127,
+      "display_name": "Cali, Sur, Valle del Cauca, RAP Pac\u00edfico, Colombia"
+    },
+    "Matola": {
+      "lat": -25.966917,
+      "lon": 32.466956,
+      "display_name": "Matola, Maputo, Zona Sul, Mo\u00e7ambique"
+    },
+    "Perth": {
+      "lat": -31.9558967,
+      "lon": 115.8605784,
+      "display_name": "Perth, Western Australia, 6000, Australia"
     }
   }
 }
