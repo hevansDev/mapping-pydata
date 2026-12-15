@@ -2,6 +2,7 @@
 import asyncio
 import json
 import math
+import re
 from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
@@ -80,6 +81,14 @@ def sanitise_dataframe(df):
             df[col] = df[col].apply(lambda x: sanitise_int(x))
             df[col] = pd.array(df[col], dtype=pd.Int64Dtype())
     return df
+
+
+def is_pro_flag(value):
+    """True only for a real True. Blank cells in the CSV load as NaN, which is
+    truthy, so plain truthiness counted non-Pro rows (e.g. PSF's manual
+    pyladies.com groups) as cached Pro groups and made the completeness check
+    compare against an inflated total."""
+    return value is True or (not isinstance(value, float) and bool(value))
 
 
 def get_cached_groups(csv_file, network_key):
@@ -199,35 +208,63 @@ _EXTRACT_GROUPS_JS = '''
 
 
 async def scrape_meetup_pro_network(pro_network_url, network_key):
-    # Three earlier theories for the group count capping out (a nested
-    # scroll container, an instant jump-to-bottom not triggering
-    # gradual-load logic, and repeated local runs tripping a rate limit)
-    # were all ruled out empirically: the count bounced around (40, 60, 60,
-    # 20, 40, 40) across repeated runs with unchanged code, plateauing
-    # within the first handful of iterations regardless of scroll strategy
-    # - and it reproduces identically from a fresh GitHub Actions runner on
-    # a different network entirely, which rules out "this machine/IP has
-    # been hitting Meetup too much today".
-    #
-    # The one thing every attempt so far has in common: scrolling has
-    # always been done via window.scrollTo() inside page.evaluate() - a
-    # script-triggered, "untrusted" scroll in browser terms. This uses
-    # Playwright's mouse.wheel() instead, which drives the real input
-    # pipeline and produces genuine, trusted scroll events, in case the
-    # page's own loading logic only responds to real input. This is a
-    # standard Playwright technique for exactly this situation, not an
-    # attempt to evade any bot detection - if it turns out this really is
-    # deliberate anti-scraping rather than a trusted-input quirk, that's a
-    # line we won't cross further (no fingerprint spoofing, proxy
-    # rotation, etc.).
+    # The Pro network page only renders ~20 cards at a time (infinite scroll),
+    # and on GitHub Actions runners the scroll never loads more, so scrolling
+    # topped out at 20 groups every run. The page itself fetches the *complete*
+    # active group list in one GraphQL call (getProNetworkGroupsGeoByUrlname,
+    # first=500), so read that response instead and keep the scroll loop only
+    # as a fallback if the call is not seen or comes back empty.
+    api_nodes = []
+
+    async def on_response(response):
+        try:
+            post = response.request.post_data or ''
+            if 'getProNetworkGroupsGeoByUrlname' not in post:
+                return
+            body = await response.json()
+            edges = body['data']['proNetwork']['groupsSearch']['edges']
+            api_nodes.extend(e['node'] for e in edges)
+        except Exception as exc:  # response shape changed / not JSON: fall back to scrolling
+            print(f"[{network_key}] Could not read Pro groups API response: {exc}")
+
     async with async_playwright() as p:
         browser = await p.chromium.launch(headless=True)
         page = await browser.new_page(viewport={'width': 1280, 'height': 800})
+        page.on('response', lambda r: asyncio.ensure_future(on_response(r)))
         await page.goto(pro_network_url)
         await page.wait_for_selector('[data-testid="group"]')
-        await page.mouse.move(640, 400)
+        await page.wait_for_timeout(3000)  # let the groups API response land
 
         all_groups = {}
+        for g in await page.evaluate(_EXTRACT_GROUPS_JS):
+            all_groups[g['url']] = g
+
+        if api_nodes:
+            by_key = {g['url'].rstrip('/').lower(): g for g in all_groups.values()}
+            groups = []
+            for n in api_nodes:
+                url = (n.get('link') or '').split('?')[0]
+                if not url:
+                    continue
+                rendered = by_key.get(url.rstrip('/').lower(), {})
+                groups.append({
+                    'name': n.get('name') or rendered.get('name', ''),
+                    'url': url,
+                    'urlname': re.search(r'meetup\.com/([^/]+)', url).group(1) if re.search(r'meetup\.com/([^/]+)', url) else '',
+                    'members': rendered.get('members'),   # only known for cards rendered on screen
+                    'city': n.get('city') or rendered.get('city', ''),
+                    'rating': rendered.get('rating'),
+                })
+            await browser.close()
+            print(f"[{network_key}] Groups API: {len(groups)} groups")
+            for g in groups:
+                g['in_pro_network'] = True
+                g['network'] = network_key
+            return groups
+
+        print(f"[{network_key}] Groups API response not seen; falling back to scrolling")
+        await page.mouse.move(640, 400)
+
         last_count = 0
         stable_count = 0
         iterations = 0
@@ -890,7 +927,7 @@ async def process_network(network_key, cfg):
         # Only update pro network status if scrape looks complete.
         # If the scrape returned fewer than 80% of cached groups, it was likely
         # a partial load — skip the update to avoid false removals.
-        cached_pro_count = sum(1 for g in combined_groups if g.get('in_pro_network', False))
+        cached_pro_count = sum(1 for g in combined_groups if is_pro_flag(g.get('in_pro_network', False)))
         if len(new_groups) < cached_pro_count * 0.8:
             print(
                 f"\n⚠️  [{label}] Scrape returned only {len(new_groups)} groups vs "
@@ -900,7 +937,7 @@ async def process_network(network_key, cfg):
         else:
             # Use a miss counter — only mark as removed after 3 consecutive misses.
             for g in combined_groups:
-                was_pro = g.get('in_pro_network', False)
+                was_pro = is_pro_flag(g.get('in_pro_network', False))
                 now_pro = g['url'] in pro_urls
 
                 if now_pro:
