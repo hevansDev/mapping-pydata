@@ -16,7 +16,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_12b03ff3e629dd61c8fcfa52c2dbb2c1 {
+                #map_8ec56242ca3c6229e8f31971980a7f71 {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -254,6 +254,9 @@
             </script>
 
         
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
 </head>
 <body>
     
@@ -299,14 +302,14 @@
     </script>
     
     
-            <div class="folium-map" id="map_12b03ff3e629dd61c8fcfa52c2dbb2c1" ></div>
+            <div class="folium-map" id="map_8ec56242ca3c6229e8f31971980a7f71" ></div>
         
 </body>
 <script>
     
     
-            var map_12b03ff3e629dd61c8fcfa52c2dbb2c1 = L.map(
-                "map_12b03ff3e629dd61c8fcfa52c2dbb2c1",
+            var map_8ec56242ca3c6229e8f31971980a7f71 = L.map(
+                "map_8ec56242ca3c6229e8f31971980a7f71",
                 {
                     center: [30.0, 0.0],
                     crs: L.CRS.EPSG3857,
@@ -323,7 +326,7 @@
 
         
     
-            var tile_layer_6a308c7892af93e821546e2e61ec1c5b = L.tileLayer(
+            var tile_layer_8ff08377c8b026847cbc93b21e77b93f = L.tileLayer(
                 "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
                 {
   "minZoom": 0,
@@ -340,7 +343,3847 @@
             );
         
     
-            tile_layer_6a308c7892af93e821546e2e61ec1c5b.addTo(map_12b03ff3e629dd61c8fcfa52c2dbb2c1);
+            tile_layer_8ff08377c8b026847cbc93b21e77b93f.addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+            var circle_marker_fdace3a4c38f1fe206660d02e15e7564 = L.circleMarker(
+                [39.9208, 32.854],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_68c09e70b502b1b9592775735e30456c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0e0f59bea71ee7cc438b865535d605a4 = $(`<div id="html_0e0f59bea71ee7cc438b865535d605a4" style="width: 100.0%; height: 100.0%;"><a href='https://pyladies.com/locations/ankara' target='_blank'>PyLadies Ankara</a></div>`)[0];
+                popup_68c09e70b502b1b9592775735e30456c.setContent(html_0e0f59bea71ee7cc438b865535d605a4);
+            
+        
+
+        circle_marker_fdace3a4c38f1fe206660d02e15e7564.bindPopup(popup_68c09e70b502b1b9592775735e30456c)
+        ;
+
+        
+    
+    
+            circle_marker_fdace3a4c38f1fe206660d02e15e7564.bindTooltip(
+                `<div>
+                     PyLadies Ankara
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4834b6c46c407c51574d5b5ce4bb0596 = L.circleMarker(
+                [37.9756, 23.7348],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_75ef2f2d4d834b9dcec581c171bb6b28 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_509fc435286e4a7ad3c18200c801875b = $(`<div id="html_509fc435286e4a7ad3c18200c801875b" style="width: 100.0%; height: 100.0%;"><a href='https://github.com/PyLadies-Athens' target='_blank'>PyLadies Athens</a></div>`)[0];
+                popup_75ef2f2d4d834b9dcec581c171bb6b28.setContent(html_509fc435286e4a7ad3c18200c801875b);
+            
+        
+
+        circle_marker_4834b6c46c407c51574d5b5ce4bb0596.bindPopup(popup_75ef2f2d4d834b9dcec581c171bb6b28)
+        ;
+
+        
+    
+    
+            circle_marker_4834b6c46c407c51574d5b5ce4bb0596.bindTooltip(
+                `<div>
+                     PyLadies Athens
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b8c4edf49657575a12d72f3885af568d = L.circleMarker(
+                [-18.91, 47.5256],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_3a58051808330bb381d1df58725dc0c0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a961ecedbf75ef913c5038c94283a920 = $(`<div id="html_a961ecedbf75ef913c5038c94283a920" style="width: 100.0%; height: 100.0%;"><a href='https://pyladies.com/locations/tnr' target='_blank'>PyLadies Antananarivo</a></div>`)[0];
+                popup_3a58051808330bb381d1df58725dc0c0.setContent(html_a961ecedbf75ef913c5038c94283a920);
+            
+        
+
+        circle_marker_b8c4edf49657575a12d72f3885af568d.bindPopup(popup_3a58051808330bb381d1df58725dc0c0)
+        ;
+
+        
+    
+    
+            circle_marker_b8c4edf49657575a12d72f3885af568d.bindTooltip(
+                `<div>
+                     PyLadies Antananarivo
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9be458cd1d6f0d533a44e65019117fa4 = L.circleMarker(
+                [-4.5583, -37.7679],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_14f1a01b37abe00011d92e74b6ae605f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9d1293f5cdc9f128f17d05ae260e9c47 = $(`<div id="html_9d1293f5cdc9f128f17d05ae260e9c47" style="width: 100.0%; height: 100.0%;"><a href='https://twitter.com/PyladiesAracati' target='_blank'>PyLadies Aracati</a></div>`)[0];
+                popup_14f1a01b37abe00011d92e74b6ae605f.setContent(html_9d1293f5cdc9f128f17d05ae260e9c47);
+            
+        
+
+        circle_marker_9be458cd1d6f0d533a44e65019117fa4.bindPopup(popup_14f1a01b37abe00011d92e74b6ae605f)
+        ;
+
+        
+    
+    
+            circle_marker_9be458cd1d6f0d533a44e65019117fa4.bindTooltip(
+                `<div>
+                     PyLadies Aracati
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4d6d8b21172aef0d05104d8ecffcfde1 = L.circleMarker(
+                [-16.3989, -71.537],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_f79b59b103723776e3f984923b199a98 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5de3cf2ebf0b82a1f3f775573512b616 = $(`<div id="html_5de3cf2ebf0b82a1f3f775573512b616" style="width: 100.0%; height: 100.0%;"><a href='https://github.com/PyladiesAqp' target='_blank'>PyLadies Arequipa</a></div>`)[0];
+                popup_f79b59b103723776e3f984923b199a98.setContent(html_5de3cf2ebf0b82a1f3f775573512b616);
+            
+        
+
+        circle_marker_4d6d8b21172aef0d05104d8ecffcfde1.bindPopup(popup_f79b59b103723776e3f984923b199a98)
+        ;
+
+        
+    
+    
+            circle_marker_4d6d8b21172aef0d05104d8ecffcfde1.bindTooltip(
+                `<div>
+                     PyLadies Arequipa
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e6239a6572a911ab15b71dbd25571aab = L.circleMarker(
+                [33.7545, -84.3898],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_fa647d855f9515e770ab490c2796b0c6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_852fa6f5951e281633cecf5fd0e6a3dd = $(`<div id="html_852fa6f5951e281633cecf5fd0e6a3dd" style="width: 100.0%; height: 100.0%;"><a href='https://pyladies.com/locations/atl' target='_blank'>PyLadies Atlanta</a></div>`)[0];
+                popup_fa647d855f9515e770ab490c2796b0c6.setContent(html_852fa6f5951e281633cecf5fd0e6a3dd);
+            
+        
+
+        circle_marker_e6239a6572a911ab15b71dbd25571aab.bindPopup(popup_fa647d855f9515e770ab490c2796b0c6)
+        ;
+
+        
+    
+    
+            circle_marker_e6239a6572a911ab15b71dbd25571aab.bindTooltip(
+                `<div>
+                     PyLadies Atlanta
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_255445ce32088afd946fcac9f9aae53d = L.circleMarker(
+                [30.2711, -97.7437],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_d58984fd34afd3ab8eb723d977d9e185 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3191194bd47d9497cc7c3b4ceca81eee = $(`<div id="html_3191194bd47d9497cc7c3b4ceca81eee" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pyladies-atx/' target='_blank'>PyLadies Austin</a></div>`)[0];
+                popup_d58984fd34afd3ab8eb723d977d9e185.setContent(html_3191194bd47d9497cc7c3b4ceca81eee);
+            
+        
+
+        circle_marker_255445ce32088afd946fcac9f9aae53d.bindPopup(popup_d58984fd34afd3ab8eb723d977d9e185)
+        ;
+
+        
+    
+    
+            circle_marker_255445ce32088afd946fcac9f9aae53d.bindTooltip(
+                `<div>
+                     PyLadies Austin
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3ca136ac6652012488a3442a0134278d = L.circleMarker(
+                [-35.2965, 149.1296],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_671b1a78642732ee8b8a53a405b1cffd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1fd943e7541cabe9edea7464a7e803cb = $(`<div id="html_1fd943e7541cabe9edea7464a7e803cb" style="width: 100.0%; height: 100.0%;"><a href='http://australia.pyladies.com/' target='_blank'>PyLadies Australia</a></div>`)[0];
+                popup_671b1a78642732ee8b8a53a405b1cffd.setContent(html_1fd943e7541cabe9edea7464a7e803cb);
+            
+        
+
+        circle_marker_3ca136ac6652012488a3442a0134278d.bindPopup(popup_671b1a78642732ee8b8a53a405b1cffd)
+        ;
+
+        
+    
+    
+            circle_marker_3ca136ac6652012488a3442a0134278d.bindTooltip(
+                `<div>
+                     PyLadies Australia
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_31bf5d9a820b99e5a8ce9f8b30006fe5 = L.circleMarker(
+                [-6.9218, 107.6071],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_af4833d3480e2bcbb5b5f44892742c28 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dbee339ab25d8a0b5cb55f5481eefc33 = $(`<div id="html_dbee339ab25d8a0b5cb55f5481eefc33" style="width: 100.0%; height: 100.0%;"><a href='https://www.instagram.com/pyladies.bdg/' target='_blank'>PyLadies Bandung</a></div>`)[0];
+                popup_af4833d3480e2bcbb5b5f44892742c28.setContent(html_dbee339ab25d8a0b5cb55f5481eefc33);
+            
+        
+
+        circle_marker_31bf5d9a820b99e5a8ce9f8b30006fe5.bindPopup(popup_af4833d3480e2bcbb5b5f44892742c28)
+        ;
+
+        
+    
+    
+            circle_marker_31bf5d9a820b99e5a8ce9f8b30006fe5.bindTooltip(
+                `<div>
+                     PyLadies Bandung
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_26f512134a6776120c47c822dd95dc68 = L.circleMarker(
+                [12.9768, 77.5901],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_ec0793c96c33f98f703b731392248229 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dab3885cf6dfb0431c4088df6d18c90e = $(`<div id="html_dab3885cf6dfb0431c4088df6d18c90e" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyLadies-Bangalore-Chapter/' target='_blank'>PyLadies Bangalore</a></div>`)[0];
+                popup_ec0793c96c33f98f703b731392248229.setContent(html_dab3885cf6dfb0431c4088df6d18c90e);
+            
+        
+
+        circle_marker_26f512134a6776120c47c822dd95dc68.bindPopup(popup_ec0793c96c33f98f703b731392248229)
+        ;
+
+        
+    
+    
+            circle_marker_26f512134a6776120c47c822dd95dc68.bindTooltip(
+                `<div>
+                     PyLadies Bangalore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4cf8d2bcb6081cb50c3a5cf888a291f1 = L.circleMarker(
+                [10.6228, 10.0288],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_20f53a0b86fbe9037f9ae4ff2af7ec0e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ead239a44477bf31c77be81daca91320 = $(`<div id="html_ead239a44477bf31c77be81daca91320" style="width: 100.0%; height: 100.0%;"><a href='https://twitter.com/pyladiesbauchi' target='_blank'>PyLadies Bauchi</a></div>`)[0];
+                popup_20f53a0b86fbe9037f9ae4ff2af7ec0e.setContent(html_ead239a44477bf31c77be81daca91320);
+            
+        
+
+        circle_marker_4cf8d2bcb6081cb50c3a5cf888a291f1.bindPopup(popup_20f53a0b86fbe9037f9ae4ff2af7ec0e)
+        ;
+
+        
+    
+    
+            circle_marker_4cf8d2bcb6081cb50c3a5cf888a291f1.bindTooltip(
+                `<div>
+                     PyLadies Bauchi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d7e1e068287018b3e4a297e969e79be8 = L.circleMarker(
+                [-1.4506, -48.4682],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_be489bb8e07d094ecdf34558cfab41f1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e5d6100537f1713a2e1ee605c661c8ef = $(`<div id="html_e5d6100537f1713a2e1ee605c661c8ef" style="width: 100.0%; height: 100.0%;"><a href='https://facebook.com/pyladiesbelem' target='_blank'>PyLadies Belem</a></div>`)[0];
+                popup_be489bb8e07d094ecdf34558cfab41f1.setContent(html_e5d6100537f1713a2e1ee605c661c8ef);
+            
+        
+
+        circle_marker_d7e1e068287018b3e4a297e969e79be8.bindPopup(popup_be489bb8e07d094ecdf34558cfab41f1)
+        ;
+
+        
+    
+    
+            circle_marker_d7e1e068287018b3e4a297e969e79be8.bindTooltip(
+                `<div>
+                     PyLadies Belem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1ae83756e57cd8d0b39be8a66b7343ee = L.circleMarker(
+                [-19.9227, -43.9451],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_5dcdfcf8b7cbfcffe878e5a89389b224 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4f3c78af6608ce58f41f79abc8c1ab37 = $(`<div id="html_4f3c78af6608ce58f41f79abc8c1ab37" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyLadies-BH-Meetup/' target='_blank'>PyLadies Belo Horizonte</a></div>`)[0];
+                popup_5dcdfcf8b7cbfcffe878e5a89389b224.setContent(html_4f3c78af6608ce58f41f79abc8c1ab37);
+            
+        
+
+        circle_marker_1ae83756e57cd8d0b39be8a66b7343ee.bindPopup(popup_5dcdfcf8b7cbfcffe878e5a89389b224)
+        ;
+
+        
+    
+    
+            circle_marker_1ae83756e57cd8d0b39be8a66b7343ee.bindTooltip(
+                `<div>
+                     PyLadies Belo Horizonte
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_92cfaf20aa1e1698b404ac2b36851b48 = L.circleMarker(
+                [20.2603, 85.8395],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_0385a3c9d9e8ecfadd54e5776be07c8e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e49244df25af8cf4b6faabce2ca8857b = $(`<div id="html_e49244df25af8cf4b6faabce2ca8857b" style="width: 100.0%; height: 100.0%;"><a href='https://pyladies.com/locations/bbsr' target='_blank'>PyLadies Bhubaneswar</a></div>`)[0];
+                popup_0385a3c9d9e8ecfadd54e5776be07c8e.setContent(html_e49244df25af8cf4b6faabce2ca8857b);
+            
+        
+
+        circle_marker_92cfaf20aa1e1698b404ac2b36851b48.bindPopup(popup_0385a3c9d9e8ecfadd54e5776be07c8e)
+        ;
+
+        
+    
+    
+            circle_marker_92cfaf20aa1e1698b404ac2b36851b48.bindTooltip(
+                `<div>
+                     PyLadies Bhubaneswar
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a5725024e17ca86eb1693e99a6b549b3 = L.circleMarker(
+                [-26.9196, -49.0658],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_b680f198aa77b8a0f85c9bca9a5d13f1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ac5509eae7b327735c70ab571eb9dc77 = $(`<div id="html_ac5509eae7b327735c70ab571eb9dc77" style="width: 100.0%; height: 100.0%;"><a href='https://github.com/pyladies-blumenau' target='_blank'>PyLadies Blumenau</a></div>`)[0];
+                popup_b680f198aa77b8a0f85c9bca9a5d13f1.setContent(html_ac5509eae7b327735c70ab571eb9dc77);
+            
+        
+
+        circle_marker_a5725024e17ca86eb1693e99a6b549b3.bindPopup(popup_b680f198aa77b8a0f85c9bca9a5d13f1)
+        ;
+
+        
+    
+    
+            circle_marker_a5725024e17ca86eb1693e99a6b549b3.bindTooltip(
+                `<div>
+                     PyLadies Blumenau
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d2503b69bcb0e5582bb168d8a2b048bf = L.circleMarker(
+                [40.015, -105.2705],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_60c16a630475365db30a5ef1bb54ecb0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0bee0cc7ad22bac6aa54dad2c008f54a = $(`<div id="html_0bee0cc7ad22bac6aa54dad2c008f54a" style="width: 100.0%; height: 100.0%;"><a href='https://twitter.com/PyLadiesCO' target='_blank'>PyLadies Boulder</a></div>`)[0];
+                popup_60c16a630475365db30a5ef1bb54ecb0.setContent(html_0bee0cc7ad22bac6aa54dad2c008f54a);
+            
+        
+
+        circle_marker_d2503b69bcb0e5582bb168d8a2b048bf.bindPopup(popup_60c16a630475365db30a5ef1bb54ecb0)
+        ;
+
+        
+    
+    
+            circle_marker_d2503b69bcb0e5582bb168d8a2b048bf.bindTooltip(
+                `<div>
+                     PyLadies Boulder
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3160931f9c2d50d84e0083d6be77ea1f = L.circleMarker(
+                [48.1517, 17.1093],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_fdb85106c533c1a762af6dde56d92055 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0f4af3964e77076bd0b1f41e77ecf6d3 = $(`<div id="html_0f4af3964e77076bd0b1f41e77ecf6d3" style="width: 100.0%; height: 100.0%;"><a href='https://facebook.com/PyLadiesBratislava' target='_blank'>PyLadies Bratislava</a></div>`)[0];
+                popup_fdb85106c533c1a762af6dde56d92055.setContent(html_0f4af3964e77076bd0b1f41e77ecf6d3);
+            
+        
+
+        circle_marker_3160931f9c2d50d84e0083d6be77ea1f.bindPopup(popup_fdb85106c533c1a762af6dde56d92055)
+        ;
+
+        
+    
+    
+            circle_marker_3160931f9c2d50d84e0083d6be77ea1f.bindTooltip(
+                `<div>
+                     PyLadies Bratislava
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9980151f4274dbcd2430486d365eef2e = L.circleMarker(
+                [12.4462, -69.9251],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_d6cc7f18e6af1f5f6ffcaf2b5d39342e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c0937b7d9c6b33ee0590e41d0093932e = $(`<div id="html_c0937b7d9c6b33ee0590e41d0093932e" style="width: 100.0%; height: 100.0%;"><a href='http://brasil.pyladies.com/' target='_blank'>PyLadies Brazil</a></div>`)[0];
+                popup_d6cc7f18e6af1f5f6ffcaf2b5d39342e.setContent(html_c0937b7d9c6b33ee0590e41d0093932e);
+            
+        
+
+        circle_marker_9980151f4274dbcd2430486d365eef2e.bindPopup(popup_d6cc7f18e6af1f5f6ffcaf2b5d39342e)
+        ;
+
+        
+    
+    
+            circle_marker_9980151f4274dbcd2430486d365eef2e.bindTooltip(
+                `<div>
+                     PyLadies Brazil
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6751d36de9c1b2cf35fab0b102712f09 = L.circleMarker(
+                [-27.469, 153.0235],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_12aa4b3da781cb5963778aca29ebaf39 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_601fffc677caf3eeb461cb9ea62656c7 = $(`<div id="html_601fffc677caf3eeb461cb9ea62656c7" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/BrisbanePyLadies/' target='_blank'>PyLadies Brisbane</a></div>`)[0];
+                popup_12aa4b3da781cb5963778aca29ebaf39.setContent(html_601fffc677caf3eeb461cb9ea62656c7);
+            
+        
+
+        circle_marker_6751d36de9c1b2cf35fab0b102712f09.bindPopup(popup_12aa4b3da781cb5963778aca29ebaf39)
+        ;
+
+        
+    
+    
+            circle_marker_6751d36de9c1b2cf35fab0b102712f09.bindTooltip(
+                `<div>
+                     PyLadies Brisbane
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9e0d56bf5ccd6719347f2be273b96f5b = L.circleMarker(
+                [49.1922, 16.6113],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_0a0251d54f1fff177c317ba72347708a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ddef9be93ef9e782c9b042aaffea15a9 = $(`<div id="html_ddef9be93ef9e782c9b042aaffea15a9" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pyladiescz/' target='_blank'>PyLadies Brno</a></div>`)[0];
+                popup_0a0251d54f1fff177c317ba72347708a.setContent(html_ddef9be93ef9e782c9b042aaffea15a9);
+            
+        
+
+        circle_marker_9e0d56bf5ccd6719347f2be273b96f5b.bindPopup(popup_0a0251d54f1fff177c317ba72347708a)
+        ;
+
+        
+    
+    
+            circle_marker_9e0d56bf5ccd6719347f2be273b96f5b.bindTooltip(
+                `<div>
+                     PyLadies Brno
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_edb9dbfdfa962f7d8fbb92437ead3942 = L.circleMarker(
+                [51.0456, -114.0575],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_b21922487bc301964dba3f09553f8aa8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6db845d2d86cc7b03d3a5af0ce0a03e8 = $(`<div id="html_6db845d2d86cc7b03d3a5af0ce0a03e8" style="width: 100.0%; height: 100.0%;"><a href='https://github.com/pyladiescalgary' target='_blank'>PyLadies Calgary</a></div>`)[0];
+                popup_b21922487bc301964dba3f09553f8aa8.setContent(html_6db845d2d86cc7b03d3a5af0ce0a03e8);
+            
+        
+
+        circle_marker_edb9dbfdfa962f7d8fbb92437ead3942.bindPopup(popup_b21922487bc301964dba3f09553f8aa8)
+        ;
+
+        
+    
+    
+            circle_marker_edb9dbfdfa962f7d8fbb92437ead3942.bindTooltip(
+                `<div>
+                     PyLadies Calgary
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a91186cd286a342de4ce083fa480e5e9 = L.circleMarker(
+                [-22.9056, -47.0596],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_99d94c50ce641541a0a22da5d17c5b56 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b265317e72a534a0d42024c508879fb5 = $(`<div id="html_b265317e72a534a0d42024c508879fb5" style="width: 100.0%; height: 100.0%;"><a href='https://github.com/pyladiescps' target='_blank'>PyLadies Campinas</a></div>`)[0];
+                popup_99d94c50ce641541a0a22da5d17c5b56.setContent(html_b265317e72a534a0d42024c508879fb5);
+            
+        
+
+        circle_marker_a91186cd286a342de4ce083fa480e5e9.bindPopup(popup_99d94c50ce641541a0a22da5d17c5b56)
+        ;
+
+        
+    
+    
+            circle_marker_a91186cd286a342de4ce083fa480e5e9.bindTooltip(
+                `<div>
+                     PyLadies Campinas
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f47642a8e2f2fecabb47c040306244d3 = L.circleMarker(
+                [40.055, 26.9278],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_af2008869abb9b5749f5380171b969c6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f0028c226887f7aecd4f0157e1e03580 = $(`<div id="html_f0028c226887f7aecd4f0157e1e03580" style="width: 100.0%; height: 100.0%;"><a href='https://twitter.com/PyladiesTurkey' target='_blank'>PyLadies Canakkale</a></div>`)[0];
+                popup_af2008869abb9b5749f5380171b969c6.setContent(html_f0028c226887f7aecd4f0157e1e03580);
+            
+        
+
+        circle_marker_f47642a8e2f2fecabb47c040306244d3.bindPopup(popup_af2008869abb9b5749f5380171b969c6)
+        ;
+
+        
+    
+    
+            circle_marker_f47642a8e2f2fecabb47c040306244d3.bindTooltip(
+                `<div>
+                     PyLadies Canakkale
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a06cf45c7e31f27bf7ec7f87ba15c92c = L.circleMarker(
+                [-29.1685, -51.1796],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_7922cc02ed2f9f6c62e0d8d190fbd901 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7dd76cea1347cbbeddf5ea07134c38e5 = $(`<div id="html_7dd76cea1347cbbeddf5ea07134c38e5" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyLadiesCaxiasdoSul/' target='_blank'>PyLadies Caxias do Sul</a></div>`)[0];
+                popup_7922cc02ed2f9f6c62e0d8d190fbd901.setContent(html_7dd76cea1347cbbeddf5ea07134c38e5);
+            
+        
+
+        circle_marker_a06cf45c7e31f27bf7ec7f87ba15c92c.bindPopup(popup_7922cc02ed2f9f6c62e0d8d190fbd901)
+        ;
+
+        
+    
+    
+            circle_marker_a06cf45c7e31f27bf7ec7f87ba15c92c.bindTooltip(
+                `<div>
+                     PyLadies Caxias do Sul
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e3f9926d3d3f1c50bbcc4ae4f564366d = L.circleMarker(
+                [19.3208, -99.1515],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_43b3a414e429a81af078bce4a54237b8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b1f3112da27d61cf5f74641a4f7a9243 = $(`<div id="html_b1f3112da27d61cf5f74641a4f7a9243" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/Mexico-City-Pyladies-Meetup/' target='_blank'>PyLadies CDMX</a></div>`)[0];
+                popup_43b3a414e429a81af078bce4a54237b8.setContent(html_b1f3112da27d61cf5f74641a4f7a9243);
+            
+        
+
+        circle_marker_e3f9926d3d3f1c50bbcc4ae4f564366d.bindPopup(popup_43b3a414e429a81af078bce4a54237b8)
+        ;
+
+        
+    
+    
+            circle_marker_e3f9926d3d3f1c50bbcc4ae4f564366d.bindTooltip(
+                `<div>
+                     PyLadies CDMX
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ad74000347fba648e74551a1ab854357 = L.circleMarker(
+                [13.0837, 80.2702],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_ec8393e6924e61faadd8d4e44e5ee3c0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_923360598500fba64415db7601c9408f = $(`<div id="html_923360598500fba64415db7601c9408f" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pyladieschennai/' target='_blank'>PyLadies Chennai</a></div>`)[0];
+                popup_ec8393e6924e61faadd8d4e44e5ee3c0.setContent(html_923360598500fba64415db7601c9408f);
+            
+        
+
+        circle_marker_ad74000347fba648e74551a1ab854357.bindPopup(popup_ec8393e6924e61faadd8d4e44e5ee3c0)
+        ;
+
+        
+    
+    
+            circle_marker_ad74000347fba648e74551a1ab854357.bindTooltip(
+                `<div>
+                     PyLadies Chennai
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_efd2f451a290292030662f72a5c047e5 = L.circleMarker(
+                [32.7884, -79.9399],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_c4720ea773562941943210e9587a8914 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fd3fbd363137a38d216a8129f1330762 = $(`<div id="html_fd3fbd363137a38d216a8129f1330762" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyLadies-Charleston/' target='_blank'>PyLadies Charleston</a></div>`)[0];
+                popup_c4720ea773562941943210e9587a8914.setContent(html_fd3fbd363137a38d216a8129f1330762);
+            
+        
+
+        circle_marker_efd2f451a290292030662f72a5c047e5.bindPopup(popup_c4720ea773562941943210e9587a8914)
+        ;
+
+        
+    
+    
+            circle_marker_efd2f451a290292030662f72a5c047e5.bindTooltip(
+                `<div>
+                     PyLadies Charleston
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_21668774bea1b3bf253e26c3b1279328 = L.circleMarker(
+                [-17.4012, -66.1676],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_4dba7989038cbbfb593039b757cbfe4a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6c349535bbbfc84cdbdfd65508833df9 = $(`<div id="html_6c349535bbbfc84cdbdfd65508833df9" style="width: 100.0%; height: 100.0%;"><a href='https://github.com/pyladiesCochabamba' target='_blank'>PyLadies Cochabamba</a></div>`)[0];
+                popup_4dba7989038cbbfb593039b757cbfe4a.setContent(html_6c349535bbbfc84cdbdfd65508833df9);
+            
+        
+
+        circle_marker_21668774bea1b3bf253e26c3b1279328.bindPopup(popup_4dba7989038cbbfb593039b757cbfe4a)
+        ;
+
+        
+    
+    
+            circle_marker_21668774bea1b3bf253e26c3b1279328.bindTooltip(
+                `<div>
+                     PyLadies Cochabamba
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2aa7bf5637edffc9e8ba3fc0f2610ef3 = L.circleMarker(
+                [-25.4296, -49.2713],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_6eb1b5f011d65645a0190f74514d30cb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_921eb19e3a5da5455b0a646c64b8c208 = $(`<div id="html_921eb19e3a5da5455b0a646c64b8c208" style="width: 100.0%; height: 100.0%;"><a href='https://github.com/pyladies-curitiba' target='_blank'>PyLadies Curitiba</a></div>`)[0];
+                popup_6eb1b5f011d65645a0190f74514d30cb.setContent(html_921eb19e3a5da5455b0a646c64b8c208);
+            
+        
+
+        circle_marker_2aa7bf5637edffc9e8ba3fc0f2610ef3.bindPopup(popup_6eb1b5f011d65645a0190f74514d30cb)
+        ;
+
+        
+    
+    
+            circle_marker_2aa7bf5637edffc9e8ba3fc0f2610ef3.bindTooltip(
+                `<div>
+                     PyLadies Curitiba
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6099705ee73f1c61c36afca17aa5d652 = L.circleMarker(
+                [32.7763, -96.7969],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_feeaf3013e9ae26255d01dcd76782da8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7b0cf51366eae97c2eff3d2ca9f108fc = $(`<div id="html_7b0cf51366eae97c2eff3d2ca9f108fc" style="width: 100.0%; height: 100.0%;"><a href='https://twitter.com/pyladiesdallas' target='_blank'>PyLadies Dallas</a></div>`)[0];
+                popup_feeaf3013e9ae26255d01dcd76782da8.setContent(html_7b0cf51366eae97c2eff3d2ca9f108fc);
+            
+        
+
+        circle_marker_6099705ee73f1c61c36afca17aa5d652.bindPopup(popup_feeaf3013e9ae26255d01dcd76782da8)
+        ;
+
+        
+    
+    
+            circle_marker_6099705ee73f1c61c36afca17aa5d652.bindTooltip(
+                `<div>
+                     PyLadies Dallas
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fd6dcb59fc62b19489e06ce5c4a683ab = L.circleMarker(
+                [39.7392, -104.9849],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_4f6a829349b6a2c67cd9cc66d531abd6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d4f31d4004574b0b2181515e717f4d86 = $(`<div id="html_d4f31d4004574b0b2181515e717f4d86" style="width: 100.0%; height: 100.0%;"><a href='https://twitter.com/PyLadiesDEN' target='_blank'>PyLadies Denver</a></div>`)[0];
+                popup_4f6a829349b6a2c67cd9cc66d531abd6.setContent(html_d4f31d4004574b0b2181515e717f4d86);
+            
+        
+
+        circle_marker_fd6dcb59fc62b19489e06ce5c4a683ab.bindPopup(popup_4f6a829349b6a2c67cd9cc66d531abd6)
+        ;
+
+        
+    
+    
+            circle_marker_fd6dcb59fc62b19489e06ce5c4a683ab.bindTooltip(
+                `<div>
+                     PyLadies Denver
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3557a3ad0cd740d3dd5ccd4b5b7a98a3 = L.circleMarker(
+                [-15.794, -47.8828],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_8010b8b88d931130fff61131dd5bdb84 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a9d565343deef65b349463271e0e9244 = $(`<div id="html_a9d565343deef65b349463271e0e9244" style="width: 100.0%; height: 100.0%;"><a href='https://github.com/pyladiesdf' target='_blank'>PyLadies DF</a></div>`)[0];
+                popup_8010b8b88d931130fff61131dd5bdb84.setContent(html_a9d565343deef65b349463271e0e9244);
+            
+        
+
+        circle_marker_3557a3ad0cd740d3dd5ccd4b5b7a98a3.bindPopup(popup_8010b8b88d931130fff61131dd5bdb84)
+        ;
+
+        
+    
+    
+            circle_marker_3557a3ad0cd740d3dd5ccd4b5b7a98a3.bindTooltip(
+                `<div>
+                     PyLadies DF
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_151976be76880a848047b069d66d2b66 = L.circleMarker(
+                [44.7325, 18.085],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_f3b81e803afd8f159357c09940079434 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b0efde83b406f8c6feec53654966a1bb = $(`<div id="html_b0efde83b406f8c6feec53654966a1bb" style="width: 100.0%; height: 100.0%;"><a href='https://facebook.com/pyladiesdobojbih' target='_blank'>PyLadies Doboj</a></div>`)[0];
+                popup_f3b81e803afd8f159357c09940079434.setContent(html_b0efde83b406f8c6feec53654966a1bb);
+            
+        
+
+        circle_marker_151976be76880a848047b069d66d2b66.bindPopup(popup_f3b81e803afd8f159357c09940079434)
+        ;
+
+        
+    
+    
+            circle_marker_151976be76880a848047b069d66d2b66.bindTooltip(
+                `<div>
+                     PyLadies Doboj
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fdb9be00d7e098d1cf90440ba64ab5ce = L.circleMarker(
+                [-22.6429, -43.3021],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_90c54161b4b9a20625c3927a63a730dc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_366b69030f91535fd2e6c71c1b45c23e = $(`<div id="html_366b69030f91535fd2e6c71c1b45c23e" style="width: 100.0%; height: 100.0%;"><a href='https://facebook.com/PyLadiesDuqueDeCaxias' target='_blank'>PyLadies Duque de Caxias</a></div>`)[0];
+                popup_90c54161b4b9a20625c3927a63a730dc.setContent(html_366b69030f91535fd2e6c71c1b45c23e);
+            
+        
+
+        circle_marker_fdb9be00d7e098d1cf90440ba64ab5ce.bindPopup(popup_90c54161b4b9a20625c3927a63a730dc)
+        ;
+
+        
+    
+    
+            circle_marker_fdb9be00d7e098d1cf90440ba64ab5ce.bindTooltip(
+                `<div>
+                     PyLadies Duque de Caxias
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_cluster_f7901ab85d08ab1aa86a0bbef5c2f30e = L.markerClusterGroup(
+                {
+  "spiderfyOnMaxZoom": true,
+  "disableClusteringAtZoom": 12,
+  "spiderfyDistanceMultiplier": 3,
+}
+            );
+        
+    
+            var circle_marker_e530a689bd63a5806bbade004e368a2c = L.circleMarker(
+                [55.9593, -3.1884],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(marker_cluster_f7901ab85d08ab1aa86a0bbef5c2f30e);
+        
+    
+        var popup_d4e11fe259e87929de2bc38b982969b2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d3f962871bd768750eea139b0a8dea32 = $(`<div id="html_d3f962871bd768750eea139b0a8dea32" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyLadiesEdinburgh/' target='_blank'>PyLadies Edinburgh</a></div>`)[0];
+                popup_d4e11fe259e87929de2bc38b982969b2.setContent(html_d3f962871bd768750eea139b0a8dea32);
+            
+        
+
+        circle_marker_e530a689bd63a5806bbade004e368a2c.bindPopup(popup_d4e11fe259e87929de2bc38b982969b2)
+        ;
+
+        
+    
+    
+            circle_marker_e530a689bd63a5806bbade004e368a2c.bindTooltip(
+                `<div>
+                     PyLadies Edinburgh
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_864347077638531df1646ba67f3c6c5f = L.circleMarker(
+                [55.9473, -3.1884],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(marker_cluster_f7901ab85d08ab1aa86a0bbef5c2f30e);
+        
+    
+        var popup_29ad3cbc78318cb29357525d560adfcf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3b7ca479e43a15100a60c27c78fd0232 = $(`<div id="html_3b7ca479e43a15100a60c27c78fd0232" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/python-edinburgh/' target='_blank'>Python Edinburgh</a></div>`)[0];
+                popup_29ad3cbc78318cb29357525d560adfcf.setContent(html_3b7ca479e43a15100a60c27c78fd0232);
+            
+        
+
+        circle_marker_864347077638531df1646ba67f3c6c5f.bindPopup(popup_29ad3cbc78318cb29357525d560adfcf)
+        ;
+
+        
+    
+    
+            circle_marker_864347077638531df1646ba67f3c6c5f.bindTooltip(
+                `<div>
+                     Python Edinburgh
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            marker_cluster_f7901ab85d08ab1aa86a0bbef5c2f30e.addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+            var circle_marker_30787b65ae010e7862a823e4e969d21d = L.circleMarker(
+                [9.0358, 38.7524],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_56f26d25fb9cddc7b70d7ff62396c8f0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c7586c16d4ebd1f09b5d97716686ff05 = $(`<div id="html_c7586c16d4ebd1f09b5d97716686ff05" style="width: 100.0%; height: 100.0%;"><a href='https://github.com/PyladiesAddis' target='_blank'>PyLadies Addis Ababa</a></div>`)[0];
+                popup_56f26d25fb9cddc7b70d7ff62396c8f0.setContent(html_c7586c16d4ebd1f09b5d97716686ff05);
+            
+        
+
+        circle_marker_30787b65ae010e7862a823e4e969d21d.bindPopup(popup_56f26d25fb9cddc7b70d7ff62396c8f0)
+        ;
+
+        
+    
+    
+            circle_marker_30787b65ae010e7862a823e4e969d21d.bindTooltip(
+                `<div>
+                     PyLadies Addis Ababa
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_16686c71ce0964d6219df71e96f247aa = L.circleMarker(
+                [47.9961, 7.8494],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_ab14b24da005988e2e040aa628fe5d2d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_391ac6bc0c2c8041d484fb79a109dbc1 = $(`<div id="html_391ac6bc0c2c8041d484fb79a109dbc1" style="width: 100.0%; height: 100.0%;"><a href='https://github.com/PyLadies-Freiburg' target='_blank'>PyLadies Freiburg</a></div>`)[0];
+                popup_ab14b24da005988e2e040aa628fe5d2d.setContent(html_391ac6bc0c2c8041d484fb79a109dbc1);
+            
+        
+
+        circle_marker_16686c71ce0964d6219df71e96f247aa.bindPopup(popup_ab14b24da005988e2e040aa628fe5d2d)
+        ;
+
+        
+    
+    
+            circle_marker_16686c71ce0964d6219df71e96f247aa.bindTooltip(
+                `<div>
+                     PyLadies Freiburg
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3ecbd80f265ff76d807ab757a7872ecb = L.circleMarker(
+                [5.5571, -0.2012],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_c7cd5804f380d034fe447eae30f4981f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5e07feb94dc75626c98dcf66cebdfb5d = $(`<div id="html_5e07feb94dc75626c98dcf66cebdfb5d" style="width: 100.0%; height: 100.0%;"><a href='https://ghana.pyladies.com' target='_blank'>PyLadies Ghana</a></div>`)[0];
+                popup_c7cd5804f380d034fe447eae30f4981f.setContent(html_5e07feb94dc75626c98dcf66cebdfb5d);
+            
+        
+
+        circle_marker_3ecbd80f265ff76d807ab757a7872ecb.bindPopup(popup_c7cd5804f380d034fe447eae30f4981f)
+        ;
+
+        
+    
+    
+            circle_marker_3ecbd80f265ff76d807ab757a7872ecb.bindTooltip(
+                `<div>
+                     PyLadies Ghana
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bb12e21c983ba2564e196bf3c57dfd6d = L.circleMarker(
+                [42.9632, -85.6679],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_65f088e2d3990e23d4ff88bfe1983fcd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_55c8bb57eac3078829b2f4c01c6d873c = $(`<div id="html_55c8bb57eac3078829b2f4c01c6d873c" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyLadiesGrandRapids/' target='_blank'>PyLadies Grand Rapids</a></div>`)[0];
+                popup_65f088e2d3990e23d4ff88bfe1983fcd.setContent(html_55c8bb57eac3078829b2f4c01c6d873c);
+            
+        
+
+        circle_marker_bb12e21c983ba2564e196bf3c57dfd6d.bindPopup(popup_65f088e2d3990e23d4ff88bfe1983fcd)
+        ;
+
+        
+    
+    
+            circle_marker_bb12e21c983ba2564e196bf3c57dfd6d.bindTooltip(
+                `<div>
+                     PyLadies Grand Rapids
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_99509a4baa8a796c45a83929abddb9cc = L.circleMarker(
+                [22.385, 71.7453],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_7bf5ba0eda7f17f751eb659e7f947f6d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1e409b0ee42ca47145cd5623f5d6de10 = $(`<div id="html_1e409b0ee42ca47145cd5623f5d6de10" style="width: 100.0%; height: 100.0%;"><a href='https://twitter.com/PyladiesGTU' target='_blank'>PyLadies Gujarat</a></div>`)[0];
+                popup_7bf5ba0eda7f17f751eb659e7f947f6d.setContent(html_1e409b0ee42ca47145cd5623f5d6de10);
+            
+        
+
+        circle_marker_99509a4baa8a796c45a83929abddb9cc.bindPopup(popup_7bf5ba0eda7f17f751eb659e7f947f6d)
+        ;
+
+        
+    
+    
+            circle_marker_99509a4baa8a796c45a83929abddb9cc.bindTooltip(
+                `<div>
+                     PyLadies Gujarat
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4c21d5b5099aa1c6ff8dd9d5f94a56e6 = L.circleMarker(
+                [60.1666, 24.9435],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_78f8ee93ef22ce3b7dcb1fce5a4e8ae0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_248cc40ca15186178ff6ebf3dc1722dc = $(`<div id="html_248cc40ca15186178ff6ebf3dc1722dc" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/Helsinki-Pyladies/' target='_blank'>PyLadies Helsinki</a></div>`)[0];
+                popup_78f8ee93ef22ce3b7dcb1fce5a4e8ae0.setContent(html_248cc40ca15186178ff6ebf3dc1722dc);
+            
+        
+
+        circle_marker_4c21d5b5099aa1c6ff8dd9d5f94a56e6.bindPopup(popup_78f8ee93ef22ce3b7dcb1fce5a4e8ae0)
+        ;
+
+        
+    
+    
+            circle_marker_4c21d5b5099aa1c6ff8dd9d5f94a56e6.bindTooltip(
+                `<div>
+                     PyLadies Helsinki
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e9c855279acf8b0ee5f1e2ff87e7d04d = L.circleMarker(
+                [10.7737, 106.7166],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_391054ea0dedc61b6ea856f7d393ec50 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3f891e7e972eadd36526874aaa57e3f4 = $(`<div id="html_3f891e7e972eadd36526874aaa57e3f4" style="width: 100.0%; height: 100.0%;"><a href='https://facebook.com/PyladiesHCM' target='_blank'>PyLadies Ho Chi Minh</a></div>`)[0];
+                popup_391054ea0dedc61b6ea856f7d393ec50.setContent(html_3f891e7e972eadd36526874aaa57e3f4);
+            
+        
+
+        circle_marker_e9c855279acf8b0ee5f1e2ff87e7d04d.bindPopup(popup_391054ea0dedc61b6ea856f7d393ec50)
+        ;
+
+        
+    
+    
+            circle_marker_e9c855279acf8b0ee5f1e2ff87e7d04d.bindTooltip(
+                `<div>
+                     PyLadies Ho Chi Minh
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_47e13f0be84d35cc039be00cb6c6afff = L.circleMarker(
+                [29.0948, -110.9692],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_969c16b654408bb06aaabb455ed3d021 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_016dd9c7dc5eea265ef9076c7fda00bd = $(`<div id="html_016dd9c7dc5eea265ef9076c7fda00bd" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyLadiesHMO/' target='_blank'>PyLadies Hermosillo</a></div>`)[0];
+                popup_969c16b654408bb06aaabb455ed3d021.setContent(html_016dd9c7dc5eea265ef9076c7fda00bd);
+            
+        
+
+        circle_marker_47e13f0be84d35cc039be00cb6c6afff.bindPopup(popup_969c16b654408bb06aaabb455ed3d021)
+        ;
+
+        
+    
+    
+            circle_marker_47e13f0be84d35cc039be00cb6c6afff.bindTooltip(
+                `<div>
+                     PyLadies Hermosillo
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ff1e9ad3e03396311dd5482fb255df6c = L.circleMarker(
+                [29.7589, -95.3677],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_d1dc6b0f915a7d4858251257b28de0c9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fbbad950e72337485928dc9f44154043 = $(`<div id="html_fbbad950e72337485928dc9f44154043" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/Houston_PyLadies/' target='_blank'>PyLadies Houston</a></div>`)[0];
+                popup_d1dc6b0f915a7d4858251257b28de0c9.setContent(html_fbbad950e72337485928dc9f44154043);
+            
+        
+
+        circle_marker_ff1e9ad3e03396311dd5482fb255df6c.bindPopup(popup_d1dc6b0f915a7d4858251257b28de0c9)
+        ;
+
+        
+    
+    
+            circle_marker_ff1e9ad3e03396311dd5482fb255df6c.bindTooltip(
+                `<div>
+                     PyLadies Houston
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_07a14e3ca25e99044924a82736fd2491 = L.circleMarker(
+                [20.0, 78.0],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_0954b5f5902c308555f877bc25971ff2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ddd8a11207f81953c832e2be66e64d8a = $(`<div id="html_ddd8a11207f81953c832e2be66e64d8a" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyladiesIndia/' target='_blank'>PyLadies India</a></div>`)[0];
+                popup_0954b5f5902c308555f877bc25971ff2.setContent(html_ddd8a11207f81953c832e2be66e64d8a);
+            
+        
+
+        circle_marker_07a14e3ca25e99044924a82736fd2491.bindPopup(popup_0954b5f5902c308555f877bc25971ff2)
+        ;
+
+        
+    
+    
+            circle_marker_07a14e3ca25e99044924a82736fd2491.bindTooltip(
+                `<div>
+                     PyLadies India
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_abf4df1767b8c889f1a1339405239721 = L.circleMarker(
+                [-6.1726, 106.8786],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_c0694e95637252e61e402559bfe15ccd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9ad12568c4555c318e2ac1f116d887e2 = $(`<div id="html_9ad12568c4555c318e2ac1f116d887e2" style="width: 100.0%; height: 100.0%;"><a href='https://www.linkedin.com/in/pyladies-indonesia/' target='_blank'>PyLadies Indonesia</a></div>`)[0];
+                popup_c0694e95637252e61e402559bfe15ccd.setContent(html_9ad12568c4555c318e2ac1f116d887e2);
+            
+        
+
+        circle_marker_abf4df1767b8c889f1a1339405239721.bindPopup(popup_c0694e95637252e61e402559bfe15ccd)
+        ;
+
+        
+    
+    
+            circle_marker_abf4df1767b8c889f1a1339405239721.bindTooltip(
+                `<div>
+                     PyLadies Indonesia
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_79784da1af716cf53679fd0433309f96 = L.circleMarker(
+                [9.9175, 8.8979],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_d04fb7e4d1e6bad8b81e9128e324c4f6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d14273d2f8159d0fad229fa426441cde = $(`<div id="html_d14273d2f8159d0fad229fa426441cde" style="width: 100.0%; height: 100.0%;"><a href='mailto:plateau@pyladies.com' target='_blank'>PyLadies Jos</a></div>`)[0];
+                popup_d04fb7e4d1e6bad8b81e9128e324c4f6.setContent(html_d14273d2f8159d0fad229fa426441cde);
+            
+        
+
+        circle_marker_79784da1af716cf53679fd0433309f96.bindPopup(popup_d04fb7e4d1e6bad8b81e9128e324c4f6)
+        ;
+
+        
+    
+    
+            circle_marker_79784da1af716cf53679fd0433309f96.bindTooltip(
+                `<div>
+                     PyLadies Jos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_da8eaa573b9af4b7b6d17e1b181ce8d9 = L.circleMarker(
+                [0.3177, 32.5814],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_ae8caca7b3973501e3e632fa9f25ea7d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dec5bc0e98d65ced023ce9e08d5ced76 = $(`<div id="html_dec5bc0e98d65ced023ce9e08d5ced76" style="width: 100.0%; height: 100.0%;"><a href='https://pyladies.com/locations/kampala' target='_blank'>PyLadies Kampala</a></div>`)[0];
+                popup_ae8caca7b3973501e3e632fa9f25ea7d.setContent(html_dec5bc0e98d65ced023ce9e08d5ced76);
+            
+        
+
+        circle_marker_da8eaa573b9af4b7b6d17e1b181ce8d9.bindPopup(popup_ae8caca7b3973501e3e632fa9f25ea7d)
+        ;
+
+        
+    
+    
+            circle_marker_da8eaa573b9af4b7b6d17e1b181ce8d9.bindTooltip(
+                `<div>
+                     PyLadies Kampala
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_976dabb28d4d257298f8077fd051cbfe = L.circleMarker(
+                [55.7946, 49.1115],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_ed5afbc1f41cd60162d78160793fbe60 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_22275c72daa7c6eb74894fdef53bea0d = $(`<div id="html_22275c72daa7c6eb74894fdef53bea0d" style="width: 100.0%; height: 100.0%;"><a href='https://facebook.com/pyladieskzn' target='_blank'>PyLadies Kazan</a></div>`)[0];
+                popup_ed5afbc1f41cd60162d78160793fbe60.setContent(html_22275c72daa7c6eb74894fdef53bea0d);
+            
+        
+
+        circle_marker_976dabb28d4d257298f8077fd051cbfe.bindPopup(popup_ed5afbc1f41cd60162d78160793fbe60)
+        ;
+
+        
+    
+    
+            circle_marker_976dabb28d4d257298f8077fd051cbfe.bindTooltip(
+                `<div>
+                     PyLadies Kazan
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fe11b081bb237897b0b3d908aed3ce95 = L.circleMarker(
+                [48.7172, 21.2497],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_d2038e4f9f1b5931001bb8b1e5cf42a6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_77c29b2b6fc7adff60fa39371520cd50 = $(`<div id="html_77c29b2b6fc7adff60fa39371520cd50" style="width: 100.0%; height: 100.0%;"><a href='https://facebook.com/PyLadiesKosice' target='_blank'>PyLadies Kosice</a></div>`)[0];
+                popup_d2038e4f9f1b5931001bb8b1e5cf42a6.setContent(html_77c29b2b6fc7adff60fa39371520cd50);
+            
+        
+
+        circle_marker_fe11b081bb237897b0b3d908aed3ce95.bindPopup(popup_d2038e4f9f1b5931001bb8b1e5cf42a6)
+        ;
+
+        
+    
+    
+            circle_marker_fe11b081bb237897b0b3d908aed3ce95.bindTooltip(
+                `<div>
+                     PyLadies Kosice
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2637975a068375b9a455290a0dbb7ec8 = L.circleMarker(
+                [3.1517, 101.6942],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_fa7c38d60ea05dd93ccdccb5d2783514 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f3475a1c618397193b5b0904e036a7f0 = $(`<div id="html_f3475a1c618397193b5b0904e036a7f0" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyLadies-KL/' target='_blank'>PyLadies KL</a></div>`)[0];
+                popup_fa7c38d60ea05dd93ccdccb5d2783514.setContent(html_f3475a1c618397193b5b0904e036a7f0);
+            
+        
+
+        circle_marker_2637975a068375b9a455290a0dbb7ec8.bindPopup(popup_fa7c38d60ea05dd93ccdccb5d2783514)
+        ;
+
+        
+    
+    
+            circle_marker_2637975a068375b9a455290a0dbb7ec8.bindTooltip(
+                `<div>
+                     PyLadies KL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0e21e94c33799f8ab8f0c3e8ee115b04 = L.circleMarker(
+                [35.0116, 135.7681],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_ed6823ed830bd052cc6e9583110df7ea = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5c702b2ef47843e5b99bd7f9076a9a76 = $(`<div id="html_5c702b2ef47843e5b99bd7f9076a9a76" style="width: 100.0%; height: 100.0%;"><a href='http://pyladies-kyoto.connpass.com' target='_blank'>PyLadies Kyoto</a></div>`)[0];
+                popup_ed6823ed830bd052cc6e9583110df7ea.setContent(html_5c702b2ef47843e5b99bd7f9076a9a76);
+            
+        
+
+        circle_marker_0e21e94c33799f8ab8f0c3e8ee115b04.bindPopup(popup_ed6823ed830bd052cc6e9583110df7ea)
+        ;
+
+        
+    
+    
+            circle_marker_0e21e94c33799f8ab8f0c3e8ee115b04.bindTooltip(
+                `<div>
+                     PyLadies Kyoto
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2e2a9d8a89db49b8c9a2d92b30804cf8 = L.circleMarker(
+                [-16.5048, -68.1624],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_eb3bd4aac2918caf8deb4f77daddbcd1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_61816cb01f14e92056f3d8c33fa2adbc = $(`<div id="html_61816cb01f14e92056f3d8c33fa2adbc" style="width: 100.0%; height: 100.0%;"><a href='https://pyladies.com/locations/elalto' target='_blank'>PyLadies El Alto</a></div>`)[0];
+                popup_eb3bd4aac2918caf8deb4f77daddbcd1.setContent(html_61816cb01f14e92056f3d8c33fa2adbc);
+            
+        
+
+        circle_marker_2e2a9d8a89db49b8c9a2d92b30804cf8.bindPopup(popup_eb3bd4aac2918caf8deb4f77daddbcd1)
+        ;
+
+        
+    
+    
+            circle_marker_2e2a9d8a89db49b8c9a2d92b30804cf8.bindTooltip(
+                `<div>
+                     PyLadies El Alto
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_db9a15d42fc15fc1eae63af29f68b606 = L.circleMarker(
+                [-21.2426, -44.9992],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_17bd9c19928679bdcdc0f22a02720121 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e375012b92f69cc7b69820aaa8126910 = $(`<div id="html_e375012b92f69cc7b69820aaa8126910" style="width: 100.0%; height: 100.0%;"><a href='https://twitter.com/pyladieslavras' target='_blank'>PyLadies Lavras</a></div>`)[0];
+                popup_17bd9c19928679bdcdc0f22a02720121.setContent(html_e375012b92f69cc7b69820aaa8126910);
+            
+        
+
+        circle_marker_db9a15d42fc15fc1eae63af29f68b606.bindPopup(popup_17bd9c19928679bdcdc0f22a02720121)
+        ;
+
+        
+    
+    
+            circle_marker_db9a15d42fc15fc1eae63af29f68b606.bindTooltip(
+                `<div>
+                     PyLadies Lavras
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_cf8b22c36f6c2f542a280d643076b201 = L.circleMarker(
+                [38.7078, -9.1366],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_055d164e32271ae5acbad92980aeb217 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_23a36e7c7a6be160c199081a6481dc65 = $(`<div id="html_23a36e7c7a6be160c199081a6481dc65" style="width: 100.0%; height: 100.0%;"><a href='https://twitter.com/PyLadiesLisboa' target='_blank'>PyLadies Lisbon</a></div>`)[0];
+                popup_055d164e32271ae5acbad92980aeb217.setContent(html_23a36e7c7a6be160c199081a6481dc65);
+            
+        
+
+        circle_marker_cf8b22c36f6c2f542a280d643076b201.bindPopup(popup_055d164e32271ae5acbad92980aeb217)
+        ;
+
+        
+    
+    
+            circle_marker_cf8b22c36f6c2f542a280d643076b201.bindTooltip(
+                `<div>
+                     PyLadies Lisbon
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bd6ea4a951e68d511634e5b263f4e353 = L.circleMarker(
+                [32.7356, -97.1071],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_39f207d7af5ca36be8a1e24fac13375d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_09ee25ad4deb6b8cf2ad47d7df44fcc7 = $(`<div id="html_09ee25ad4deb6b8cf2ad47d7df44fcc7" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyLadies-Arlington/' target='_blank'>Mavs PyLadies</a></div>`)[0];
+                popup_39f207d7af5ca36be8a1e24fac13375d.setContent(html_09ee25ad4deb6b8cf2ad47d7df44fcc7);
+            
+        
+
+        circle_marker_bd6ea4a951e68d511634e5b263f4e353.bindPopup(popup_39f207d7af5ca36be8a1e24fac13375d)
+        ;
+
+        
+    
+    
+            circle_marker_bd6ea4a951e68d511634e5b263f4e353.bindTooltip(
+                `<div>
+                     Mavs PyLadies
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f8bac74f5833f50fc3df88c30ea4a5fd = L.circleMarker(
+                [-9.6477, -35.7339],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_13617b8bd7f2ac3f72a227c0a33a9c50 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a920154656dc26ac8eea7dbf12c5028f = $(`<div id="html_a920154656dc26ac8eea7dbf12c5028f" style="width: 100.0%; height: 100.0%;"><a href='https://twitter.com/maceiopyladies' target='_blank'>PyLadies Maceio</a></div>`)[0];
+                popup_13617b8bd7f2ac3f72a227c0a33a9c50.setContent(html_a920154656dc26ac8eea7dbf12c5028f);
+            
+        
+
+        circle_marker_f8bac74f5833f50fc3df88c30ea4a5fd.bindPopup(popup_13617b8bd7f2ac3f72a227c0a33a9c50)
+        ;
+
+        
+    
+    
+            circle_marker_f8bac74f5833f50fc3df88c30ea4a5fd.bindTooltip(
+                `<div>
+                     PyLadies Maceio
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_01c5271a6442dc27d86025ba50ffffac = L.circleMarker(
+                [-3.1316, -59.9825],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_540a9bdea47f3ba4f7f34e9b822ff0c3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2eaa67a96a98b5dcbb7253eb5fb4e664 = $(`<div id="html_2eaa67a96a98b5dcbb7253eb5fb4e664" style="width: 100.0%; height: 100.0%;"><a href='https://pyladiesmanaus.pythonanywhere.com/' target='_blank'>PyLadies Manaus</a></div>`)[0];
+                popup_540a9bdea47f3ba4f7f34e9b822ff0c3.setContent(html_2eaa67a96a98b5dcbb7253eb5fb4e664);
+            
+        
+
+        circle_marker_01c5271a6442dc27d86025ba50ffffac.bindPopup(popup_540a9bdea47f3ba4f7f34e9b822ff0c3)
+        ;
+
+        
+    
+    
+            circle_marker_01c5271a6442dc27d86025ba50ffffac.bindTooltip(
+                `<div>
+                     PyLadies Manaus
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1fab0ada78ed61430018c9ada06bc467 = L.circleMarker(
+                [45.4642, 9.1896],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_52d2da2740c9dc6d21e02a9940d1106b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ec234d26d14c8023d0fbb38ef173f4f2 = $(`<div id="html_ec234d26d14c8023d0fbb38ef173f4f2" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/meetup-group-AmxqeOPN/' target='_blank'>PyLadies Milan</a></div>`)[0];
+                popup_52d2da2740c9dc6d21e02a9940d1106b.setContent(html_ec234d26d14c8023d0fbb38ef173f4f2);
+            
+        
+
+        circle_marker_1fab0ada78ed61430018c9ada06bc467.bindPopup(popup_52d2da2740c9dc6d21e02a9940d1106b)
+        ;
+
+        
+    
+    
+            circle_marker_1fab0ada78ed61430018c9ada06bc467.bindTooltip(
+                `<div>
+                     PyLadies Milan
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5143bde77c018273f53eb869bb8ca104 = L.circleMarker(
+                [-37.8142, 144.9632],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_5f97265cf6504312bdbf3b3a32dc9b6e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cff660b5536bde23d21ade205e8ccd62 = $(`<div id="html_cff660b5536bde23d21ade205e8ccd62" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyLadies-Melbourne/' target='_blank'>PyLadies Melbourne</a></div>`)[0];
+                popup_5f97265cf6504312bdbf3b3a32dc9b6e.setContent(html_cff660b5536bde23d21ade205e8ccd62);
+            
+        
+
+        circle_marker_5143bde77c018273f53eb869bb8ca104.bindPopup(popup_5f97265cf6504312bdbf3b3a32dc9b6e)
+        ;
+
+        
+    
+    
+            circle_marker_5143bde77c018273f53eb869bb8ca104.bindTooltip(
+                `<div>
+                     PyLadies Melbourne
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_43cc0c7fac85d2bc782274cfb32a2677 = L.circleMarker(
+                [30.6909, 76.7115],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_9c05285087c29a04f51b058b0eebcb67 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_54db3cca51eba8ab76bfd5d5cc165b64 = $(`<div id="html_54db3cca51eba8ab76bfd5d5cc165b64" style="width: 100.0%; height: 100.0%;"><a href='mailto:Mohali@pyladies.com' target='_blank'>PyLadies Mohali</a></div>`)[0];
+                popup_9c05285087c29a04f51b058b0eebcb67.setContent(html_54db3cca51eba8ab76bfd5d5cc165b64);
+            
+        
+
+        circle_marker_43cc0c7fac85d2bc782274cfb32a2677.bindPopup(popup_9c05285087c29a04f51b058b0eebcb67)
+        ;
+
+        
+    
+    
+            circle_marker_43cc0c7fac85d2bc782274cfb32a2677.bindTooltip(
+                `<div>
+                     PyLadies Mohali
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7c9de4815ebf4c8968206323d34f99ec = L.circleMarker(
+                [45.5032, -73.5698],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_0ce452dcfd4fb26178aa3523b694006b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_55f5100c21d51e6a940710dfcc3e0c08 = $(`<div id="html_55f5100c21d51e6a940710dfcc3e0c08" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyLadiesMTL/' target='_blank'>PyLadies Montreal</a></div>`)[0];
+                popup_0ce452dcfd4fb26178aa3523b694006b.setContent(html_55f5100c21d51e6a940710dfcc3e0c08);
+            
+        
+
+        circle_marker_7c9de4815ebf4c8968206323d34f99ec.bindPopup(popup_0ce452dcfd4fb26178aa3523b694006b)
+        ;
+
+        
+    
+    
+            circle_marker_7c9de4815ebf4c8968206323d34f99ec.bindTooltip(
+                `<div>
+                     PyLadies Montreal
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5526e82d236d7b833ecdcd712e89d76f = L.circleMarker(
+                [28.3348, -10.3713],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_75ea80dedd078e78458e791fcedd47b0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_93a1d9b25df54a692430f57c5e34b874 = $(`<div id="html_93a1d9b25df54a692430f57c5e34b874" style="width: 100.0%; height: 100.0%;"><a href='https://pyladies.com/locations/MA' target='_blank'>PyLadies Morocco</a></div>`)[0];
+                popup_75ea80dedd078e78458e791fcedd47b0.setContent(html_93a1d9b25df54a692430f57c5e34b874);
+            
+        
+
+        circle_marker_5526e82d236d7b833ecdcd712e89d76f.bindPopup(popup_75ea80dedd078e78458e791fcedd47b0)
+        ;
+
+        
+    
+    
+            circle_marker_5526e82d236d7b833ecdcd712e89d76f.bindTooltip(
+                `<div>
+                     PyLadies Morocco
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e8c97ec4bf47e5e7e1511ce900aa0372 = L.circleMarker(
+                [19.055, 72.8692],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_e741b4a491979034ed7c016ec2f9cbec = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bc04f14b65a8e2b9742c212424b743f4 = $(`<div id="html_bc04f14b65a8e2b9742c212424b743f4" style="width: 100.0%; height: 100.0%;"><a href='mailto:mum@pyladies.com' target='_blank'>PyLadies Mumbai</a></div>`)[0];
+                popup_e741b4a491979034ed7c016ec2f9cbec.setContent(html_bc04f14b65a8e2b9742c212424b743f4);
+            
+        
+
+        circle_marker_e8c97ec4bf47e5e7e1511ce900aa0372.bindPopup(popup_e741b4a491979034ed7c016ec2f9cbec)
+        ;
+
+        
+    
+    
+            circle_marker_e8c97ec4bf47e5e7e1511ce900aa0372.bindTooltip(
+                `<div>
+                     PyLadies Mumbai
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_98429d3cefa8daf39e8bae4094c79a4f = L.circleMarker(
+                [36.1623, -86.7743],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_c4b398512615ff3b8b93f572f736d7b8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e889f5be76234eca969550bc6ea3327a = $(`<div id="html_e889f5be76234eca969550bc6ea3327a" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/Nashville-PyLadies/' target='_blank'>PyLadies Nashville</a></div>`)[0];
+                popup_c4b398512615ff3b8b93f572f736d7b8.setContent(html_e889f5be76234eca969550bc6ea3327a);
+            
+        
+
+        circle_marker_98429d3cefa8daf39e8bae4094c79a4f.bindPopup(popup_c4b398512615ff3b8b93f572f736d7b8)
+        ;
+
+        
+    
+    
+            circle_marker_98429d3cefa8daf39e8bae4094c79a4f.bindTooltip(
+                `<div>
+                     PyLadies Nashville
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fa012713bb124d392d299d880d2d224f = L.circleMarker(
+                [-5.8054, -35.2081],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_ee2474ebf4bc088bcc3c2e01135a18ea = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d7e8029173f3762a3245c8118902378c = $(`<div id="html_d7e8029173f3762a3245c8118902378c" style="width: 100.0%; height: 100.0%;"><a href='http://pyladiesnatal.github.io/' target='_blank'>PyLadies Natal</a></div>`)[0];
+                popup_ee2474ebf4bc088bcc3c2e01135a18ea.setContent(html_d7e8029173f3762a3245c8118902378c);
+            
+        
+
+        circle_marker_fa012713bb124d392d299d880d2d224f.bindPopup(popup_ee2474ebf4bc088bcc3c2e01135a18ea)
+        ;
+
+        
+    
+    
+            circle_marker_fa012713bb124d392d299d880d2d224f.bindTooltip(
+                `<div>
+                     PyLadies Natal
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1fe05a5be92895a1c4d36df6823dd8af = L.circleMarker(
+                [39.6828, -75.7516],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_c061d8fa601ee56e3de2b1add48ae7eb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4506000186704b0f019361151b595bf8 = $(`<div id="html_4506000186704b0f019361151b595bf8" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyLadies-Newark-DE/' target='_blank'>PyLadies Newark DE</a></div>`)[0];
+                popup_c061d8fa601ee56e3de2b1add48ae7eb.setContent(html_4506000186704b0f019361151b595bf8);
+            
+        
+
+        circle_marker_1fe05a5be92895a1c4d36df6823dd8af.bindPopup(popup_c061d8fa601ee56e3de2b1add48ae7eb)
+        ;
+
+        
+    
+    
+            circle_marker_1fe05a5be92895a1c4d36df6823dd8af.bindTooltip(
+                `<div>
+                     PyLadies Newark DE
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_40ea758b71cb338a9a3b1f1f5684e1ee = L.circleMarker(
+                [9.0583, 9.6826],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_b436b430046cf7c41a8b90e08301bce0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f42495a9864f9e5c58ea08398bc4a63d = $(`<div id="html_f42495a9864f9e5c58ea08398bc4a63d" style="width: 100.0%; height: 100.0%;"><a href='https://twitter.com/PyladiesNigeria' target='_blank'>PyLadies Nigeria</a></div>`)[0];
+                popup_b436b430046cf7c41a8b90e08301bce0.setContent(html_f42495a9864f9e5c58ea08398bc4a63d);
+            
+        
+
+        circle_marker_40ea758b71cb338a9a3b1f1f5684e1ee.bindPopup(popup_b436b430046cf7c41a8b90e08301bce0)
+        ;
+
+        
+    
+    
+            circle_marker_40ea758b71cb338a9a3b1f1f5684e1ee.bindTooltip(
+                `<div>
+                     PyLadies Nigeria
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_427fd57db1e678428ef5f9b13a2abb34 = L.circleMarker(
+                [7.1066, 3.3352],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_06bd7ddf2d89881b9d4a7a257fc1bfc5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3703be192bd3606ea04a2f763d2cdede = $(`<div id="html_3703be192bd3606ea04a2f763d2cdede" style="width: 100.0%; height: 100.0%;"><a href='https://twitter.com/pyladiesojere' target='_blank'>PyLadies Ojere</a></div>`)[0];
+                popup_06bd7ddf2d89881b9d4a7a257fc1bfc5.setContent(html_3703be192bd3606ea04a2f763d2cdede);
+            
+        
+
+        circle_marker_427fd57db1e678428ef5f9b13a2abb34.bindPopup(popup_06bd7ddf2d89881b9d4a7a257fc1bfc5)
+        ;
+
+        
+    
+    
+            circle_marker_427fd57db1e678428ef5f9b13a2abb34.bindTooltip(
+                `<div>
+                     PyLadies Ojere
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4c683c9eb7808cf43ac39e2122a36e26 = L.circleMarker(
+                [26.5708, 128.0256],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_267bf61b9c20448c314ecfff3995d03f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eb54a202a7bc3c1f6a1b68bd57f45dcd = $(`<div id="html_eb54a202a7bc3c1f6a1b68bd57f45dcd" style="width: 100.0%; height: 100.0%;"><a href='https://twitter.com/PyLadiesOkinawa' target='_blank'>PyLadies Okinawa</a></div>`)[0];
+                popup_267bf61b9c20448c314ecfff3995d03f.setContent(html_eb54a202a7bc3c1f6a1b68bd57f45dcd);
+            
+        
+
+        circle_marker_4c683c9eb7808cf43ac39e2122a36e26.bindPopup(popup_267bf61b9c20448c314ecfff3995d03f)
+        ;
+
+        
+    
+    
+            circle_marker_4c683c9eb7808cf43ac39e2122a36e26.bindTooltip(
+                `<div>
+                     PyLadies Okinawa
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6d86fa36f97f7749885d247b8c865884 = L.circleMarker(
+                [34.9752, 138.3832],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_c4ba0350b2b7949dd1a2a0e2c5288a79 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d06605c2827b4e2b14509380f2ceec5e = $(`<div id="html_d06605c2827b4e2b14509380f2ceec5e" style="width: 100.0%; height: 100.0%;"><a href='https://pyladiesshizuoka.github.io/' target='_blank'>PyLadies Shizuoka</a></div>`)[0];
+                popup_c4ba0350b2b7949dd1a2a0e2c5288a79.setContent(html_d06605c2827b4e2b14509380f2ceec5e);
+            
+        
+
+        circle_marker_6d86fa36f97f7749885d247b8c865884.bindPopup(popup_c4ba0350b2b7949dd1a2a0e2c5288a79)
+        ;
+
+        
+    
+    
+            circle_marker_6d86fa36f97f7749885d247b8c865884.bindTooltip(
+                `<div>
+                     PyLadies Shizuoka
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_353131b4549281a28e266245e7823270 = L.circleMarker(
+                [-7.1219, -36.7247],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_19cef3a591827de70286898a341b5417 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e2a439376a9a33428874f28d9d26b311 = $(`<div id="html_e2a439376a9a33428874f28d9d26b311" style="width: 100.0%; height: 100.0%;"><a href='https://github.com/pyladiespb' target='_blank'>PyLadies Paraiba</a></div>`)[0];
+                popup_19cef3a591827de70286898a341b5417.setContent(html_e2a439376a9a33428874f28d9d26b311);
+            
+        
+
+        circle_marker_353131b4549281a28e266245e7823270.bindPopup(popup_19cef3a591827de70286898a341b5417)
+        ;
+
+        
+    
+    
+            circle_marker_353131b4549281a28e266245e7823270.bindTooltip(
+                `<div>
+                     PyLadies Paraiba
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c47d9975d0270e6c2c826c5ec67cf52b = L.circleMarker(
+                [52.2139, 21.0037],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_4c946c2cdf0dae740d574fcbc8e9d7b3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8ee3ff899c8f3c17e8684e003c616b19 = $(`<div id="html_8ee3ff899c8f3c17e8684e003c616b19" style="width: 100.0%; height: 100.0%;"><a href='https://pyladies.com/locations/pl' target='_blank'>PyLadies Poland</a></div>`)[0];
+                popup_4c946c2cdf0dae740d574fcbc8e9d7b3.setContent(html_8ee3ff899c8f3c17e8684e003c616b19);
+            
+        
+
+        circle_marker_c47d9975d0270e6c2c826c5ec67cf52b.bindPopup(popup_4c946c2cdf0dae740d574fcbc8e9d7b3)
+        ;
+
+        
+    
+    
+            circle_marker_c47d9975d0270e6c2c826c5ec67cf52b.bindTooltip(
+                `<div>
+                     PyLadies Poland
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_affd7d540e06361f96106a5cd5bd07b1 = L.circleMarker(
+                [45.5202, -122.6742],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_da20dedc38ee726ff7b81420cd273e52 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_10d853563390a20a7780a0ac0432497b = $(`<div id="html_10d853563390a20a7780a0ac0432497b" style="width: 100.0%; height: 100.0%;"><a href='http://pyladiespdx.github.io' target='_blank'>PyLadies Portland</a></div>`)[0];
+                popup_da20dedc38ee726ff7b81420cd273e52.setContent(html_10d853563390a20a7780a0ac0432497b);
+            
+        
+
+        circle_marker_affd7d540e06361f96106a5cd5bd07b1.bindPopup(popup_da20dedc38ee726ff7b81420cd273e52)
+        ;
+
+        
+    
+    
+            circle_marker_affd7d540e06361f96106a5cd5bd07b1.bindTooltip(
+                `<div>
+                     PyLadies Portland
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_08246390c86664e8263bcd74c96f4c08 = L.circleMarker(
+                [-30.0325, -51.2304],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_9936217ef06a3a96a7fc91e0bee56112 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_93ef915a176a0b71df5ffab3ea48955c = $(`<div id="html_93ef915a176a0b71df5ffab3ea48955c" style="width: 100.0%; height: 100.0%;"><a href='https://pyladiespoa.pythonanywhere.com' target='_blank'>PyLadies Porto Alegre</a></div>`)[0];
+                popup_9936217ef06a3a96a7fc91e0bee56112.setContent(html_93ef915a176a0b71df5ffab3ea48955c);
+            
+        
+
+        circle_marker_08246390c86664e8263bcd74c96f4c08.bindPopup(popup_9936217ef06a3a96a7fc91e0bee56112)
+        ;
+
+        
+    
+    
+            circle_marker_08246390c86664e8263bcd74c96f4c08.bindTooltip(
+                `<div>
+                     PyLadies Porto Alegre
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ac978b322a58349ef2087fc6b9a15629 = L.circleMarker(
+                [42.6639, 21.1641],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_9bd642040a280cca14b0987bb819d919 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ef9ff5a7540673f75814fc87476cd872 = $(`<div id="html_ef9ff5a7540673f75814fc87476cd872" style="width: 100.0%; height: 100.0%;"><a href='https://www.linkedin.com/company/pyladiesprishtina/' target='_blank'>PyLadies Prishtina</a></div>`)[0];
+                popup_9bd642040a280cca14b0987bb819d919.setContent(html_ef9ff5a7540673f75814fc87476cd872);
+            
+        
+
+        circle_marker_ac978b322a58349ef2087fc6b9a15629.bindPopup(popup_9bd642040a280cca14b0987bb819d919)
+        ;
+
+        
+    
+    
+            circle_marker_ac978b322a58349ef2087fc6b9a15629.bindTooltip(
+                `<div>
+                     PyLadies Prishtina
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4713892b121a8ea3fa10570a15657a13 = L.circleMarker(
+                [18.5214, 73.8545],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_60095d036562ada9d3375c66dfcec356 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2559288e26b1291f91fec24973edca99 = $(`<div id="html_2559288e26b1291f91fec24973edca99" style="width: 100.0%; height: 100.0%;"><a href='http://pune.pyladies.com/' target='_blank'>PyLadies Pune</a></div>`)[0];
+                popup_60095d036562ada9d3375c66dfcec356.setContent(html_2559288e26b1291f91fec24973edca99);
+            
+        
+
+        circle_marker_4713892b121a8ea3fa10570a15657a13.bindPopup(popup_60095d036562ada9d3375c66dfcec356)
+        ;
+
+        
+    
+    
+            circle_marker_4713892b121a8ea3fa10570a15657a13.bindTooltip(
+                `<div>
+                     PyLadies Pune
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0efcfff9c092db2c9a79eb7da7e2cd71 = L.circleMarker(
+                [-0.2202, -78.5123],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_fd880a71d95f816bc6f4b1264127fba9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_83035f4edf772a0ce196b8c3ff942b5f = $(`<div id="html_83035f4edf772a0ce196b8c3ff942b5f" style="width: 100.0%; height: 100.0%;"><a href='https://github.com/pyladies-ecuador' target='_blank'>PyLadies Quito</a></div>`)[0];
+                popup_fd880a71d95f816bc6f4b1264127fba9.setContent(html_83035f4edf772a0ce196b8c3ff942b5f);
+            
+        
+
+        circle_marker_0efcfff9c092db2c9a79eb7da7e2cd71.bindPopup(popup_fd880a71d95f816bc6f4b1264127fba9)
+        ;
+
+        
+    
+    
+            circle_marker_0efcfff9c092db2c9a79eb7da7e2cd71.bindTooltip(
+                `<div>
+                     PyLadies Quito
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e6588a95b03c49cae87d009cf8f67b6c = L.circleMarker(
+                [35.7804, -78.6391],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_1946d6955ee2f576ba9663b32c8e7d49 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5d9aec8b6b12705424ec9ab981f5e7d0 = $(`<div id="html_5d9aec8b6b12705424ec9ab981f5e7d0" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pyladies-rdu/' target='_blank'>PyLadies Raleigh-Durham</a></div>`)[0];
+                popup_1946d6955ee2f576ba9663b32c8e7d49.setContent(html_5d9aec8b6b12705424ec9ab981f5e7d0);
+            
+        
+
+        circle_marker_e6588a95b03c49cae87d009cf8f67b6c.bindPopup(popup_1946d6955ee2f576ba9663b32c8e7d49)
+        ;
+
+        
+    
+    
+            circle_marker_e6588a95b03c49cae87d009cf8f67b6c.bindTooltip(
+                `<div>
+                     PyLadies Raleigh-Durham
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_209d99a4dca48692582e7d8c26f94386 = L.circleMarker(
+                [-8.0585, -34.8848],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_d7c9cfa0e3950bdbe496243e78bed12d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_80c9b0e9de682b74c99f71bd8cc42fe6 = $(`<div id="html_80c9b0e9de682b74c99f71bd8cc42fe6" style="width: 100.0%; height: 100.0%;"><a href='http://brasil.pyladies.com' target='_blank'>PyLadies Recife</a></div>`)[0];
+                popup_d7c9cfa0e3950bdbe496243e78bed12d.setContent(html_80c9b0e9de682b74c99f71bd8cc42fe6);
+            
+        
+
+        circle_marker_209d99a4dca48692582e7d8c26f94386.bindPopup(popup_d7c9cfa0e3950bdbe496243e78bed12d)
+        ;
+
+        
+    
+    
+            circle_marker_209d99a4dca48692582e7d8c26f94386.bindTooltip(
+                `<div>
+                     PyLadies Recife
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_34ed4157f1cbe98445f4d64f9fb2d861 = L.circleMarker(
+                [-22.911, -43.2094],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_ec948cbaceba155cd0e0cdf70275b88f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7c1bc6487560dd8f429e14881c2bf3e8 = $(`<div id="html_7c1bc6487560dd8f429e14881c2bf3e8" style="width: 100.0%; height: 100.0%;"><a href='http://brasil.pyladies.com' target='_blank'>PyLadies Rio de Janeiro</a></div>`)[0];
+                popup_ec948cbaceba155cd0e0cdf70275b88f.setContent(html_7c1bc6487560dd8f429e14881c2bf3e8);
+            
+        
+
+        circle_marker_34ed4157f1cbe98445f4d64f9fb2d861.bindPopup(popup_ec948cbaceba155cd0e0cdf70275b88f)
+        ;
+
+        
+    
+    
+            circle_marker_34ed4157f1cbe98445f4d64f9fb2d861.bindTooltip(
+                `<div>
+                     PyLadies Rio de Janeiro
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0f25747993630121f3491d4ede2d3845 = L.circleMarker(
+                [59.9607, 30.1587],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_de39737df3d71abdedfa6f1bc5f3876c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0fdd1d706807a046ec280e9a5fa56b32 = $(`<div id="html_0fdd1d706807a046ec280e9a5fa56b32" style="width: 100.0%; height: 100.0%;"><a href='http://spb.pyladies.com' target='_blank'>PyLadies Saint Petersburg</a></div>`)[0];
+                popup_de39737df3d71abdedfa6f1bc5f3876c.setContent(html_0fdd1d706807a046ec280e9a5fa56b32);
+            
+        
+
+        circle_marker_0f25747993630121f3491d4ede2d3845.bindPopup(popup_de39737df3d71abdedfa6f1bc5f3876c)
+        ;
+
+        
+    
+    
+            circle_marker_0f25747993630121f3491d4ede2d3845.bindTooltip(
+                `<div>
+                     PyLadies Saint Petersburg
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_110847f426426039a94de94968b5d55d = L.circleMarker(
+                [-12.9822, -38.4813],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_6c8ca7a7e173fb003442b7c9d66abafa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2f553e643d1e7cfa4fd48bdf96aca574 = $(`<div id="html_2f553e643d1e7cfa4fd48bdf96aca574" style="width: 100.0%; height: 100.0%;"><a href='https://pyladiessalvador.github.io/' target='_blank'>PyLadies Salvador</a></div>`)[0];
+                popup_6c8ca7a7e173fb003442b7c9d66abafa.setContent(html_2f553e643d1e7cfa4fd48bdf96aca574);
+            
+        
+
+        circle_marker_110847f426426039a94de94968b5d55d.bindPopup(popup_6c8ca7a7e173fb003442b7c9d66abafa)
+        ;
+
+        
+    
+    
+            circle_marker_110847f426426039a94de94968b5d55d.bindTooltip(
+                `<div>
+                     PyLadies Salvador
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ed920aa593fb1245623446e4329c0d50 = L.circleMarker(
+                [32.7174, -117.1628],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_c5d673049d8c51d54c326860d58994ab = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1df10a1e5faf0b256f3dddb7398bbb25 = $(`<div id="html_1df10a1e5faf0b256f3dddb7398bbb25" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/sd-pyladies/' target='_blank'>PyLadies San Diego</a></div>`)[0];
+                popup_c5d673049d8c51d54c326860d58994ab.setContent(html_1df10a1e5faf0b256f3dddb7398bbb25);
+            
+        
+
+        circle_marker_ed920aa593fb1245623446e4329c0d50.bindPopup(popup_c5d673049d8c51d54c326860d58994ab)
+        ;
+
+        
+    
+    
+            circle_marker_ed920aa593fb1245623446e4329c0d50.bindTooltip(
+                `<div>
+                     PyLadies San Diego
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9ff53b8627e4d3ff82a0d9abbc3b7c4d = L.circleMarker(
+                [37.0501, -121.9906],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_d04bc1ec8391ff2cc51802addf7cd185 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8b6436561e0ec8ea2b559c7c6b8d3b3c = $(`<div id="html_8b6436561e0ec8ea2b559c7c6b8d3b3c" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyLadiesSC/' target='_blank'>PyLadies Santa Cruz</a></div>`)[0];
+                popup_d04bc1ec8391ff2cc51802addf7cd185.setContent(html_8b6436561e0ec8ea2b559c7c6b8d3b3c);
+            
+        
+
+        circle_marker_9ff53b8627e4d3ff82a0d9abbc3b7c4d.bindPopup(popup_d04bc1ec8391ff2cc51802addf7cd185)
+        ;
+
+        
+    
+    
+            circle_marker_9ff53b8627e4d3ff82a0d9abbc3b7c4d.bindTooltip(
+                `<div>
+                     PyLadies Santa Cruz
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_eb65bc7a988813a5fab5a983d4c5c698 = L.circleMarker(
+                [11.2321, -74.1951],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_8eac288042146936cc281abfd864cdc3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7602fbbee2e0aa569771c1c873217cdd = $(`<div id="html_7602fbbee2e0aa569771c1c873217cdd" style="width: 100.0%; height: 100.0%;"><a href='https://www.instagram.com/pyladiessmr/' target='_blank'>PyLadies Santa Marta</a></div>`)[0];
+                popup_8eac288042146936cc281abfd864cdc3.setContent(html_7602fbbee2e0aa569771c1c873217cdd);
+            
+        
+
+        circle_marker_eb65bc7a988813a5fab5a983d4c5c698.bindPopup(popup_8eac288042146936cc281abfd864cdc3)
+        ;
+
+        
+    
+    
+            circle_marker_eb65bc7a988813a5fab5a983d4c5c698.bindTooltip(
+                `<div>
+                     PyLadies Santa Marta
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ac09eb09389abd1b7b00c9270e77f1ac = L.circleMarker(
+                [-22.018, -47.8912],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_1d1e1115de36e9ddc82c7af2fe7cf42b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7afa952a6e12dd537f9c7250336eb1f8 = $(`<div id="html_7afa952a6e12dd537f9c7250336eb1f8" style="width: 100.0%; height: 100.0%;"><a href='http://brasil.pyladies.com' target='_blank'>PyLadies Sao Carlos</a></div>`)[0];
+                popup_1d1e1115de36e9ddc82c7af2fe7cf42b.setContent(html_7afa952a6e12dd537f9c7250336eb1f8);
+            
+        
+
+        circle_marker_ac09eb09389abd1b7b00c9270e77f1ac.bindPopup(popup_1d1e1115de36e9ddc82c7af2fe7cf42b)
+        ;
+
+        
+    
+    
+            circle_marker_ac09eb09389abd1b7b00c9270e77f1ac.bindTooltip(
+                `<div>
+                     PyLadies Sao Carlos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d5c8a7ee6932ce378d6ce77b022221d5 = L.circleMarker(
+                [-2.5295, -44.2964],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_87204bec9a4c5269cb9e245ab5a70627 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_55392ed3f98db30b64d0c28967d2d2ac = $(`<div id="html_55392ed3f98db30b64d0c28967d2d2ac" style="width: 100.0%; height: 100.0%;"><a href='https://facebook.com/PyLadiesSLZ' target='_blank'>PyLadies Sao Luis</a></div>`)[0];
+                popup_87204bec9a4c5269cb9e245ab5a70627.setContent(html_55392ed3f98db30b64d0c28967d2d2ac);
+            
+        
+
+        circle_marker_d5c8a7ee6932ce378d6ce77b022221d5.bindPopup(popup_87204bec9a4c5269cb9e245ab5a70627)
+        ;
+
+        
+    
+    
+            circle_marker_d5c8a7ee6932ce378d6ce77b022221d5.bindTooltip(
+                `<div>
+                     PyLadies Sao Luis
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c71cb747ef185e31aa9854879e5d2b5c = L.circleMarker(
+                [-23.5003, -47.4583],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_bfacf57cdcaa1cb024fe1f3b24368f77 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d528c4a2f2486e160938ada976da6d1b = $(`<div id="html_d528c4a2f2486e160938ada976da6d1b" style="width: 100.0%; height: 100.0%;"><a href='https://pyladies.com/locations/sorocaba' target='_blank'>PyLadies Sorocaba</a></div>`)[0];
+                popup_bfacf57cdcaa1cb024fe1f3b24368f77.setContent(html_d528c4a2f2486e160938ada976da6d1b);
+            
+        
+
+        circle_marker_c71cb747ef185e31aa9854879e5d2b5c.bindPopup(popup_bfacf57cdcaa1cb024fe1f3b24368f77)
+        ;
+
+        
+    
+    
+            circle_marker_c71cb747ef185e31aa9854879e5d2b5c.bindTooltip(
+                `<div>
+                     PyLadies Sorocaba
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fec75e8a3a6540ee123d6822dae6bb8c = L.circleMarker(
+                [1.2899, 103.8519],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_6d7db7e374214055e23bac3c92191e84 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_184bd73f92385516433834fcbd77eb94 = $(`<div id="html_184bd73f92385516433834fcbd77eb94" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyLadies-SG/' target='_blank'>PyLadies Singapore</a></div>`)[0];
+                popup_6d7db7e374214055e23bac3c92191e84.setContent(html_184bd73f92385516433834fcbd77eb94);
+            
+        
+
+        circle_marker_fec75e8a3a6540ee123d6822dae6bb8c.bindPopup(popup_6d7db7e374214055e23bac3c92191e84)
+        ;
+
+        
+    
+    
+            circle_marker_fec75e8a3a6540ee123d6822dae6bb8c.bindTooltip(
+                `<div>
+                     PyLadies Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_95f550e14dfbd54cafb1dca07f136ea4 = L.circleMarker(
+                [40.4237, -3.6899],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_b1f82fc5337f03adc981d1cbf4f41b33 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_409e479f3e9323ceab8d83870daf16c9 = $(`<div id="html_409e479f3e9323ceab8d83870daf16c9" style="width: 100.0%; height: 100.0%;"><a href='https://twitter.com/PyLadies_ES' target='_blank'>PyLadies Spain</a></div>`)[0];
+                popup_b1f82fc5337f03adc981d1cbf4f41b33.setContent(html_409e479f3e9323ceab8d83870daf16c9);
+            
+        
+
+        circle_marker_95f550e14dfbd54cafb1dca07f136ea4.bindPopup(popup_b1f82fc5337f03adc981d1cbf4f41b33)
+        ;
+
+        
+    
+    
+            circle_marker_95f550e14dfbd54cafb1dca07f136ea4.bindTooltip(
+                `<div>
+                     PyLadies Spain
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bea9f69f912d4ad706c01a6c1896b5f4 = L.circleMarker(
+                [-23.1128, -45.4467],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_0bca5bdb6e98599beeeef0f17cb8a3b0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_79770b4c7a805c485f97502ffb4fc61c = $(`<div id="html_79770b4c7a805c485f97502ffb4fc61c" style="width: 100.0%; height: 100.0%;"><a href='https://pyladies.com/locations/' target='_blank'>PyLadies Sul de Minas</a></div>`)[0];
+                popup_0bca5bdb6e98599beeeef0f17cb8a3b0.setContent(html_79770b4c7a805c485f97502ffb4fc61c);
+            
+        
+
+        circle_marker_bea9f69f912d4ad706c01a6c1896b5f4.bindPopup(popup_0bca5bdb6e98599beeeef0f17cb8a3b0)
+        ;
+
+        
+    
+    
+            circle_marker_bea9f69f912d4ad706c01a6c1896b5f4.bindTooltip(
+                `<div>
+                     PyLadies Sul de Minas
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_79db1700497903703da7656a0048594d = L.circleMarker(
+                [-33.8698, 151.2083],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_2eb9a3bd258ff045cfe22688b0d92d15 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_970cd985bb535009422c5cfae080f7b9 = $(`<div id="html_970cd985bb535009422c5cfae080f7b9" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/Sydney-PyLadies/' target='_blank'>PyLadies Sydney</a></div>`)[0];
+                popup_2eb9a3bd258ff045cfe22688b0d92d15.setContent(html_970cd985bb535009422c5cfae080f7b9);
+            
+        
+
+        circle_marker_79db1700497903703da7656a0048594d.bindPopup(popup_2eb9a3bd258ff045cfe22688b0d92d15)
+        ;
+
+        
+    
+    
+            circle_marker_79db1700497903703da7656a0048594d.bindTooltip(
+                `<div>
+                     PyLadies Sydney
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3e16ede378f3aaa255016de09285c6a1 = L.circleMarker(
+                [25.0375, 121.5637],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_978a7be8cf42fa9e77946c378fb0b8d1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_68c9660d2b9b775568617d2b72082068 = $(`<div id="html_68c9660d2b9b775568617d2b72082068" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyLadiesTW/' target='_blank'>PyLadies Taiwan</a></div>`)[0];
+                popup_978a7be8cf42fa9e77946c378fb0b8d1.setContent(html_68c9660d2b9b775568617d2b72082068);
+            
+        
+
+        circle_marker_3e16ede378f3aaa255016de09285c6a1.bindPopup(popup_978a7be8cf42fa9e77946c378fb0b8d1)
+        ;
+
+        
+    
+    
+            circle_marker_3e16ede378f3aaa255016de09285c6a1.bindTooltip(
+                `<div>
+                     PyLadies Taiwan
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c4859fbf2955d28c15b660eda7b1a289 = L.circleMarker(
+                [-5.0875, -42.805],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_0f87f3694212f5caf9b56434a76715e4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cbc25db6af2c868ba0e0de6a146fbe52 = $(`<div id="html_cbc25db6af2c868ba0e0de6a146fbe52" style="width: 100.0%; height: 100.0%;"><a href='https://pyladiesteresina.github.io/' target='_blank'>PyLadies Teresina</a></div>`)[0];
+                popup_0f87f3694212f5caf9b56434a76715e4.setContent(html_cbc25db6af2c868ba0e0de6a146fbe52);
+            
+        
+
+        circle_marker_c4859fbf2955d28c15b660eda7b1a289.bindPopup(popup_0f87f3694212f5caf9b56434a76715e4)
+        ;
+
+        
+    
+    
+            circle_marker_c4859fbf2955d28c15b660eda7b1a289.bindTooltip(
+                `<div>
+                     PyLadies Teresina
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3bca415da6400af27d30dadfbdfba29c = L.circleMarker(
+                [41.3281, 19.8184],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_742fffba53fd93e31b7ef2b893afe16a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5ac90d5aab9acb7a57a37948fdaeda79 = $(`<div id="html_5ac90d5aab9acb7a57a37948fdaeda79" style="width: 100.0%; height: 100.0%;"><a href='https://github.com/PyLadiesTirana' target='_blank'>PyLadies Tirana</a></div>`)[0];
+                popup_742fffba53fd93e31b7ef2b893afe16a.setContent(html_5ac90d5aab9acb7a57a37948fdaeda79);
+            
+        
+
+        circle_marker_3bca415da6400af27d30dadfbdfba29c.bindPopup(popup_742fffba53fd93e31b7ef2b893afe16a)
+        ;
+
+        
+    
+    
+            circle_marker_3bca415da6400af27d30dadfbdfba29c.bindTooltip(
+                `<div>
+                     PyLadies Tirana
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5df6fe6189ec70177494788725c64462 = L.circleMarker(
+                [35.6769, 139.7639],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_bd548792e587c71d8e1dc4ea3db20496 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cbc4a024b34d31dd58afbcc7b76d2688 = $(`<div id="html_cbc4a024b34d31dd58afbcc7b76d2688" style="width: 100.0%; height: 100.0%;"><a href='http://tokyo.pyladies.com/' target='_blank'>PyLadies Tokyo</a></div>`)[0];
+                popup_bd548792e587c71d8e1dc4ea3db20496.setContent(html_cbc4a024b34d31dd58afbcc7b76d2688);
+            
+        
+
+        circle_marker_5df6fe6189ec70177494788725c64462.bindPopup(popup_bd548792e587c71d8e1dc4ea3db20496)
+        ;
+
+        
+    
+    
+            circle_marker_5df6fe6189ec70177494788725c64462.bindTooltip(
+                `<div>
+                     PyLadies Tokyo
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2684933a9ef8d2ce0e4621fe780847eb = L.circleMarker(
+                [43.6535, -79.3839],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_49b195635e46acf7d4ba99650f491bd5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6b9ce0651d33de8d738490592634aed9 = $(`<div id="html_6b9ce0651d33de8d738490592634aed9" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/Pyladies-Toronto/' target='_blank'>PyLadies Toronto</a></div>`)[0];
+                popup_49b195635e46acf7d4ba99650f491bd5.setContent(html_6b9ce0651d33de8d738490592634aed9);
+            
+        
+
+        circle_marker_2684933a9ef8d2ce0e4621fe780847eb.bindPopup(popup_49b195635e46acf7d4ba99650f491bd5)
+        ;
+
+        
+    
+    
+            circle_marker_2684933a9ef8d2ce0e4621fe780847eb.bindTooltip(
+                `<div>
+                     PyLadies Toronto
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7bf5478b1bd4518f3d4b9b725ca8c260 = L.circleMarker(
+                [36.8002, 10.1858],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_c05e81a52d0982b4a305d0a5dd92715b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c9f44baf11b75a7b64e73d7da515ead6 = $(`<div id="html_c9f44baf11b75a7b64e73d7da515ead6" style="width: 100.0%; height: 100.0%;"><a href='https://github.com/PyLadiesTunis' target='_blank'>PyLadies Tunis</a></div>`)[0];
+                popup_c05e81a52d0982b4a305d0a5dd92715b.setContent(html_c9f44baf11b75a7b64e73d7da515ead6);
+            
+        
+
+        circle_marker_7bf5478b1bd4518f3d4b9b725ca8c260.bindPopup(popup_c05e81a52d0982b4a305d0a5dd92715b)
+        ;
+
+        
+    
+    
+            circle_marker_7bf5478b1bd4518f3d4b9b725ca8c260.bindTooltip(
+                `<div>
+                     PyLadies Tunis
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8c42ad1d62a272e839a7a7efe7c433a5 = L.circleMarker(
+                [-34.9059, -56.1913],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_93b7d17bb4b346325fb7a24182500b72 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2631d4e704a0b298efe32e8168554280 = $(`<div id="html_2631d4e704a0b298efe32e8168554280" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyLadiesUy/' target='_blank'>PyLadies Uruguay</a></div>`)[0];
+                popup_93b7d17bb4b346325fb7a24182500b72.setContent(html_2631d4e704a0b298efe32e8168554280);
+            
+        
+
+        circle_marker_8c42ad1d62a272e839a7a7efe7c433a5.bindPopup(popup_93b7d17bb4b346325fb7a24182500b72)
+        ;
+
+        
+    
+    
+            circle_marker_8c42ad1d62a272e839a7a7efe7c433a5.bindTooltip(
+                `<div>
+                     PyLadies Uruguay
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0c072443f120c08112e2b7d43112541f = L.circleMarker(
+                [-22.5305, -44.1441],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_2d56e9d1f14c536c3d45a01bee9cd82a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e42280054454d16c003818b7618f8300 = $(`<div id="html_e42280054454d16c003818b7618f8300" style="width: 100.0%; height: 100.0%;"><a href='https://github.com/pyladiesvale' target='_blank'>PyLadies Vale do Paraiba</a></div>`)[0];
+                popup_2d56e9d1f14c536c3d45a01bee9cd82a.setContent(html_e42280054454d16c003818b7618f8300);
+            
+        
+
+        circle_marker_0c072443f120c08112e2b7d43112541f.bindPopup(popup_2d56e9d1f14c536c3d45a01bee9cd82a)
+        ;
+
+        
+    
+    
+            circle_marker_0c072443f120c08112e2b7d43112541f.bindTooltip(
+                `<div>
+                     PyLadies Vale do Paraiba
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_50ca9e860d46041346f42c4fc78737d2 = L.circleMarker(
+                [48.2084, 16.3725],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_f46890e9bbe209aeee07faf25c13f570 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7a6a8cde4af53462e41067b1c931e32d = $(`<div id="html_7a6a8cde4af53462e41067b1c931e32d" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pyladies-vienna/' target='_blank'>PyLadies Vienna</a></div>`)[0];
+                popup_f46890e9bbe209aeee07faf25c13f570.setContent(html_7a6a8cde4af53462e41067b1c931e32d);
+            
+        
+
+        circle_marker_50ca9e860d46041346f42c4fc78737d2.bindPopup(popup_f46890e9bbe209aeee07faf25c13f570)
+        ;
+
+        
+    
+    
+            circle_marker_50ca9e860d46041346f42c4fc78737d2.bindTooltip(
+                `<div>
+                     PyLadies Vienna
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6c1e1c82763d992ce1315bf0e1431611 = L.circleMarker(
+                [38.8951, -77.0364],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_6027adedf096067a0c6bc68f41b95381 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6fa38614ccecb141092034aa880a162a = $(`<div id="html_6fa38614ccecb141092034aa880a162a" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/dc-pyladies/' target='_blank'>PyLadies Washington DC</a></div>`)[0];
+                popup_6027adedf096067a0c6bc68f41b95381.setContent(html_6fa38614ccecb141092034aa880a162a);
+            
+        
+
+        circle_marker_6c1e1c82763d992ce1315bf0e1431611.bindPopup(popup_6027adedf096067a0c6bc68f41b95381)
+        ;
+
+        
+    
+    
+            circle_marker_6c1e1c82763d992ce1315bf0e1431611.bindTooltip(
+                `<div>
+                     PyLadies Washington DC
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bc9fb32e98403da92814fcec3c14fd26 = L.circleMarker(
+                [11.0248, 7.6519],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_c4b0a48ecb6721d4b67bb41a26fa8e81 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1b1f7b235436e7dbd44f2b571d161422 = $(`<div id="html_1b1f7b235436e7dbd44f2b571d161422" style="width: 100.0%; height: 100.0%;"><a href='mailto:zaria@pyladies.com' target='_blank'>PyLadies Zaria</a></div>`)[0];
+                popup_c4b0a48ecb6721d4b67bb41a26fa8e81.setContent(html_1b1f7b235436e7dbd44f2b571d161422);
+            
+        
+
+        circle_marker_bc9fb32e98403da92814fcec3c14fd26.bindPopup(popup_c4b0a48ecb6721d4b67bb41a26fa8e81)
+        ;
+
+        
+    
+    
+            circle_marker_bc9fb32e98403da92814fcec3c14fd26.bindTooltip(
+                `<div>
+                     PyLadies Zaria
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1fcb12fe6e3fa27c825edd20ecf3387b = L.circleMarker(
+                [-22.7592, -43.4509],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_c178b6d1b4c9ffcd77aa648165e9c5fa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_365a42060d85612f8941abbb42cafd23 = $(`<div id="html_365a42060d85612f8941abbb42cafd23" style="width: 100.0%; height: 100.0%;"><a href='https://facebook.com/pyladiesrural' target='_blank'>PyLadies Nova Iguacu</a></div>`)[0];
+                popup_c178b6d1b4c9ffcd77aa648165e9c5fa.setContent(html_365a42060d85612f8941abbb42cafd23);
+            
+        
+
+        circle_marker_1fcb12fe6e3fa27c825edd20ecf3387b.bindPopup(popup_c178b6d1b4c9ffcd77aa648165e9c5fa)
+        ;
+
+        
+    
+    
+            circle_marker_1fcb12fe6e3fa27c825edd20ecf3387b.bindTooltip(
+                `<div>
+                     PyLadies Nova Iguacu
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_03c5bd07caa9cb334fa77a1f35abd932 = L.circleMarker(
+                [6.3204, -10.806],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_9a2a5b6d3d8ecd5b9389fe89e76e26ec = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_54cf8611262609fca0205191f9b797a0 = $(`<div id="html_54cf8611262609fca0205191f9b797a0" style="width: 100.0%; height: 100.0%;"><a href='mailto:monrovia@pyladies.com' target='_blank'>PyLadies Monrovia</a></div>`)[0];
+                popup_9a2a5b6d3d8ecd5b9389fe89e76e26ec.setContent(html_54cf8611262609fca0205191f9b797a0);
+            
+        
+
+        circle_marker_03c5bd07caa9cb334fa77a1f35abd932.bindPopup(popup_9a2a5b6d3d8ecd5b9389fe89e76e26ec)
+        ;
+
+        
+    
+    
+            circle_marker_03c5bd07caa9cb334fa77a1f35abd932.bindTooltip(
+                `<div>
+                     PyLadies Monrovia
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_15d0b0e3eaabd3a77acc8f3957a6d762 = L.circleMarker(
+                [5.4897, 7.0342],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_57e70f37188d00393adf93f174523205 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_68e1869bfff6244fea5ba6c6f6e93255 = $(`<div id="html_68e1869bfff6244fea5ba6c6f6e93255" style="width: 100.0%; height: 100.0%;"><a href='https://pyladies.com/locations/IN' target='_blank'>PyLadies Imo</a></div>`)[0];
+                popup_57e70f37188d00393adf93f174523205.setContent(html_68e1869bfff6244fea5ba6c6f6e93255);
+            
+        
+
+        circle_marker_15d0b0e3eaabd3a77acc8f3957a6d762.bindPopup(popup_57e70f37188d00393adf93f174523205)
+        ;
+
+        
+    
+    
+            circle_marker_15d0b0e3eaabd3a77acc8f3957a6d762.bindTooltip(
+                `<div>
+                     PyLadies Imo
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d196d3b8abf83e9e91a60770ece25593 = L.circleMarker(
+                [6.1859, 6.7297],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_82e661ac24e5610d85292ac72f4e0e97 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c5e230787dfc528219ea75a6d30a4766 = $(`<div id="html_c5e230787dfc528219ea75a6d30a4766" style="width: 100.0%; height: 100.0%;"><a href='https://facebook.com/asabapyladies' target='_blank'>PyLadies Asaba</a></div>`)[0];
+                popup_82e661ac24e5610d85292ac72f4e0e97.setContent(html_c5e230787dfc528219ea75a6d30a4766);
+            
+        
+
+        circle_marker_d196d3b8abf83e9e91a60770ece25593.bindPopup(popup_82e661ac24e5610d85292ac72f4e0e97)
+        ;
+
+        
+    
+    
+            circle_marker_d196d3b8abf83e9e91a60770ece25593.bindTooltip(
+                `<div>
+                     PyLadies Asaba
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7818eb8236e5f47b0c8cd26af0329c3c = L.circleMarker(
+                [14.6416, -90.5133],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_edef1eff7123109b4bbae6fa973b878e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c0790b5a93c5e2d4709c7bab1019047d = $(`<div id="html_c0790b5a93c5e2d4709c7bab1019047d" style="width: 100.0%; height: 100.0%;"><a href='https://facebook.com/PyladiesGTCity' target='_blank'>PyLadies Guatemala City</a></div>`)[0];
+                popup_edef1eff7123109b4bbae6fa973b878e.setContent(html_c0790b5a93c5e2d4709c7bab1019047d);
+            
+        
+
+        circle_marker_7818eb8236e5f47b0c8cd26af0329c3c.bindPopup(popup_edef1eff7123109b4bbae6fa973b878e)
+        ;
+
+        
+    
+    
+            circle_marker_7818eb8236e5f47b0c8cd26af0329c3c.bindTooltip(
+                `<div>
+                     PyLadies Guatemala City
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e5caed54ef629fec0b8b686b365e1dcc = L.circleMarker(
+                [-17.5834, -71.2359],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_9fd5e01d6c0d3b8d9f4d47fa7dff6017 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_538e3b987911f2328fe89f19f2b4ec87 = $(`<div id="html_538e3b987911f2328fe89f19f2b4ec87" style="width: 100.0%; height: 100.0%;"><a href='https://github.com/PyLadiesIlo' target='_blank'>PyLadies Ilo</a></div>`)[0];
+                popup_9fd5e01d6c0d3b8d9f4d47fa7dff6017.setContent(html_538e3b987911f2328fe89f19f2b4ec87);
+            
+        
+
+        circle_marker_e5caed54ef629fec0b8b686b365e1dcc.bindPopup(popup_9fd5e01d6c0d3b8d9f4d47fa7dff6017)
+        ;
+
+        
+    
+    
+            circle_marker_e5caed54ef629fec0b8b686b365e1dcc.bindTooltip(
+                `<div>
+                     PyLadies Ilo
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_962dfed6f68bc4801d734a7824e55a69 = L.circleMarker(
+                [8.9714, -79.5342],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_084ed9f44245440722f0a8a78c528921 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f19b0a70714c521f19a8f0feaa9d89af = $(`<div id="html_f19b0a70714c521f19a8f0feaa9d89af" style="width: 100.0%; height: 100.0%;"><a href='https://twitter.com/PyLadiesPanama' target='_blank'>PyLadies Panama</a></div>`)[0];
+                popup_084ed9f44245440722f0a8a78c528921.setContent(html_f19b0a70714c521f19a8f0feaa9d89af);
+            
+        
+
+        circle_marker_962dfed6f68bc4801d734a7824e55a69.bindPopup(popup_084ed9f44245440722f0a8a78c528921)
+        ;
+
+        
+    
+    
+            circle_marker_962dfed6f68bc4801d734a7824e55a69.bindTooltip(
+                `<div>
+                     PyLadies Panama
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1dd8fdd580806bd49d68203833b5e803 = L.circleMarker(
+                [18.9331, -99.26],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_133f51370406fd81ef3660105bd6d5ba = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_de17c04f3d4d7cba9475e745741e97fb = $(`<div id="html_de17c04f3d4d7cba9475e745741e97fb" style="width: 100.0%; height: 100.0%;"><a href='https://pyladies-cuernavaca.quarto.pub/web/' target='_blank'>PyLadies Cuernavaca</a></div>`)[0];
+                popup_133f51370406fd81ef3660105bd6d5ba.setContent(html_de17c04f3d4d7cba9475e745741e97fb);
+            
+        
+
+        circle_marker_1dd8fdd580806bd49d68203833b5e803.bindPopup(popup_133f51370406fd81ef3660105bd6d5ba)
+        ;
+
+        
+    
+    
+            circle_marker_1dd8fdd580806bd49d68203833b5e803.bindTooltip(
+                `<div>
+                     PyLadies Cuernavaca
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8e45c1119351483a719df58609a60208 = L.circleMarker(
+                [22.6203, 120.312],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_8d8f2cd04ab612512095bdff93551e25 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b6340e166fcd2576174036f19c6970e2 = $(`<div id="html_b6340e166fcd2576174036f19c6970e2" style="width: 100.0%; height: 100.0%;"><a href='https://kaohsiung.pyladies.com' target='_blank'>PyLadies Kaohsiung</a></div>`)[0];
+                popup_8d8f2cd04ab612512095bdff93551e25.setContent(html_b6340e166fcd2576174036f19c6970e2);
+            
+        
+
+        circle_marker_8e45c1119351483a719df58609a60208.bindPopup(popup_8d8f2cd04ab612512095bdff93551e25)
+        ;
+
+        
+    
+    
+            circle_marker_8e45c1119351483a719df58609a60208.bindTooltip(
+                `<div>
+                     PyLadies Kaohsiung
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_474408f20b957add401a136a59101eb9 = L.circleMarker(
+                [-7.7953, 110.3673],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_c016f26d95b58420df196a56b3b254eb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_aaee17d53c265948f29ca6401a459477 = $(`<div id="html_aaee17d53c265948f29ca6401a459477" style="width: 100.0%; height: 100.0%;"><a href='https://www.instagram.com/pyladies.yk/' target='_blank'>PyLadies Yogyakarta</a></div>`)[0];
+                popup_c016f26d95b58420df196a56b3b254eb.setContent(html_aaee17d53c265948f29ca6401a459477);
+            
+        
+
+        circle_marker_474408f20b957add401a136a59101eb9.bindPopup(popup_c016f26d95b58420df196a56b3b254eb)
+        ;
+
+        
+    
+    
+            circle_marker_474408f20b957add401a136a59101eb9.bindTooltip(
+                `<div>
+                     PyLadies Yogyakarta
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2e4a89cb796f113b0cf444d982217429 = L.circleMarker(
+                [52.2053, 0.1218],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_8ec56242ca3c6229e8f31971980a7f71);
+        
+    
+        var popup_b93bae9fe48ec1ba54b4f5dd68c92ab8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e05a6bce246fdd916764b7a4a4359b57 = $(`<div id="html_e05a6bce246fdd916764b7a4a4359b57" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/campug/' target='_blank'>CamPUG</a></div>`)[0];
+                popup_b93bae9fe48ec1ba54b4f5dd68c92ab8.setContent(html_e05a6bce246fdd916764b7a4a4359b57);
+            
+        
+
+        circle_marker_2e4a89cb796f113b0cf444d982217429.bindPopup(popup_b93bae9fe48ec1ba54b4f5dd68c92ab8)
+        ;
+
+        
+    
+    
+            circle_marker_2e4a89cb796f113b0cf444d982217429.bindTooltip(
+                `<div>
+                     CamPUG
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
         
 </script>
 </html>

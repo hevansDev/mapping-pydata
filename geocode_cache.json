@@ -1532,6 +1532,21 @@
       "lat": -31.9558967,
       "lon": 115.8605784,
       "display_name": "Perth, Western Australia, 6000, Australia"
+    },
+    "Noida": {
+      "lat": 28.5706333,
+      "lon": 77.3272147,
+      "display_name": "Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, India"
+    },
+    "Allahabad": {
+      "lat": 25.4381302,
+      "lon": 81.8338005,
+      "display_name": "Prayagraj, Allahabad, Prayagraj, Uttar Pradesh, 211001, India"
+    },
+    "Nagpur": {
+      "lat": 21.1498134,
+      "lon": 79.0820556,
+      "display_name": "Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, India"
     }
   }
 }
