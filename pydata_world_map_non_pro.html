@@ -16,7 +16,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_73efb3b7319de9c183b36c83f90249df {
+                #map_5ede6902ed882eb80b92ad6cc5aca9c4 {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -254,6 +254,9 @@
             </script>
 
         
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
 </head>
 <body>
     
@@ -299,14 +302,14 @@
     </script>
     
     
-            <div class="folium-map" id="map_73efb3b7319de9c183b36c83f90249df" ></div>
+            <div class="folium-map" id="map_5ede6902ed882eb80b92ad6cc5aca9c4" ></div>
         
 </body>
 <script>
     
     
-            var map_73efb3b7319de9c183b36c83f90249df = L.map(
-                "map_73efb3b7319de9c183b36c83f90249df",
+            var map_5ede6902ed882eb80b92ad6cc5aca9c4 = L.map(
+                "map_5ede6902ed882eb80b92ad6cc5aca9c4",
                 {
                     center: [30.0, 0.0],
                     crs: L.CRS.EPSG3857,
@@ -323,7 +326,7 @@
 
         
     
-            var tile_layer_a185c69f533f53bc12109ffe360e0ec9 = L.tileLayer(
+            var tile_layer_b738ee34a99b01456838e286bd65e520 = L.tileLayer(
                 "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
                 {
   "minZoom": 0,
@@ -340,33 +343,33 @@
             );
         
     
-            tile_layer_a185c69f533f53bc12109ffe360e0ec9.addTo(map_73efb3b7319de9c183b36c83f90249df);
+            tile_layer_b738ee34a99b01456838e286bd65e520.addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-            var circle_marker_7e38de566b76ff5a5935906af1dc86f7 = L.circleMarker(
+            var circle_marker_150f2b4caa3e89b2457507fadbb68eec = L.circleMarker(
                 [34.0522342, -118.2436849],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_3b18934d711f2991111261aaa5bca7e9 = L.popup({
+        var popup_31b6eb1885aea5531f211dc6e8fc1d5c = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_2e1c73545d9e46aff113c8c45f0f9db9 = $(`<div id="html_2e1c73545d9e46aff113c8c45f0f9db9" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-socal' target='_blank'>PyData SoCal</a></div>`)[0];
-                popup_3b18934d711f2991111261aaa5bca7e9.setContent(html_2e1c73545d9e46aff113c8c45f0f9db9);
+                var html_2b823a8f1a9829a0f0cc7403e4fc08ff = $(`<div id="html_2b823a8f1a9829a0f0cc7403e4fc08ff" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-socal' target='_blank'>PyData SoCal</a></div>`)[0];
+                popup_31b6eb1885aea5531f211dc6e8fc1d5c.setContent(html_2b823a8f1a9829a0f0cc7403e4fc08ff);
             
         
 
-        circle_marker_7e38de566b76ff5a5935906af1dc86f7.bindPopup(popup_3b18934d711f2991111261aaa5bca7e9)
+        circle_marker_150f2b4caa3e89b2457507fadbb68eec.bindPopup(popup_31b6eb1885aea5531f211dc6e8fc1d5c)
         ;
 
         
     
     
-            circle_marker_7e38de566b76ff5a5935906af1dc86f7.bindTooltip(
+            circle_marker_150f2b4caa3e89b2457507fadbb68eec.bindTooltip(
                 `<div>
                      PyData SoCal
                  </div>`,
@@ -376,30 +379,30 @@
             );
         
     
-            var circle_marker_b9cec359c61c6c168518d9db932d7a1d = L.circleMarker(
+            var circle_marker_0357c3b6fc97429e8c1e7b536dbf16e2 = L.circleMarker(
                 [40.7607793, -111.8910474],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_e09a0b3dde11d856164a4afb18e8bc58 = L.popup({
+        var popup_aaae19725b80fd589cc3cce2d5c3db87 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_637dba356096a9bb6204063d006e0d91 = $(`<div id="html_637dba356096a9bb6204063d006e0d91" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-slc/' target='_blank'>Salt Lake City PyData Meetup</a></div>`)[0];
-                popup_e09a0b3dde11d856164a4afb18e8bc58.setContent(html_637dba356096a9bb6204063d006e0d91);
+                var html_b90bead494434a74a7df388376df2b52 = $(`<div id="html_b90bead494434a74a7df388376df2b52" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-slc/' target='_blank'>Salt Lake City PyData Meetup</a></div>`)[0];
+                popup_aaae19725b80fd589cc3cce2d5c3db87.setContent(html_b90bead494434a74a7df388376df2b52);
             
         
 
-        circle_marker_b9cec359c61c6c168518d9db932d7a1d.bindPopup(popup_e09a0b3dde11d856164a4afb18e8bc58)
+        circle_marker_0357c3b6fc97429e8c1e7b536dbf16e2.bindPopup(popup_aaae19725b80fd589cc3cce2d5c3db87)
         ;
 
         
     
     
-            circle_marker_b9cec359c61c6c168518d9db932d7a1d.bindTooltip(
+            circle_marker_0357c3b6fc97429e8c1e7b536dbf16e2.bindTooltip(
                 `<div>
                      Salt Lake City PyData Meetup
                  </div>`,
@@ -409,30 +412,30 @@
             );
         
     
-            var circle_marker_164cf6602872ff1bfb1452fc3888249d = L.circleMarker(
+            var circle_marker_e9a1ce6dbb645225dee44a6b87d4be70 = L.circleMarker(
                 [42.2813722, -83.7484616],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_cfaca0e1ca030b4513448b3f5fe55b56 = L.popup({
+        var popup_dc0809291952c675c392d3f4c2f170be = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_7a1798a26c6934f3548188b9b6191a77 = $(`<div id="html_7a1798a26c6934f3548188b9b6191a77" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-ann-arbor' target='_blank'>PyData Ann Arbor</a></div>`)[0];
-                popup_cfaca0e1ca030b4513448b3f5fe55b56.setContent(html_7a1798a26c6934f3548188b9b6191a77);
+                var html_f566a2cd32b730313fa7ced3ca94af6d = $(`<div id="html_f566a2cd32b730313fa7ced3ca94af6d" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-ann-arbor' target='_blank'>PyData Ann Arbor</a></div>`)[0];
+                popup_dc0809291952c675c392d3f4c2f170be.setContent(html_f566a2cd32b730313fa7ced3ca94af6d);
             
         
 
-        circle_marker_164cf6602872ff1bfb1452fc3888249d.bindPopup(popup_cfaca0e1ca030b4513448b3f5fe55b56)
+        circle_marker_e9a1ce6dbb645225dee44a6b87d4be70.bindPopup(popup_dc0809291952c675c392d3f4c2f170be)
         ;
 
         
     
     
-            circle_marker_164cf6602872ff1bfb1452fc3888249d.bindTooltip(
+            circle_marker_e9a1ce6dbb645225dee44a6b87d4be70.bindTooltip(
                 `<div>
                      PyData Ann Arbor
                  </div>`,
@@ -442,30 +445,30 @@
             );
         
     
-            var circle_marker_ad8cfeb1515f27d763f31c63dc89a6e2 = L.circleMarker(
+            var circle_marker_530be4802fec47a914b373fb09bdf459 = L.circleMarker(
                 [41.4996574, -81.6936772],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_6d3d209c60e888a335436ffc916268d6 = L.popup({
+        var popup_f773dbfbdf2b42e22f48e5c223bd75c6 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_2249b63036711a033b52793511c39bd7 = $(`<div id="html_2249b63036711a033b52793511c39bd7" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/neo-ai' target='_blank'>NEO AI - a PyData Group</a></div>`)[0];
-                popup_6d3d209c60e888a335436ffc916268d6.setContent(html_2249b63036711a033b52793511c39bd7);
+                var html_6b7d5fcbbff529e2abe17bb8e513e508 = $(`<div id="html_6b7d5fcbbff529e2abe17bb8e513e508" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/neo-ai' target='_blank'>NEO AI - a PyData Group</a></div>`)[0];
+                popup_f773dbfbdf2b42e22f48e5c223bd75c6.setContent(html_6b7d5fcbbff529e2abe17bb8e513e508);
             
         
 
-        circle_marker_ad8cfeb1515f27d763f31c63dc89a6e2.bindPopup(popup_6d3d209c60e888a335436ffc916268d6)
+        circle_marker_530be4802fec47a914b373fb09bdf459.bindPopup(popup_f773dbfbdf2b42e22f48e5c223bd75c6)
         ;
 
         
     
     
-            circle_marker_ad8cfeb1515f27d763f31c63dc89a6e2.bindTooltip(
+            circle_marker_530be4802fec47a914b373fb09bdf459.bindTooltip(
                 `<div>
                      NEO AI - a PyData Group
                  </div>`,
@@ -475,30 +478,30 @@
             );
         
     
-            var circle_marker_bb4844f6d590c15fb7fb0f1c91eca05b = L.circleMarker(
+            var circle_marker_4b2803f493e6c4ae06b0b1f1ff763693 = L.circleMarker(
                 [32.7762719, -96.7968559],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_1b3e8afba792eece330b5626f3560fe0 = L.popup({
+        var popup_2433231bfa7056a8a87f3f3d2215df7e = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_7b8e0f8cdc334448f3cdf7ed49085f26 = $(`<div id="html_7b8e0f8cdc334448f3cdf7ed49085f26" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/dallas-data-engineers' target='_blank'>Dallas Data Engineers - a PyData Group</a></div>`)[0];
-                popup_1b3e8afba792eece330b5626f3560fe0.setContent(html_7b8e0f8cdc334448f3cdf7ed49085f26);
+                var html_11d1ade659fd106cc46997f8a1505c0e = $(`<div id="html_11d1ade659fd106cc46997f8a1505c0e" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/dallas-data-engineers' target='_blank'>Dallas Data Engineers - a PyData Group</a></div>`)[0];
+                popup_2433231bfa7056a8a87f3f3d2215df7e.setContent(html_11d1ade659fd106cc46997f8a1505c0e);
             
         
 
-        circle_marker_bb4844f6d590c15fb7fb0f1c91eca05b.bindPopup(popup_1b3e8afba792eece330b5626f3560fe0)
+        circle_marker_4b2803f493e6c4ae06b0b1f1ff763693.bindPopup(popup_2433231bfa7056a8a87f3f3d2215df7e)
         ;
 
         
     
     
-            circle_marker_bb4844f6d590c15fb7fb0f1c91eca05b.bindTooltip(
+            circle_marker_4b2803f493e6c4ae06b0b1f1ff763693.bindTooltip(
                 `<div>
                      Dallas Data Engineers - a PyData Group
                  </div>`,
@@ -508,30 +511,30 @@
             );
         
     
-            var circle_marker_46494556daad0891be8bb63de19e95f5 = L.circleMarker(
+            var circle_marker_d2823d8b0907b6e676b7173744083738 = L.circleMarker(
                 [43.6534817, -79.3839347],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_b705e99e9ddff346512918084a15f651 = L.popup({
+        var popup_54d868549d8dd04b4db109005afecebe = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_c10249ccf594512ca94249427c83128a = $(`<div id="html_c10249ccf594512ca94249427c83128a" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydatato' target='_blank'>PyData Toronto</a></div>`)[0];
-                popup_b705e99e9ddff346512918084a15f651.setContent(html_c10249ccf594512ca94249427c83128a);
+                var html_8f3aa585bde1b4daada05fc93e93caa5 = $(`<div id="html_8f3aa585bde1b4daada05fc93e93caa5" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydatato' target='_blank'>PyData Toronto</a></div>`)[0];
+                popup_54d868549d8dd04b4db109005afecebe.setContent(html_8f3aa585bde1b4daada05fc93e93caa5);
             
         
 
-        circle_marker_46494556daad0891be8bb63de19e95f5.bindPopup(popup_b705e99e9ddff346512918084a15f651)
+        circle_marker_d2823d8b0907b6e676b7173744083738.bindPopup(popup_54d868549d8dd04b4db109005afecebe)
         ;
 
         
     
     
-            circle_marker_46494556daad0891be8bb63de19e95f5.bindTooltip(
+            circle_marker_d2823d8b0907b6e676b7173744083738.bindTooltip(
                 `<div>
                      PyData Toronto
                  </div>`,
@@ -541,30 +544,30 @@
             );
         
     
-            var circle_marker_62e5b2b5d97a8cb688a45e634c28393d = L.circleMarker(
+            var circle_marker_bf860c2e519e82fedd7c812446f76c55 = L.circleMarker(
                 [29.7589382, -95.3676974],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_3c15e1190c5f39a0c41e3aaa529a2b5e = L.popup({
+        var popup_228f2ccfa6ec11c3d3209a7cab34ed1f = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_06052aac453c97444b16fccfa98b74f3 = $(`<div id="html_06052aac453c97444b16fccfa98b74f3" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyData-Houston' target='_blank'>PyData Houston</a></div>`)[0];
-                popup_3c15e1190c5f39a0c41e3aaa529a2b5e.setContent(html_06052aac453c97444b16fccfa98b74f3);
+                var html_5b1dd1b492600699d7e02dabdc08d70c = $(`<div id="html_5b1dd1b492600699d7e02dabdc08d70c" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyData-Houston' target='_blank'>PyData Houston</a></div>`)[0];
+                popup_228f2ccfa6ec11c3d3209a7cab34ed1f.setContent(html_5b1dd1b492600699d7e02dabdc08d70c);
             
         
 
-        circle_marker_62e5b2b5d97a8cb688a45e634c28393d.bindPopup(popup_3c15e1190c5f39a0c41e3aaa529a2b5e)
+        circle_marker_bf860c2e519e82fedd7c812446f76c55.bindPopup(popup_228f2ccfa6ec11c3d3209a7cab34ed1f)
         ;
 
         
     
     
-            circle_marker_62e5b2b5d97a8cb688a45e634c28393d.bindTooltip(
+            circle_marker_bf860c2e519e82fedd7c812446f76c55.bindTooltip(
                 `<div>
                      PyData Houston
                  </div>`,
@@ -574,30 +577,30 @@
             );
         
     
-            var circle_marker_718f370d00bbafdaeb1a12e8c1a5881e = L.circleMarker(
+            var circle_marker_be726e3075d8315e1d5cddcb47a8a989 = L.circleMarker(
                 [35.3540209, -120.375716],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_035e99bfd756faa72cdf0e8a9387f42b = L.popup({
+        var popup_6eeeebea92729bf2c2a48e92e8662737 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_028e5dda37e877b21ecfa46c0bb2a241 = $(`<div id="html_028e5dda37e877b21ecfa46c0bb2a241" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PydataSLO' target='_blank'>PyData SLO</a></div>`)[0];
-                popup_035e99bfd756faa72cdf0e8a9387f42b.setContent(html_028e5dda37e877b21ecfa46c0bb2a241);
+                var html_9293797c9a0d8966c841f7189f3eef33 = $(`<div id="html_9293797c9a0d8966c841f7189f3eef33" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PydataSLO' target='_blank'>PyData SLO</a></div>`)[0];
+                popup_6eeeebea92729bf2c2a48e92e8662737.setContent(html_9293797c9a0d8966c841f7189f3eef33);
             
         
 
-        circle_marker_718f370d00bbafdaeb1a12e8c1a5881e.bindPopup(popup_035e99bfd756faa72cdf0e8a9387f42b)
+        circle_marker_be726e3075d8315e1d5cddcb47a8a989.bindPopup(popup_6eeeebea92729bf2c2a48e92e8662737)
         ;
 
         
     
     
-            circle_marker_718f370d00bbafdaeb1a12e8c1a5881e.bindTooltip(
+            circle_marker_be726e3075d8315e1d5cddcb47a8a989.bindTooltip(
                 `<div>
                      PyData SLO
                  </div>`,
@@ -607,30 +610,30 @@
             );
         
     
-            var circle_marker_af01f8e49e27677b66cc260ce44bdd14 = L.circleMarker(
+            var circle_marker_139861f5adafba62681e77bd1f708744 = L.circleMarker(
                 [37.7879363, -122.4075201],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_5ef01954a879994bcd790d5f71f10cd7 = L.popup({
+        var popup_528a98fe82b118d5b07e22ab567e77f0 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_cfe4eba9e5f0bc6b18df115d9f71c20f = $(`<div id="html_cfe4eba9e5f0bc6b18df115d9f71c20f" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyData-San-Francisco' target='_blank'>PyData San Francisco Bay Area</a></div>`)[0];
-                popup_5ef01954a879994bcd790d5f71f10cd7.setContent(html_cfe4eba9e5f0bc6b18df115d9f71c20f);
+                var html_ab64b2263ee2a162f5c772bf157d03d3 = $(`<div id="html_ab64b2263ee2a162f5c772bf157d03d3" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyData-San-Francisco' target='_blank'>PyData San Francisco Bay Area</a></div>`)[0];
+                popup_528a98fe82b118d5b07e22ab567e77f0.setContent(html_ab64b2263ee2a162f5c772bf157d03d3);
             
         
 
-        circle_marker_af01f8e49e27677b66cc260ce44bdd14.bindPopup(popup_5ef01954a879994bcd790d5f71f10cd7)
+        circle_marker_139861f5adafba62681e77bd1f708744.bindPopup(popup_528a98fe82b118d5b07e22ab567e77f0)
         ;
 
         
     
     
-            circle_marker_af01f8e49e27677b66cc260ce44bdd14.bindTooltip(
+            circle_marker_139861f5adafba62681e77bd1f708744.bindTooltip(
                 `<div>
                      PyData San Francisco Bay Area
                  </div>`,
@@ -640,30 +643,30 @@
             );
         
     
-            var circle_marker_046aeb55e9783ebc954896f4aaa70729 = L.circleMarker(
+            var circle_marker_adc03051d3391844ff2951ae101b3061 = L.circleMarker(
                 [55.9533456, -3.1883749],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_73e8a0f8c7aeeef64257980f87b6a2ec = L.popup({
+        var popup_26539d9de6dd52504a3eece59c55a4f8 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_847b5c19e8d57bc04af229235faa189f = $(`<div id="html_847b5c19e8d57bc04af229235faa189f" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-edinburgh' target='_blank'>PyData Edinburgh</a></div>`)[0];
-                popup_73e8a0f8c7aeeef64257980f87b6a2ec.setContent(html_847b5c19e8d57bc04af229235faa189f);
+                var html_5dee9a2fa917cdb3f7df3446896fa91d = $(`<div id="html_5dee9a2fa917cdb3f7df3446896fa91d" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-edinburgh' target='_blank'>PyData Edinburgh</a></div>`)[0];
+                popup_26539d9de6dd52504a3eece59c55a4f8.setContent(html_5dee9a2fa917cdb3f7df3446896fa91d);
             
         
 
-        circle_marker_046aeb55e9783ebc954896f4aaa70729.bindPopup(popup_73e8a0f8c7aeeef64257980f87b6a2ec)
+        circle_marker_adc03051d3391844ff2951ae101b3061.bindPopup(popup_26539d9de6dd52504a3eece59c55a4f8)
         ;
 
         
     
     
-            circle_marker_046aeb55e9783ebc954896f4aaa70729.bindTooltip(
+            circle_marker_adc03051d3391844ff2951ae101b3061.bindTooltip(
                 `<div>
                      PyData Edinburgh
                  </div>`,
@@ -673,30 +676,39 @@
             );
         
     
-            var circle_marker_ffd808b6d4aeaca8981781590d84bf2d = L.circleMarker(
-                [51.4538022, -2.5972985],
-                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            var marker_cluster_f8cd7297d9ccd015d2545a85df1c0966 = L.markerClusterGroup(
+                {
+  "spiderfyOnMaxZoom": true,
+  "disableClusteringAtZoom": 12,
+  "spiderfyDistanceMultiplier": 3,
+}
+            );
         
     
-        var popup_7468c67f9af5a14b9243fab98065d980 = L.popup({
+            var circle_marker_3ea2156b32796455709d869de0d83423 = L.circleMarker(
+                [51.4598022, -2.5972985],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(marker_cluster_f8cd7297d9ccd015d2545a85df1c0966);
+        
+    
+        var popup_fd8b9a8b1e2b4a6a8442130380044a6c = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_6a4dd9e2f779dd6c01541ae5834a7e01 = $(`<div id="html_6a4dd9e2f779dd6c01541ae5834a7e01" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyData-Bristol' target='_blank'>PyData Bristol</a></div>`)[0];
-                popup_7468c67f9af5a14b9243fab98065d980.setContent(html_6a4dd9e2f779dd6c01541ae5834a7e01);
+                var html_d2727c42c8aa1f874553945105f3e470 = $(`<div id="html_d2727c42c8aa1f874553945105f3e470" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyData-Bristol' target='_blank'>PyData Bristol</a></div>`)[0];
+                popup_fd8b9a8b1e2b4a6a8442130380044a6c.setContent(html_d2727c42c8aa1f874553945105f3e470);
             
         
 
-        circle_marker_ffd808b6d4aeaca8981781590d84bf2d.bindPopup(popup_7468c67f9af5a14b9243fab98065d980)
+        circle_marker_3ea2156b32796455709d869de0d83423.bindPopup(popup_fd8b9a8b1e2b4a6a8442130380044a6c)
         ;
 
         
     
     
-            circle_marker_ffd808b6d4aeaca8981781590d84bf2d.bindTooltip(
+            circle_marker_3ea2156b32796455709d869de0d83423.bindTooltip(
                 `<div>
                      PyData Bristol
                  </div>`,
@@ -706,30 +718,66 @@
             );
         
     
-            var circle_marker_f974550907ff63e5664c279768124314 = L.circleMarker(
-                [48.8534951, 2.3483915],
+            var circle_marker_120fc7daf2b298c6c7c21a3a7f61adcd = L.circleMarker(
+                [51.4478022, -2.5972985],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(marker_cluster_f8cd7297d9ccd015d2545a85df1c0966);
         
     
-        var popup_008ece4ec909984e9d0ea3e2a1947fd1 = L.popup({
+        var popup_3ceb6fdf739a4343f639154544b2eb92 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_c56e2c3db49f517f3e13fa4372856eda = $(`<div id="html_c56e2c3db49f517f3e13fa4372856eda" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-paris' target='_blank'>PyData Paris</a></div>`)[0];
-                popup_008ece4ec909984e9d0ea3e2a1947fd1.setContent(html_c56e2c3db49f517f3e13fa4372856eda);
+                var html_3b0de778178a1db618eaeea766258d83 = $(`<div id="html_3b0de778178a1db618eaeea766258d83" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/ai-professionals-bristol' target='_blank'>PyData Bristol</a></div>`)[0];
+                popup_3ceb6fdf739a4343f639154544b2eb92.setContent(html_3b0de778178a1db618eaeea766258d83);
             
         
 
-        circle_marker_f974550907ff63e5664c279768124314.bindPopup(popup_008ece4ec909984e9d0ea3e2a1947fd1)
+        circle_marker_120fc7daf2b298c6c7c21a3a7f61adcd.bindPopup(popup_3ceb6fdf739a4343f639154544b2eb92)
         ;
 
         
     
     
-            circle_marker_f974550907ff63e5664c279768124314.bindTooltip(
+            circle_marker_120fc7daf2b298c6c7c21a3a7f61adcd.bindTooltip(
+                `<div>
+                     PyData Bristol
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            marker_cluster_f8cd7297d9ccd015d2545a85df1c0966.addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
+        
+    
+            var circle_marker_85ab1a19e9cc31061c37a88d4a32b8c8 = L.circleMarker(
+                [48.8534951, 2.3483915],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
+        
+    
+        var popup_02cb8f045064dfdb88003c507e906291 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1bfb5147e5b439a143afc55fb5e05487 = $(`<div id="html_1bfb5147e5b439a143afc55fb5e05487" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-paris' target='_blank'>PyData Paris</a></div>`)[0];
+                popup_02cb8f045064dfdb88003c507e906291.setContent(html_1bfb5147e5b439a143afc55fb5e05487);
+            
+        
+
+        circle_marker_85ab1a19e9cc31061c37a88d4a32b8c8.bindPopup(popup_02cb8f045064dfdb88003c507e906291)
+        ;
+
+        
+    
+    
+            circle_marker_85ab1a19e9cc31061c37a88d4a32b8c8.bindTooltip(
                 `<div>
                      PyData Paris
                  </div>`,
@@ -739,30 +787,30 @@
             );
         
     
-            var circle_marker_e27165321d5ec94da2f50a563ade182e = L.circleMarker(
+            var circle_marker_97597868020330eeed954ae1ead1fb47 = L.circleMarker(
                 [55.6867243, 12.5700724],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_56c6bf6ef5a801a9623496815bc16da9 = L.popup({
+        var popup_51d9092f2204fc89f66a4e15f11faa2c = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_f4344309394a27ce30bcd331f9415b5a = $(`<div id="html_f4344309394a27ce30bcd331f9415b5a" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyData-Copenhagen' target='_blank'>PyData Copenhagen</a></div>`)[0];
-                popup_56c6bf6ef5a801a9623496815bc16da9.setContent(html_f4344309394a27ce30bcd331f9415b5a);
+                var html_ae1d588c4cbdbb6695bf75c151a32c36 = $(`<div id="html_ae1d588c4cbdbb6695bf75c151a32c36" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyData-Copenhagen' target='_blank'>PyData Copenhagen</a></div>`)[0];
+                popup_51d9092f2204fc89f66a4e15f11faa2c.setContent(html_ae1d588c4cbdbb6695bf75c151a32c36);
             
         
 
-        circle_marker_e27165321d5ec94da2f50a563ade182e.bindPopup(popup_56c6bf6ef5a801a9623496815bc16da9)
+        circle_marker_97597868020330eeed954ae1ead1fb47.bindPopup(popup_51d9092f2204fc89f66a4e15f11faa2c)
         ;
 
         
     
     
-            circle_marker_e27165321d5ec94da2f50a563ade182e.bindTooltip(
+            circle_marker_97597868020330eeed954ae1ead1fb47.bindTooltip(
                 `<div>
                      PyData Copenhagen
                  </div>`,
@@ -772,30 +820,30 @@
             );
         
     
-            var circle_marker_0a5e703ee5f4a09d0a8044d6a561b367 = L.circleMarker(
+            var circle_marker_24006e108be61bb6f2ff8725024f38c0 = L.circleMarker(
                 [59.3251172, 18.0710935],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_f3e8cbe10549aa169b54d9851baa0171 = L.popup({
+        var popup_3a0fa66dd1e5dda01363918505eac023 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_dc00aa48ca75755bb5134a01bdca0a1b = $(`<div id="html_dc00aa48ca75755bb5134a01bdca0a1b" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydatastockholm' target='_blank'>PyData Stockholm</a></div>`)[0];
-                popup_f3e8cbe10549aa169b54d9851baa0171.setContent(html_dc00aa48ca75755bb5134a01bdca0a1b);
+                var html_a9d7af43cb3d078d5d5142b335550f7a = $(`<div id="html_a9d7af43cb3d078d5d5142b335550f7a" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydatastockholm' target='_blank'>PyData Stockholm</a></div>`)[0];
+                popup_3a0fa66dd1e5dda01363918505eac023.setContent(html_a9d7af43cb3d078d5d5142b335550f7a);
             
         
 
-        circle_marker_0a5e703ee5f4a09d0a8044d6a561b367.bindPopup(popup_f3e8cbe10549aa169b54d9851baa0171)
+        circle_marker_24006e108be61bb6f2ff8725024f38c0.bindPopup(popup_3a0fa66dd1e5dda01363918505eac023)
         ;
 
         
     
     
-            circle_marker_0a5e703ee5f4a09d0a8044d6a561b367.bindTooltip(
+            circle_marker_24006e108be61bb6f2ff8725024f38c0.bindTooltip(
                 `<div>
                      PyData Stockholm
                  </div>`,
@@ -805,30 +853,30 @@
             );
         
     
-            var circle_marker_7b16891ca94a851b3c174d10ddf509aa = L.circleMarker(
+            var circle_marker_e5348ab39f581f381c3c9aff42f2c0ad = L.circleMarker(
                 [50.1106444, 8.6820917],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_b560ec6f3ae8df1d9893c504bc027937 = L.popup({
+        var popup_06a1f4113e0ade3eed149c766fa0007d = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_a8af6795a807a90ee21ac6bbd797a828 = $(`<div id="html_a8af6795a807a90ee21ac6bbd797a828" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-rhein-main' target='_blank'>PyData Rhein-Main - Artificial Intelligence in Python</a></div>`)[0];
-                popup_b560ec6f3ae8df1d9893c504bc027937.setContent(html_a8af6795a807a90ee21ac6bbd797a828);
+                var html_13596ba4aa0a5f9c6ceca34b8e078b72 = $(`<div id="html_13596ba4aa0a5f9c6ceca34b8e078b72" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-rhein-main' target='_blank'>PyData Rhein-Main - Artificial Intelligence in Python</a></div>`)[0];
+                popup_06a1f4113e0ade3eed149c766fa0007d.setContent(html_13596ba4aa0a5f9c6ceca34b8e078b72);
             
         
 
-        circle_marker_7b16891ca94a851b3c174d10ddf509aa.bindPopup(popup_b560ec6f3ae8df1d9893c504bc027937)
+        circle_marker_e5348ab39f581f381c3c9aff42f2c0ad.bindPopup(popup_06a1f4113e0ade3eed149c766fa0007d)
         ;
 
         
     
     
-            circle_marker_7b16891ca94a851b3c174d10ddf509aa.bindTooltip(
+            circle_marker_e5348ab39f581f381c3c9aff42f2c0ad.bindTooltip(
                 `<div>
                      PyData Rhein-Main - Artificial Intelligence in Python
                  </div>`,
@@ -838,30 +886,30 @@
             );
         
     
-            var circle_marker_d8192bde4dd0afab3a1c3e4be3c23a41 = L.circleMarker(
+            var circle_marker_aa824b357fbfafd17443566550f26583 = L.circleMarker(
                 [49.4093582, 8.694724],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_4241b7b9c89e3438351f693999f940db = L.popup({
+        var popup_6e4bb6db4986d2f295ed1e0e5aa47029 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_1d1ebc19ba2cf268383d1a676ee36939 = $(`<div id="html_1d1ebc19ba2cf268383d1a676ee36939" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-suedwest' target='_blank'>PyData Südwest - Artificial Intelligence in Python</a></div>`)[0];
-                popup_4241b7b9c89e3438351f693999f940db.setContent(html_1d1ebc19ba2cf268383d1a676ee36939);
+                var html_cf5612d2e1d6c0c5a76c3207d359dae4 = $(`<div id="html_cf5612d2e1d6c0c5a76c3207d359dae4" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-suedwest' target='_blank'>PyData Südwest - Artificial Intelligence in Python</a></div>`)[0];
+                popup_6e4bb6db4986d2f295ed1e0e5aa47029.setContent(html_cf5612d2e1d6c0c5a76c3207d359dae4);
             
         
 
-        circle_marker_d8192bde4dd0afab3a1c3e4be3c23a41.bindPopup(popup_4241b7b9c89e3438351f693999f940db)
+        circle_marker_aa824b357fbfafd17443566550f26583.bindPopup(popup_6e4bb6db4986d2f295ed1e0e5aa47029)
         ;
 
         
     
     
-            circle_marker_d8192bde4dd0afab3a1c3e4be3c23a41.bindTooltip(
+            circle_marker_aa824b357fbfafd17443566550f26583.bindTooltip(
                 `<div>
                      PyData Südwest - Artificial Intelligence in Python
                  </div>`,
@@ -871,30 +919,30 @@
             );
         
     
-            var circle_marker_0c06190229048896ca25de36c2797cfb = L.circleMarker(
+            var circle_marker_9e85b775dfb2e853f367a9459e5aa4cf = L.circleMarker(
                 [38.9743901, 1.4197463],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_ebc5b0295ac1679b6ae39985fd07c8c2 = L.popup({
+        var popup_1ae390283eb26416053e402055789d5e = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_583fd002871978578bf0d6805675359e = $(`<div id="html_583fd002871978578bf0d6805675359e" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-eivissa-ibiza' target='_blank'>PyData Eivissa/Ibiza</a></div>`)[0];
-                popup_ebc5b0295ac1679b6ae39985fd07c8c2.setContent(html_583fd002871978578bf0d6805675359e);
+                var html_6d17bf188fef5406e9bcb6f7b69fe63c = $(`<div id="html_6d17bf188fef5406e9bcb6f7b69fe63c" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-eivissa-ibiza' target='_blank'>PyData Eivissa/Ibiza</a></div>`)[0];
+                popup_1ae390283eb26416053e402055789d5e.setContent(html_6d17bf188fef5406e9bcb6f7b69fe63c);
             
         
 
-        circle_marker_0c06190229048896ca25de36c2797cfb.bindPopup(popup_ebc5b0295ac1679b6ae39985fd07c8c2)
+        circle_marker_9e85b775dfb2e853f367a9459e5aa4cf.bindPopup(popup_1ae390283eb26416053e402055789d5e)
         ;
 
         
     
     
-            circle_marker_0c06190229048896ca25de36c2797cfb.bindTooltip(
+            circle_marker_9e85b775dfb2e853f367a9459e5aa4cf.bindTooltip(
                 `<div>
                      PyData Eivissa/Ibiza
                  </div>`,
@@ -904,30 +952,30 @@
             );
         
     
-            var circle_marker_f7f28315d9d5bcfa88f5c420770da1c3 = L.circleMarker(
+            var circle_marker_80a8bdf6ae847391bf74954daa739fcc = L.circleMarker(
                 [48.1371079, 11.5753822],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_8a20daaa2f0049d7da73aa2b1eee0c5a = L.popup({
+        var popup_2476c43437dcc8d8240db889da208bb3 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_dda5aad359eaaffa5ed9817950f61413 = $(`<div id="html_dda5aad359eaaffa5ed9817950f61413" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyData-Munchen' target='_blank'>PyData Munich</a></div>`)[0];
-                popup_8a20daaa2f0049d7da73aa2b1eee0c5a.setContent(html_dda5aad359eaaffa5ed9817950f61413);
+                var html_c8c19a1efc9e78f4588c81705efb194c = $(`<div id="html_c8c19a1efc9e78f4588c81705efb194c" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyData-Munchen' target='_blank'>PyData Munich</a></div>`)[0];
+                popup_2476c43437dcc8d8240db889da208bb3.setContent(html_c8c19a1efc9e78f4588c81705efb194c);
             
         
 
-        circle_marker_f7f28315d9d5bcfa88f5c420770da1c3.bindPopup(popup_8a20daaa2f0049d7da73aa2b1eee0c5a)
+        circle_marker_80a8bdf6ae847391bf74954daa739fcc.bindPopup(popup_2476c43437dcc8d8240db889da208bb3)
         ;
 
         
     
     
-            circle_marker_f7f28315d9d5bcfa88f5c420770da1c3.bindTooltip(
+            circle_marker_80a8bdf6ae847391bf74954daa739fcc.bindTooltip(
                 `<div>
                      PyData Munich
                  </div>`,
@@ -937,30 +985,30 @@
             );
         
     
-            var circle_marker_cd0196e7a2d6344b2c81ec8053b1a945 = L.circleMarker(
+            var circle_marker_00fc1c9977cc960c28b8fa798790cf9d = L.circleMarker(
                 [46.0500268, 14.5069289],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_fff3267970f34d100be704487b4442e2 = L.popup({
+        var popup_9c27bf61dff5db63f10e30a9d1be0684 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_9af0d4141cec9833a0664f206bba70e7 = $(`<div id="html_9af0d4141cec9833a0664f206bba70e7" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyData-Slovenia-Meetup' target='_blank'>PyData Ljubljana Meetup</a></div>`)[0];
-                popup_fff3267970f34d100be704487b4442e2.setContent(html_9af0d4141cec9833a0664f206bba70e7);
+                var html_6c81d7f80c7f4d5d1eb6a7177a1dae27 = $(`<div id="html_6c81d7f80c7f4d5d1eb6a7177a1dae27" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyData-Slovenia-Meetup' target='_blank'>PyData Ljubljana Meetup</a></div>`)[0];
+                popup_9c27bf61dff5db63f10e30a9d1be0684.setContent(html_6c81d7f80c7f4d5d1eb6a7177a1dae27);
             
         
 
-        circle_marker_cd0196e7a2d6344b2c81ec8053b1a945.bindPopup(popup_fff3267970f34d100be704487b4442e2)
+        circle_marker_00fc1c9977cc960c28b8fa798790cf9d.bindPopup(popup_9c27bf61dff5db63f10e30a9d1be0684)
         ;
 
         
     
     
-            circle_marker_cd0196e7a2d6344b2c81ec8053b1a945.bindTooltip(
+            circle_marker_00fc1c9977cc960c28b8fa798790cf9d.bindTooltip(
                 `<div>
                      PyData Ljubljana Meetup
                  </div>`,
@@ -970,30 +1018,30 @@
             );
         
     
-            var circle_marker_9f3a9d2aa42e4ceed7e231e1b754b3fb = L.circleMarker(
+            var circle_marker_00447f2a5aef7474afdf4de6d37eee94 = L.circleMarker(
                 [41.8933203, 12.4829321],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_c034b6bdaaadb135980da29cb7e7719e = L.popup({
+        var popup_909b19dcae71730b6a0136ba1b6b003f = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_c1cf95d99cc85932bdc581621fd6c3a0 = $(`<div id="html_c1cf95d99cc85932bdc581621fd6c3a0" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-rome' target='_blank'>PyData Rome</a></div>`)[0];
-                popup_c034b6bdaaadb135980da29cb7e7719e.setContent(html_c1cf95d99cc85932bdc581621fd6c3a0);
+                var html_202b736e90825490143bc26bd8776fd6 = $(`<div id="html_202b736e90825490143bc26bd8776fd6" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-rome' target='_blank'>PyData Rome</a></div>`)[0];
+                popup_909b19dcae71730b6a0136ba1b6b003f.setContent(html_202b736e90825490143bc26bd8776fd6);
             
         
 
-        circle_marker_9f3a9d2aa42e4ceed7e231e1b754b3fb.bindPopup(popup_c034b6bdaaadb135980da29cb7e7719e)
+        circle_marker_00447f2a5aef7474afdf4de6d37eee94.bindPopup(popup_909b19dcae71730b6a0136ba1b6b003f)
         ;
 
         
     
     
-            circle_marker_9f3a9d2aa42e4ceed7e231e1b754b3fb.bindTooltip(
+            circle_marker_00447f2a5aef7474afdf4de6d37eee94.bindTooltip(
                 `<div>
                      PyData Rome
                  </div>`,
@@ -1003,30 +1051,30 @@
             );
         
     
-            var circle_marker_4fdaca864a00b801dca7e7a311460f3a = L.circleMarker(
+            var circle_marker_443aae767783df6782f68221b179b555 = L.circleMarker(
                 [44.8153318, 20.4456588],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_5ade5b02e95abc57b98dd121e65401cb = L.popup({
+        var popup_b6b61e9811e4ad4deb5d235f985b5e6d = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_00924ba28af6a971a09b4d312a73e346 = $(`<div id="html_00924ba28af6a971a09b4d312a73e346" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-beograd' target='_blank'>PyData Beograd</a></div>`)[0];
-                popup_5ade5b02e95abc57b98dd121e65401cb.setContent(html_00924ba28af6a971a09b4d312a73e346);
+                var html_62c11348aaac580725e7f902ae05cd50 = $(`<div id="html_62c11348aaac580725e7f902ae05cd50" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-beograd' target='_blank'>PyData Beograd</a></div>`)[0];
+                popup_b6b61e9811e4ad4deb5d235f985b5e6d.setContent(html_62c11348aaac580725e7f902ae05cd50);
             
         
 
-        circle_marker_4fdaca864a00b801dca7e7a311460f3a.bindPopup(popup_5ade5b02e95abc57b98dd121e65401cb)
+        circle_marker_443aae767783df6782f68221b179b555.bindPopup(popup_b6b61e9811e4ad4deb5d235f985b5e6d)
         ;
 
         
     
     
-            circle_marker_4fdaca864a00b801dca7e7a311460f3a.bindTooltip(
+            circle_marker_443aae767783df6782f68221b179b555.bindTooltip(
                 `<div>
                      PyData Beograd
                  </div>`,
@@ -1036,30 +1084,30 @@
             );
         
     
-            var circle_marker_923c78fda947d4f16b73872b70011b9e = L.circleMarker(
+            var circle_marker_c6180d074a11f79751614c377d515308 = L.circleMarker(
                 [9.5170602, -13.6998434],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_762647bb455558d0afd2f9750f1d6c4f = L.popup({
+        var popup_82b2c58361806161fd8fb8d29c8f875a = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_332f0b6c77cb512070911b37fd62af84 = $(`<div id="html_332f0b6c77cb512070911b37fd62af84" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-conakry' target='_blank'>PyData Conakry</a></div>`)[0];
-                popup_762647bb455558d0afd2f9750f1d6c4f.setContent(html_332f0b6c77cb512070911b37fd62af84);
+                var html_c9f0b6194f6482dc7bc63ab3d5132a76 = $(`<div id="html_c9f0b6194f6482dc7bc63ab3d5132a76" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-conakry' target='_blank'>PyData Conakry</a></div>`)[0];
+                popup_82b2c58361806161fd8fb8d29c8f875a.setContent(html_c9f0b6194f6482dc7bc63ab3d5132a76);
             
         
 
-        circle_marker_923c78fda947d4f16b73872b70011b9e.bindPopup(popup_762647bb455558d0afd2f9750f1d6c4f)
+        circle_marker_c6180d074a11f79751614c377d515308.bindPopup(popup_82b2c58361806161fd8fb8d29c8f875a)
         ;
 
         
     
     
-            circle_marker_923c78fda947d4f16b73872b70011b9e.bindTooltip(
+            circle_marker_c6180d074a11f79751614c377d515308.bindTooltip(
                 `<div>
                      PyData Conakry
                  </div>`,
@@ -1069,30 +1117,30 @@
             );
         
     
-            var circle_marker_c2a1137cf29f56cceec786f416d3cece = L.circleMarker(
+            var circle_marker_26fd2df6c3ff81d37e4c18e45ba1932e = L.circleMarker(
                 [-19.9227318, -43.9450948],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_c505b832642d504625e135960be63b76 = L.popup({
+        var popup_0589e992b469136be6a078e5b8b56d64 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_833d38149358dad6a5012a8338ac4712 = $(`<div id="html_833d38149358dad6a5012a8338ac4712" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyData-Belo-Horizonte' target='_blank'>PyData Belo Horizonte</a></div>`)[0];
-                popup_c505b832642d504625e135960be63b76.setContent(html_833d38149358dad6a5012a8338ac4712);
+                var html_b908f7a3574b0702dcf11537e218e72d = $(`<div id="html_b908f7a3574b0702dcf11537e218e72d" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyData-Belo-Horizonte' target='_blank'>PyData Belo Horizonte</a></div>`)[0];
+                popup_0589e992b469136be6a078e5b8b56d64.setContent(html_b908f7a3574b0702dcf11537e218e72d);
             
         
 
-        circle_marker_c2a1137cf29f56cceec786f416d3cece.bindPopup(popup_c505b832642d504625e135960be63b76)
+        circle_marker_26fd2df6c3ff81d37e4c18e45ba1932e.bindPopup(popup_0589e992b469136be6a078e5b8b56d64)
         ;
 
         
     
     
-            circle_marker_c2a1137cf29f56cceec786f416d3cece.bindTooltip(
+            circle_marker_26fd2df6c3ff81d37e4c18e45ba1932e.bindTooltip(
                 `<div>
                      PyData Belo Horizonte
                  </div>`,
@@ -1102,30 +1150,30 @@
             );
         
     
-            var circle_marker_f9342e5f7cc2baceb8c38bc979c2fe10 = L.circleMarker(
+            var circle_marker_46722eadde7fa5ed3a8810e5aceb6ed6 = L.circleMarker(
                 [-23.5506507, -46.6333824],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_e2040029fb24672404808b46c9065616 = L.popup({
+        var popup_f275e744cc4b3d0ac667ce9d742fb0b3 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_1515c1d2093ad4b91bded10102a16357 = $(`<div id="html_1515c1d2093ad4b91bded10102a16357" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyData-Sao-Paulo' target='_blank'>PyData São Paulo</a></div>`)[0];
-                popup_e2040029fb24672404808b46c9065616.setContent(html_1515c1d2093ad4b91bded10102a16357);
+                var html_3b1da871756e7f208faf84568d4d5cef = $(`<div id="html_3b1da871756e7f208faf84568d4d5cef" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyData-Sao-Paulo' target='_blank'>PyData São Paulo</a></div>`)[0];
+                popup_f275e744cc4b3d0ac667ce9d742fb0b3.setContent(html_3b1da871756e7f208faf84568d4d5cef);
             
         
 
-        circle_marker_f9342e5f7cc2baceb8c38bc979c2fe10.bindPopup(popup_e2040029fb24672404808b46c9065616)
+        circle_marker_46722eadde7fa5ed3a8810e5aceb6ed6.bindPopup(popup_f275e744cc4b3d0ac667ce9d742fb0b3)
         ;
 
         
     
     
-            circle_marker_f9342e5f7cc2baceb8c38bc979c2fe10.bindTooltip(
+            circle_marker_46722eadde7fa5ed3a8810e5aceb6ed6.bindTooltip(
                 `<div>
                      PyData São Paulo
                  </div>`,
@@ -1135,30 +1183,30 @@
             );
         
     
-            var circle_marker_edd6f41318da071c7f0074aa25a03bea = L.circleMarker(
+            var circle_marker_69b613447208dde58b2eed3204220c8d = L.circleMarker(
                 [37.9431594, 23.6470593],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_cc9373a0c74e5cefc69485fae8fbdd70 = L.popup({
+        var popup_7069d10265dfba8a0b5928a295a496e5 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_559ce71fba92e7c52e253e14741b82e5 = $(`<div id="html_559ce71fba92e7c52e253e14741b82e5" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyData-Piraeus' target='_blank'>PyData Piraeus</a></div>`)[0];
-                popup_cc9373a0c74e5cefc69485fae8fbdd70.setContent(html_559ce71fba92e7c52e253e14741b82e5);
+                var html_4fc52cd7ebb045b8a79e2210bd5f7e6f = $(`<div id="html_4fc52cd7ebb045b8a79e2210bd5f7e6f" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyData-Piraeus' target='_blank'>PyData Piraeus</a></div>`)[0];
+                popup_7069d10265dfba8a0b5928a295a496e5.setContent(html_4fc52cd7ebb045b8a79e2210bd5f7e6f);
             
         
 
-        circle_marker_edd6f41318da071c7f0074aa25a03bea.bindPopup(popup_cc9373a0c74e5cefc69485fae8fbdd70)
+        circle_marker_69b613447208dde58b2eed3204220c8d.bindPopup(popup_7069d10265dfba8a0b5928a295a496e5)
         ;
 
         
     
     
-            circle_marker_edd6f41318da071c7f0074aa25a03bea.bindTooltip(
+            circle_marker_69b613447208dde58b2eed3204220c8d.bindTooltip(
                 `<div>
                      PyData Piraeus
                  </div>`,
@@ -1168,30 +1216,30 @@
             );
         
     
-            var circle_marker_c233644ac09b22afec4e13f87c9f7866 = L.circleMarker(
+            var circle_marker_495f7404e5e3838e89b61f78e01b8628 = L.circleMarker(
                 [37.9755648, 23.7348324],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_c614633fd9981671393e05badcc1e336 = L.popup({
+        var popup_5966b69624b9eeda2e8999f21cf4bd97 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_4a55d0182b60f8b1f9f39816502f0e4a = $(`<div id="html_4a55d0182b60f8b1f9f39816502f0e4a" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyData-Athens' target='_blank'>PyData Athens</a></div>`)[0];
-                popup_c614633fd9981671393e05badcc1e336.setContent(html_4a55d0182b60f8b1f9f39816502f0e4a);
+                var html_0f47c8dc330a4f5463955f6afff214a0 = $(`<div id="html_0f47c8dc330a4f5463955f6afff214a0" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyData-Athens' target='_blank'>PyData Athens</a></div>`)[0];
+                popup_5966b69624b9eeda2e8999f21cf4bd97.setContent(html_0f47c8dc330a4f5463955f6afff214a0);
             
         
 
-        circle_marker_c233644ac09b22afec4e13f87c9f7866.bindPopup(popup_c614633fd9981671393e05badcc1e336)
+        circle_marker_495f7404e5e3838e89b61f78e01b8628.bindPopup(popup_5966b69624b9eeda2e8999f21cf4bd97)
         ;
 
         
     
     
-            circle_marker_c233644ac09b22afec4e13f87c9f7866.bindTooltip(
+            circle_marker_495f7404e5e3838e89b61f78e01b8628.bindTooltip(
                 `<div>
                      PyData Athens
                  </div>`,
@@ -1201,30 +1249,63 @@
             );
         
     
-            var circle_marker_52f7895db9e6cd4127d648289d35d96b = L.circleMarker(
-                [9.0643305, 7.4892974],
+            var circle_marker_5e8f546cb304e3da15c952ee8c884c7b = L.circleMarker(
+                [34.6852901, 33.0332657],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_2eb7a2ffc9b5daf0e60707b719b2f06f = L.popup({
+        var popup_d8ec5373003ad4573209734ec4efa0ef = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_19968341c9dc730da402b9e75f3d8de5 = $(`<div id="html_19968341c9dc730da402b9e75f3d8de5" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-abuja' target='_blank'>PyData Abuja</a></div>`)[0];
-                popup_2eb7a2ffc9b5daf0e60707b719b2f06f.setContent(html_19968341c9dc730da402b9e75f3d8de5);
+                var html_9ed3a7de24264bf2a502ef6f09d2bbe2 = $(`<div id="html_9ed3a7de24264bf2a502ef6f09d2bbe2" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyData-Cyprus' target='_blank'>PyData Cyprus</a><br>🔗 Also: <a href='https://www.linkedin.com/company/pydata-cyprus/' target='_blank'>LinkedIn</a></div>`)[0];
+                popup_d8ec5373003ad4573209734ec4efa0ef.setContent(html_9ed3a7de24264bf2a502ef6f09d2bbe2);
             
         
 
-        circle_marker_52f7895db9e6cd4127d648289d35d96b.bindPopup(popup_2eb7a2ffc9b5daf0e60707b719b2f06f)
+        circle_marker_5e8f546cb304e3da15c952ee8c884c7b.bindPopup(popup_d8ec5373003ad4573209734ec4efa0ef)
         ;
 
         
     
     
-            circle_marker_52f7895db9e6cd4127d648289d35d96b.bindTooltip(
+            circle_marker_5e8f546cb304e3da15c952ee8c884c7b.bindTooltip(
+                `<div>
+                     PyData Cyprus
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_99b14012f64ae83f78607686cf9c1a9d = L.circleMarker(
+                [9.0643305, 7.4892974],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
+        
+    
+        var popup_4c7d04151d287ceb4772d6277a8dbc8f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a649d79cd48f5969e4365aafeac7c379 = $(`<div id="html_a649d79cd48f5969e4365aafeac7c379" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-abuja' target='_blank'>PyData Abuja</a></div>`)[0];
+                popup_4c7d04151d287ceb4772d6277a8dbc8f.setContent(html_a649d79cd48f5969e4365aafeac7c379);
+            
+        
+
+        circle_marker_99b14012f64ae83f78607686cf9c1a9d.bindPopup(popup_4c7d04151d287ceb4772d6277a8dbc8f)
+        ;
+
+        
+    
+    
+            circle_marker_99b14012f64ae83f78607686cf9c1a9d.bindTooltip(
                 `<div>
                      PyData Abuja
                  </div>`,
@@ -1234,30 +1315,30 @@
             );
         
     
-            var circle_marker_cfe273a5dfaa9583f365f548efcbc3ad = L.circleMarker(
+            var circle_marker_87af391dd5002e7c447e0e827a81fa74 = L.circleMarker(
                 [10.3147618, 9.8454417],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_22c5fea8bcb25177aa6fed2a01ad03e7 = L.popup({
+        var popup_0b70df38cc49c950c6ed0b8e0f4035e7 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_0ee5287092f68590848778d2f232d13e = $(`<div id="html_0ee5287092f68590848778d2f232d13e" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-bauchi' target='_blank'>PyData Bauchi</a></div>`)[0];
-                popup_22c5fea8bcb25177aa6fed2a01ad03e7.setContent(html_0ee5287092f68590848778d2f232d13e);
+                var html_05634997355eb731b86fa06344771835 = $(`<div id="html_05634997355eb731b86fa06344771835" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-bauchi' target='_blank'>PyData Bauchi</a></div>`)[0];
+                popup_0b70df38cc49c950c6ed0b8e0f4035e7.setContent(html_05634997355eb731b86fa06344771835);
             
         
 
-        circle_marker_cfe273a5dfaa9583f365f548efcbc3ad.bindPopup(popup_22c5fea8bcb25177aa6fed2a01ad03e7)
+        circle_marker_87af391dd5002e7c447e0e827a81fa74.bindPopup(popup_0b70df38cc49c950c6ed0b8e0f4035e7)
         ;
 
         
     
     
-            circle_marker_cfe273a5dfaa9583f365f548efcbc3ad.bindTooltip(
+            circle_marker_87af391dd5002e7c447e0e827a81fa74.bindTooltip(
                 `<div>
                      PyData Bauchi
                  </div>`,
@@ -1267,30 +1348,30 @@
             );
         
     
-            var circle_marker_85002cb267fe296f4e5757bbabed9c7c = L.circleMarker(
+            var circle_marker_285787a9c9b2fdbbb716371afb0d9cd6 = L.circleMarker(
                 [5.5186186, 5.7480196],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_2b2f76c6fd108cffe85932c78a0abba6 = L.popup({
+        var popup_116e3469f1daa3ceebd9d028c43376ac = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_b4b75e3e683f485558d31aa41756fcfb = $(`<div id="html_b4b75e3e683f485558d31aa41756fcfb" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-warri' target='_blank'>PyData Warri</a></div>`)[0];
-                popup_2b2f76c6fd108cffe85932c78a0abba6.setContent(html_b4b75e3e683f485558d31aa41756fcfb);
+                var html_8750dfccfdb4be24580c3c7aea64ffce = $(`<div id="html_8750dfccfdb4be24580c3c7aea64ffce" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-warri' target='_blank'>PyData Warri</a></div>`)[0];
+                popup_116e3469f1daa3ceebd9d028c43376ac.setContent(html_8750dfccfdb4be24580c3c7aea64ffce);
             
         
 
-        circle_marker_85002cb267fe296f4e5757bbabed9c7c.bindPopup(popup_2b2f76c6fd108cffe85932c78a0abba6)
+        circle_marker_285787a9c9b2fdbbb716371afb0d9cd6.bindPopup(popup_116e3469f1daa3ceebd9d028c43376ac)
         ;
 
         
     
     
-            circle_marker_85002cb267fe296f4e5757bbabed9c7c.bindTooltip(
+            circle_marker_285787a9c9b2fdbbb716371afb0d9cd6.bindTooltip(
                 `<div>
                      PyData Warri
                  </div>`,
@@ -1300,30 +1381,30 @@
             );
         
     
-            var circle_marker_cfeb92673e59c4f27bd0dfbfac407c09 = L.circleMarker(
+            var circle_marker_dca039500c65d98796c80b28e5d80e30 = L.circleMarker(
                 [23.333333, 45.333333],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_9c83c28bf96f328d3481f62cb9bd984e = L.popup({
+        var popup_b65faa69f3fec4cad66186e0c8742232 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_ac11c7e9115df8874db39ff8f45a5265 = $(`<div id="html_ac11c7e9115df8874db39ff8f45a5265" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyDataRiyadh' target='_blank'>PyData Riyadh</a></div>`)[0];
-                popup_9c83c28bf96f328d3481f62cb9bd984e.setContent(html_ac11c7e9115df8874db39ff8f45a5265);
+                var html_5877ef4fbeccea5b68ee7176aff0d537 = $(`<div id="html_5877ef4fbeccea5b68ee7176aff0d537" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyDataRiyadh' target='_blank'>PyData Riyadh</a></div>`)[0];
+                popup_b65faa69f3fec4cad66186e0c8742232.setContent(html_5877ef4fbeccea5b68ee7176aff0d537);
             
         
 
-        circle_marker_cfeb92673e59c4f27bd0dfbfac407c09.bindPopup(popup_9c83c28bf96f328d3481f62cb9bd984e)
+        circle_marker_dca039500c65d98796c80b28e5d80e30.bindPopup(popup_b65faa69f3fec4cad66186e0c8742232)
         ;
 
         
     
     
-            circle_marker_cfeb92673e59c4f27bd0dfbfac407c09.bindTooltip(
+            circle_marker_dca039500c65d98796c80b28e5d80e30.bindTooltip(
                 `<div>
                      PyData Riyadh
                  </div>`,
@@ -1333,30 +1414,30 @@
             );
         
     
-            var circle_marker_0db0f1fb71c0ab3a55a448202a0961f1 = L.circleMarker(
+            var circle_marker_ff62533b9a3347006187543398cdfa32 = L.circleMarker(
                 [25.0742823, 55.1885387],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_9508aeea2650a85ef5e0313df5419646 = L.popup({
+        var popup_a37c9d28d065b5faf15fc4647dae0e27 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_e21fc5c076f0552e8e3fcb9ef5bd0d48 = $(`<div id="html_e21fc5c076f0552e8e3fcb9ef5bd0d48" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-dubai-meetup' target='_blank'>PyData Dubai meetup</a></div>`)[0];
-                popup_9508aeea2650a85ef5e0313df5419646.setContent(html_e21fc5c076f0552e8e3fcb9ef5bd0d48);
+                var html_59409e07b2d76df6b566d443cafc84b9 = $(`<div id="html_59409e07b2d76df6b566d443cafc84b9" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-dubai-meetup' target='_blank'>PyData Dubai meetup</a></div>`)[0];
+                popup_a37c9d28d065b5faf15fc4647dae0e27.setContent(html_59409e07b2d76df6b566d443cafc84b9);
             
         
 
-        circle_marker_0db0f1fb71c0ab3a55a448202a0961f1.bindPopup(popup_9508aeea2650a85ef5e0313df5419646)
+        circle_marker_ff62533b9a3347006187543398cdfa32.bindPopup(popup_a37c9d28d065b5faf15fc4647dae0e27)
         ;
 
         
     
     
-            circle_marker_0db0f1fb71c0ab3a55a448202a0961f1.bindTooltip(
+            circle_marker_ff62533b9a3347006187543398cdfa32.bindTooltip(
                 `<div>
                      PyData Dubai meetup
                  </div>`,
@@ -1366,30 +1447,30 @@
             );
         
     
-            var circle_marker_6f785f2f9fc0d39bcbc87964f9217e09 = L.circleMarker(
+            var circle_marker_298fde9c64800f4386fa48918da26332 = L.circleMarker(
                 [24.8546842, 67.0207055],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_061b7563cfd23588060926da5ac2d24e = L.popup({
+        var popup_5a8ef61b7c4f20900ef6499c74dd1734 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_5a9b9400e9b3cfbf24d95be4164371cd = $(`<div id="html_5a9b9400e9b3cfbf24d95be4164371cd" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-karachi' target='_blank'>PyData Karachi</a></div>`)[0];
-                popup_061b7563cfd23588060926da5ac2d24e.setContent(html_5a9b9400e9b3cfbf24d95be4164371cd);
+                var html_cf54f0258309893ca2a954ffb06bca7f = $(`<div id="html_cf54f0258309893ca2a954ffb06bca7f" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-karachi' target='_blank'>PyData Karachi</a></div>`)[0];
+                popup_5a8ef61b7c4f20900ef6499c74dd1734.setContent(html_cf54f0258309893ca2a954ffb06bca7f);
             
         
 
-        circle_marker_6f785f2f9fc0d39bcbc87964f9217e09.bindPopup(popup_061b7563cfd23588060926da5ac2d24e)
+        circle_marker_298fde9c64800f4386fa48918da26332.bindPopup(popup_5a8ef61b7c4f20900ef6499c74dd1734)
         ;
 
         
     
     
-            circle_marker_6f785f2f9fc0d39bcbc87964f9217e09.bindTooltip(
+            circle_marker_298fde9c64800f4386fa48918da26332.bindTooltip(
                 `<div>
                      PyData Karachi
                  </div>`,
@@ -1399,30 +1480,30 @@
             );
         
     
-            var circle_marker_21ee7f1cd548251547f2e5a0bd2cf600 = L.circleMarker(
+            var circle_marker_5672caa209a0045754758ff9babbf7e6 = L.circleMarker(
                 [19.054999, 72.8692035],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_ea278744de0b4314ef4ce769e14b4e88 = L.popup({
+        var popup_b12fd70540a5d970bbb89c82c75b9b8e = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_a0d1bc4f3215de8cd1fa938784847840 = $(`<div id="html_a0d1bc4f3215de8cd1fa938784847840" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyDataMumbai' target='_blank'>PyData Mumbai</a></div>`)[0];
-                popup_ea278744de0b4314ef4ce769e14b4e88.setContent(html_a0d1bc4f3215de8cd1fa938784847840);
+                var html_f0be9ef7ded87a50f1beb81438b160ed = $(`<div id="html_f0be9ef7ded87a50f1beb81438b160ed" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyDataMumbai' target='_blank'>PyData Mumbai</a></div>`)[0];
+                popup_b12fd70540a5d970bbb89c82c75b9b8e.setContent(html_f0be9ef7ded87a50f1beb81438b160ed);
             
         
 
-        circle_marker_21ee7f1cd548251547f2e5a0bd2cf600.bindPopup(popup_ea278744de0b4314ef4ce769e14b4e88)
+        circle_marker_5672caa209a0045754758ff9babbf7e6.bindPopup(popup_b12fd70540a5d970bbb89c82c75b9b8e)
         ;
 
         
     
     
-            circle_marker_21ee7f1cd548251547f2e5a0bd2cf600.bindTooltip(
+            circle_marker_5672caa209a0045754758ff9babbf7e6.bindTooltip(
                 `<div>
                      PyData Mumbai
                  </div>`,
@@ -1432,30 +1513,30 @@
             );
         
     
-            var circle_marker_70d2e0f7afab9a7e137938bdd92ce4e8 = L.circleMarker(
+            var circle_marker_3268e992e442f516c167cc29fe927ef8 = L.circleMarker(
                 [18.5213738, 73.8545071],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_25354d26d1cca783718aca3e80795049 = L.popup({
+        var popup_ac5526c38d8097f9fb6f0a703fb0d856 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_e4a0b60c84f41e238b5b204f4a4d550b = $(`<div id="html_e4a0b60c84f41e238b5b204f4a4d550b" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-pune' target='_blank'>PyData Pune</a></div>`)[0];
-                popup_25354d26d1cca783718aca3e80795049.setContent(html_e4a0b60c84f41e238b5b204f4a4d550b);
+                var html_273c383a4497999533087b66e7f17e95 = $(`<div id="html_273c383a4497999533087b66e7f17e95" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-pune' target='_blank'>PyData Pune</a></div>`)[0];
+                popup_ac5526c38d8097f9fb6f0a703fb0d856.setContent(html_273c383a4497999533087b66e7f17e95);
             
         
 
-        circle_marker_70d2e0f7afab9a7e137938bdd92ce4e8.bindPopup(popup_25354d26d1cca783718aca3e80795049)
+        circle_marker_3268e992e442f516c167cc29fe927ef8.bindPopup(popup_ac5526c38d8097f9fb6f0a703fb0d856)
         ;
 
         
     
     
-            circle_marker_70d2e0f7afab9a7e137938bdd92ce4e8.bindTooltip(
+            circle_marker_3268e992e442f516c167cc29fe927ef8.bindTooltip(
                 `<div>
                      PyData Pune
                  </div>`,
@@ -1465,30 +1546,30 @@
             );
         
     
-            var circle_marker_8d1a93d5d1c9e72dc6725bcdda166bba = L.circleMarker(
+            var circle_marker_71bea91e5a764e6606c639ab7ba6bbab = L.circleMarker(
                 [-1.3026148, 36.828842],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_3fc44e15d0b4ffd7b6d5aeefa42870a9 = L.popup({
+        var popup_58a7bc1a564b69037510c30765a0a4d3 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_7edd3b201474ba14ad7724180726d4ba = $(`<div id="html_7edd3b201474ba14ad7724180726d4ba" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyData-Nairobi' target='_blank'>PyData Nairobi</a></div>`)[0];
-                popup_3fc44e15d0b4ffd7b6d5aeefa42870a9.setContent(html_7edd3b201474ba14ad7724180726d4ba);
+                var html_ca4017e8012d7bfa41c1b94d6297b862 = $(`<div id="html_ca4017e8012d7bfa41c1b94d6297b862" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyData-Nairobi' target='_blank'>PyData Nairobi</a></div>`)[0];
+                popup_58a7bc1a564b69037510c30765a0a4d3.setContent(html_ca4017e8012d7bfa41c1b94d6297b862);
             
         
 
-        circle_marker_8d1a93d5d1c9e72dc6725bcdda166bba.bindPopup(popup_3fc44e15d0b4ffd7b6d5aeefa42870a9)
+        circle_marker_71bea91e5a764e6606c639ab7ba6bbab.bindPopup(popup_58a7bc1a564b69037510c30765a0a4d3)
         ;
 
         
     
     
-            circle_marker_8d1a93d5d1c9e72dc6725bcdda166bba.bindTooltip(
+            circle_marker_71bea91e5a764e6606c639ab7ba6bbab.bindTooltip(
                 `<div>
                      PyData Nairobi
                  </div>`,
@@ -1498,30 +1579,30 @@
             );
         
     
-            var circle_marker_101ac542df2ff74d302081ac65235b3f = L.circleMarker(
+            var circle_marker_12c1a7097a1014b06b68bc902ad4a7f7 = L.circleMarker(
                 [-27.365991, 152.948963],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_ea6c75f6a3d08b5b9c1f593bd7d31023 = L.popup({
+        var popup_f34f63ee42ad86b0b1b75dbbac4f47e1 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_6d5a14dd9f6324f8975b80a73b0fb820 = $(`<div id="html_6d5a14dd9f6324f8975b80a73b0fb820" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyData-Brisbane' target='_blank'>PyData Brisbane</a></div>`)[0];
-                popup_ea6c75f6a3d08b5b9c1f593bd7d31023.setContent(html_6d5a14dd9f6324f8975b80a73b0fb820);
+                var html_4523eb47fbf08fa92ac5fabcae7a19df = $(`<div id="html_4523eb47fbf08fa92ac5fabcae7a19df" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyData-Brisbane' target='_blank'>PyData Brisbane</a></div>`)[0];
+                popup_f34f63ee42ad86b0b1b75dbbac4f47e1.setContent(html_4523eb47fbf08fa92ac5fabcae7a19df);
             
         
 
-        circle_marker_101ac542df2ff74d302081ac65235b3f.bindPopup(popup_ea6c75f6a3d08b5b9c1f593bd7d31023)
+        circle_marker_12c1a7097a1014b06b68bc902ad4a7f7.bindPopup(popup_f34f63ee42ad86b0b1b75dbbac4f47e1)
         ;
 
         
     
     
-            circle_marker_101ac542df2ff74d302081ac65235b3f.bindTooltip(
+            circle_marker_12c1a7097a1014b06b68bc902ad4a7f7.bindTooltip(
                 `<div>
                      PyData Brisbane
                  </div>`,
@@ -1531,30 +1612,30 @@
             );
         
     
-            var circle_marker_a89a75f2db2923d9a23eb4e9f04d70c9 = L.circleMarker(
+            var circle_marker_92b2cac2d56a23da2bf5016d7df4664d = L.circleMarker(
                 [13.0836939, 80.270186],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_07d567b91f153912c4a0e1265f1022db = L.popup({
+        var popup_915753dbf40bd94a61dd463dede8d298 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_b05a37014e43d61436313c3ac0da415c = $(`<div id="html_b05a37014e43d61436313c3ac0da415c" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyData-Chennai' target='_blank'>PyData Chennai</a></div>`)[0];
-                popup_07d567b91f153912c4a0e1265f1022db.setContent(html_b05a37014e43d61436313c3ac0da415c);
+                var html_13c70800e6f8f95a0720da20a4afc229 = $(`<div id="html_13c70800e6f8f95a0720da20a4afc229" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyData-Chennai' target='_blank'>PyData Chennai</a></div>`)[0];
+                popup_915753dbf40bd94a61dd463dede8d298.setContent(html_13c70800e6f8f95a0720da20a4afc229);
             
         
 
-        circle_marker_a89a75f2db2923d9a23eb4e9f04d70c9.bindPopup(popup_07d567b91f153912c4a0e1265f1022db)
+        circle_marker_92b2cac2d56a23da2bf5016d7df4664d.bindPopup(popup_915753dbf40bd94a61dd463dede8d298)
         ;
 
         
     
     
-            circle_marker_a89a75f2db2923d9a23eb4e9f04d70c9.bindTooltip(
+            circle_marker_92b2cac2d56a23da2bf5016d7df4664d.bindTooltip(
                 `<div>
                      PyData Chennai
                  </div>`,
@@ -1564,30 +1645,30 @@
             );
         
     
-            var circle_marker_bb88ec52334dc5ccd51b76f6798ba3cb = L.circleMarker(
+            var circle_marker_e46a4248dc7dd6656b08ac7a7dfda35b = L.circleMarker(
                 [-6.8160837, 39.2803583],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_71794a2aa30b0ecd799e49a52fa194f4 = L.popup({
+        var popup_1ab5128a2c2f41718f17b5d057591d21 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_70b6347cf3ab230d34d3fa20878fa605 = $(`<div id="html_70b6347cf3ab230d34d3fa20878fa605" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-tanzania' target='_blank'>PyData Tanzania</a></div>`)[0];
-                popup_71794a2aa30b0ecd799e49a52fa194f4.setContent(html_70b6347cf3ab230d34d3fa20878fa605);
+                var html_459ff18306fc004073dc1d0862979567 = $(`<div id="html_459ff18306fc004073dc1d0862979567" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-tanzania' target='_blank'>PyData Tanzania</a></div>`)[0];
+                popup_1ab5128a2c2f41718f17b5d057591d21.setContent(html_459ff18306fc004073dc1d0862979567);
             
         
 
-        circle_marker_bb88ec52334dc5ccd51b76f6798ba3cb.bindPopup(popup_71794a2aa30b0ecd799e49a52fa194f4)
+        circle_marker_e46a4248dc7dd6656b08ac7a7dfda35b.bindPopup(popup_1ab5128a2c2f41718f17b5d057591d21)
         ;
 
         
     
     
-            circle_marker_bb88ec52334dc5ccd51b76f6798ba3cb.bindTooltip(
+            circle_marker_e46a4248dc7dd6656b08ac7a7dfda35b.bindTooltip(
                 `<div>
                      PyData Tanzania
                  </div>`,
@@ -1597,30 +1678,30 @@
             );
         
     
-            var circle_marker_6e80480f818ebc5f7f62b50eb66ea855 = L.circleMarker(
+            var circle_marker_b750dbd7690d3a9d07cf97cc8ff7ed89 = L.circleMarker(
                 [-33.9288301, 18.4172197],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_cf47e7daaf588ccf8f2b467ba97c7838 = L.popup({
+        var popup_3080ced6bb6ecd5a9d47a5753477d5bf = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_557f3feaf9e15756585d04268ecdd9ce = $(`<div id="html_557f3feaf9e15756585d04268ecdd9ce" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyData-Cape-Town' target='_blank'>PyData Cape Town</a></div>`)[0];
-                popup_cf47e7daaf588ccf8f2b467ba97c7838.setContent(html_557f3feaf9e15756585d04268ecdd9ce);
+                var html_2e78c5222799bf5d781860c1cef8ba2e = $(`<div id="html_2e78c5222799bf5d781860c1cef8ba2e" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyData-Cape-Town' target='_blank'>PyData Cape Town</a></div>`)[0];
+                popup_3080ced6bb6ecd5a9d47a5753477d5bf.setContent(html_2e78c5222799bf5d781860c1cef8ba2e);
             
         
 
-        circle_marker_6e80480f818ebc5f7f62b50eb66ea855.bindPopup(popup_cf47e7daaf588ccf8f2b467ba97c7838)
+        circle_marker_b750dbd7690d3a9d07cf97cc8ff7ed89.bindPopup(popup_3080ced6bb6ecd5a9d47a5753477d5bf)
         ;
 
         
     
     
-            circle_marker_6e80480f818ebc5f7f62b50eb66ea855.bindTooltip(
+            circle_marker_b750dbd7690d3a9d07cf97cc8ff7ed89.bindTooltip(
                 `<div>
                      PyData Cape Town
                  </div>`,
@@ -1630,30 +1711,30 @@
             );
         
     
-            var circle_marker_61255d9337f10135eb3724f9638d8b62 = L.circleMarker(
+            var circle_marker_e448930dbf9f67cd1933ccd68fd1592b = L.circleMarker(
                 [-33.8698439, 151.2082848],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_85aaef7cf2fe0d18406c6817280bdfa8 = L.popup({
+        var popup_922dc8a80b6d916ee261dc45741fba28 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_addf1e695f9e82e97507329a3b2f6d94 = $(`<div id="html_addf1e695f9e82e97507329a3b2f6d94" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyData-Sydney' target='_blank'>PyData Sydney</a></div>`)[0];
-                popup_85aaef7cf2fe0d18406c6817280bdfa8.setContent(html_addf1e695f9e82e97507329a3b2f6d94);
+                var html_61d72a763c9536677c1d005f400bd7cc = $(`<div id="html_61d72a763c9536677c1d005f400bd7cc" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyData-Sydney' target='_blank'>PyData Sydney</a></div>`)[0];
+                popup_922dc8a80b6d916ee261dc45741fba28.setContent(html_61d72a763c9536677c1d005f400bd7cc);
             
         
 
-        circle_marker_61255d9337f10135eb3724f9638d8b62.bindPopup(popup_85aaef7cf2fe0d18406c6817280bdfa8)
+        circle_marker_e448930dbf9f67cd1933ccd68fd1592b.bindPopup(popup_922dc8a80b6d916ee261dc45741fba28)
         ;
 
         
     
     
-            circle_marker_61255d9337f10135eb3724f9638d8b62.bindTooltip(
+            circle_marker_e448930dbf9f67cd1933ccd68fd1592b.bindTooltip(
                 `<div>
                      PyData Sydney
                  </div>`,
@@ -1663,30 +1744,30 @@
             );
         
     
-            var circle_marker_886165233df290731f975e2bf646d2e1 = L.circleMarker(
+            var circle_marker_9d7e04931db8dddd5c113e6755562fd3 = L.circleMarker(
                 [3.1516964, 101.6942371],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_64b0e7b799893036a33041f88a3668df = L.popup({
+        var popup_4d8ccf4580c8101deb7a0cd43696194b = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_082756f76bfde5ccc5efc4040fad66e1 = $(`<div id="html_082756f76bfde5ccc5efc4040fad66e1" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyDataKL' target='_blank'>PyData Kuala Lumpur</a></div>`)[0];
-                popup_64b0e7b799893036a33041f88a3668df.setContent(html_082756f76bfde5ccc5efc4040fad66e1);
+                var html_c2afbb8a193d0002bed5d0bdf2fdc6ae = $(`<div id="html_c2afbb8a193d0002bed5d0bdf2fdc6ae" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyDataKL' target='_blank'>PyData Kuala Lumpur</a></div>`)[0];
+                popup_4d8ccf4580c8101deb7a0cd43696194b.setContent(html_c2afbb8a193d0002bed5d0bdf2fdc6ae);
             
         
 
-        circle_marker_886165233df290731f975e2bf646d2e1.bindPopup(popup_64b0e7b799893036a33041f88a3668df)
+        circle_marker_9d7e04931db8dddd5c113e6755562fd3.bindPopup(popup_4d8ccf4580c8101deb7a0cd43696194b)
         ;
 
         
     
     
-            circle_marker_886165233df290731f975e2bf646d2e1.bindTooltip(
+            circle_marker_9d7e04931db8dddd5c113e6755562fd3.bindTooltip(
                 `<div>
                      PyData Kuala Lumpur
                  </div>`,
@@ -1696,30 +1777,63 @@
             );
         
     
-            var circle_marker_9736ed7c1e6d6d14893e8051318db673 = L.circleMarker(
-                [35.6768601, 139.7638947],
+            var circle_marker_14ee02b167c090d354ccb00468c62bd3 = L.circleMarker(
+                [1.357107, 103.8194992],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_cc9230095991422f530e00aa01e48b54 = L.popup({
+        var popup_00ceb9629d213952eaadb3af161c0bca = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_dfa5cf758cb122f4d3014adcf515170f = $(`<div id="html_dfa5cf758cb122f4d3014adcf515170f" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-tokyo' target='_blank'>PyData Tokyo</a></div>`)[0];
-                popup_cc9230095991422f530e00aa01e48b54.setContent(html_dfa5cf758cb122f4d3014adcf515170f);
+                var html_1c95c6275c6d14b24b5fd9f0b38392a2 = $(`<div id="html_1c95c6275c6d14b24b5fd9f0b38392a2" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/PyData-SG' target='_blank'>PyData Singapore</a></div>`)[0];
+                popup_00ceb9629d213952eaadb3af161c0bca.setContent(html_1c95c6275c6d14b24b5fd9f0b38392a2);
             
         
 
-        circle_marker_9736ed7c1e6d6d14893e8051318db673.bindPopup(popup_cc9230095991422f530e00aa01e48b54)
+        circle_marker_14ee02b167c090d354ccb00468c62bd3.bindPopup(popup_00ceb9629d213952eaadb3af161c0bca)
         ;
 
         
     
     
-            circle_marker_9736ed7c1e6d6d14893e8051318db673.bindTooltip(
+            circle_marker_14ee02b167c090d354ccb00468c62bd3.bindTooltip(
+                `<div>
+                     PyData Singapore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e62203e72323ebc6f48dcd540cbe149e = L.circleMarker(
+                [35.6768601, 139.7638947],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
+        
+    
+        var popup_e340006d00717f0e08ee78282537893f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_00240e38b04da21586c6dfb792b5a604 = $(`<div id="html_00240e38b04da21586c6dfb792b5a604" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-tokyo' target='_blank'>PyData Tokyo</a></div>`)[0];
+                popup_e340006d00717f0e08ee78282537893f.setContent(html_00240e38b04da21586c6dfb792b5a604);
+            
+        
+
+        circle_marker_e62203e72323ebc6f48dcd540cbe149e.bindPopup(popup_e340006d00717f0e08ee78282537893f)
+        ;
+
+        
+    
+    
+            circle_marker_e62203e72323ebc6f48dcd540cbe149e.bindTooltip(
                 `<div>
                      PyData Tokyo
                  </div>`,
@@ -1729,30 +1843,30 @@
             );
         
     
-            var circle_marker_32618c9e6d2642fe7e421ec9a9f3a46c = L.circleMarker(
+            var circle_marker_c925bf68e4e56720cd157aa3e182cdec = L.circleMarker(
                 [24.4538352, 54.3774014],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_1a755ea6192e640f961f7cdaad381799 = L.popup({
+        var popup_2eb3b75da8c1a1888473e924bcbb89ad = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_7cf4f2e28c682aec5489d97c7ac29c13 = $(`<div id="html_7cf4f2e28c682aec5489d97c7ac29c13" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-abu-dhabi' target='_blank'>PyData Abu Dhabi</a></div>`)[0];
-                popup_1a755ea6192e640f961f7cdaad381799.setContent(html_7cf4f2e28c682aec5489d97c7ac29c13);
+                var html_1b3f3f9be1aa7684736b6e3990fe2c63 = $(`<div id="html_1b3f3f9be1aa7684736b6e3990fe2c63" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-abu-dhabi' target='_blank'>PyData Abu Dhabi</a></div>`)[0];
+                popup_2eb3b75da8c1a1888473e924bcbb89ad.setContent(html_1b3f3f9be1aa7684736b6e3990fe2c63);
             
         
 
-        circle_marker_32618c9e6d2642fe7e421ec9a9f3a46c.bindPopup(popup_1a755ea6192e640f961f7cdaad381799)
+        circle_marker_c925bf68e4e56720cd157aa3e182cdec.bindPopup(popup_2eb3b75da8c1a1888473e924bcbb89ad)
         ;
 
         
     
     
-            circle_marker_32618c9e6d2642fe7e421ec9a9f3a46c.bindTooltip(
+            circle_marker_c925bf68e4e56720cd157aa3e182cdec.bindTooltip(
                 `<div>
                      PyData Abu Dhabi
                  </div>`,
@@ -1762,30 +1876,30 @@
             );
         
     
-            var circle_marker_f9d5976f44226e44494f968e46f8e753 = L.circleMarker(
+            var circle_marker_a21ecb16592e31ccc9ffef7e6cf879cd = L.circleMarker(
                 [50.0469432, 19.9971534],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_5af1718d5bb3a51b8f00dd0bf56c9ae2 = L.popup({
+        var popup_30150e7717fd7623058dfab6da1f8fe6 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_896ad785f780779127f7178ef9771d0a = $(`<div id="html_896ad785f780779127f7178ef9771d0a" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-krakow' target='_blank'>PyData Krakow</a></div>`)[0];
-                popup_5af1718d5bb3a51b8f00dd0bf56c9ae2.setContent(html_896ad785f780779127f7178ef9771d0a);
+                var html_a5d6cbee8c9d306abf9d495c89882004 = $(`<div id="html_a5d6cbee8c9d306abf9d495c89882004" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-krakow' target='_blank'>PyData Krakow</a></div>`)[0];
+                popup_30150e7717fd7623058dfab6da1f8fe6.setContent(html_a5d6cbee8c9d306abf9d495c89882004);
             
         
 
-        circle_marker_f9d5976f44226e44494f968e46f8e753.bindPopup(popup_5af1718d5bb3a51b8f00dd0bf56c9ae2)
+        circle_marker_a21ecb16592e31ccc9ffef7e6cf879cd.bindPopup(popup_30150e7717fd7623058dfab6da1f8fe6)
         ;
 
         
     
     
-            circle_marker_f9d5976f44226e44494f968e46f8e753.bindTooltip(
+            circle_marker_a21ecb16592e31ccc9ffef7e6cf879cd.bindTooltip(
                 `<div>
                      PyData Krakow
                  </div>`,
@@ -1795,30 +1909,30 @@
             );
         
     
-            var circle_marker_d93200ba728262b6b83c601bde8c5342 = L.circleMarker(
+            var circle_marker_f56607f982d7c6c61436e304e0be6db0 = L.circleMarker(
                 [54.6870458, 25.2829111],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_68d6ade52ebfdfb09f578892680a88bd = L.popup({
+        var popup_cb1b1b13857cdbd9ea5eeb805ec3efd2 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_057b2565157c958a2855c01095ec22f0 = $(`<div id="html_057b2565157c958a2855c01095ec22f0" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-vilnius' target='_blank'>PyData Vilnius</a></div>`)[0];
-                popup_68d6ade52ebfdfb09f578892680a88bd.setContent(html_057b2565157c958a2855c01095ec22f0);
+                var html_bd9bf5abf898a5d959116eaf17df5ea9 = $(`<div id="html_bd9bf5abf898a5d959116eaf17df5ea9" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-vilnius' target='_blank'>PyData Vilnius</a></div>`)[0];
+                popup_cb1b1b13857cdbd9ea5eeb805ec3efd2.setContent(html_bd9bf5abf898a5d959116eaf17df5ea9);
             
         
 
-        circle_marker_d93200ba728262b6b83c601bde8c5342.bindPopup(popup_68d6ade52ebfdfb09f578892680a88bd)
+        circle_marker_f56607f982d7c6c61436e304e0be6db0.bindPopup(popup_cb1b1b13857cdbd9ea5eeb805ec3efd2)
         ;
 
         
     
     
-            circle_marker_d93200ba728262b6b83c601bde8c5342.bindTooltip(
+            circle_marker_f56607f982d7c6c61436e304e0be6db0.bindTooltip(
                 `<div>
                      PyData Vilnius
                  </div>`,
@@ -1828,30 +1942,30 @@
             );
         
     
-            var circle_marker_c98b38bb90e3916189e8afb0ae5f0586 = L.circleMarker(
+            var circle_marker_b31b6ba4440754e519f71bf411eacbde = L.circleMarker(
                 [52.4006632, 16.9197326],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_de6cb6a4785e11d19f104f096b18556c = L.popup({
+        var popup_3282269d762127122324c0928c6a44a6 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_581f385b2ce7a3c0cae9d3b5acf8ab13 = $(`<div id="html_581f385b2ce7a3c0cae9d3b5acf8ab13" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-poznan' target='_blank'>PyData Poznan</a></div>`)[0];
-                popup_de6cb6a4785e11d19f104f096b18556c.setContent(html_581f385b2ce7a3c0cae9d3b5acf8ab13);
+                var html_45d6b39cce46f2056785b98f6f49b010 = $(`<div id="html_45d6b39cce46f2056785b98f6f49b010" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-poznan' target='_blank'>PyData Poznan</a></div>`)[0];
+                popup_3282269d762127122324c0928c6a44a6.setContent(html_45d6b39cce46f2056785b98f6f49b010);
             
         
 
-        circle_marker_c98b38bb90e3916189e8afb0ae5f0586.bindPopup(popup_de6cb6a4785e11d19f104f096b18556c)
+        circle_marker_b31b6ba4440754e519f71bf411eacbde.bindPopup(popup_3282269d762127122324c0928c6a44a6)
         ;
 
         
     
     
-            circle_marker_c98b38bb90e3916189e8afb0ae5f0586.bindTooltip(
+            circle_marker_b31b6ba4440754e519f71bf411eacbde.bindTooltip(
                 `<div>
                      PyData Poznan
                  </div>`,
@@ -1861,30 +1975,30 @@
             );
         
     
-            var circle_marker_b084ccdf55bbca273eb1ecaadf64b4f6 = L.circleMarker(
+            var circle_marker_38910560884cd24c2f5c9ad9fd04633e = L.circleMarker(
                 [47.5581077, 7.5878261],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_d861aabbac9f9e94c8806a017196fa86 = L.popup({
+        var popup_c87568ac80d2ba21ffb29525b787addf = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_0edc0c58d75ebd7edf66f284ec7b3def = $(`<div id="html_0edc0c58d75ebd7edf66f284ec7b3def" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-basel' target='_blank'>PyData Basel</a></div>`)[0];
-                popup_d861aabbac9f9e94c8806a017196fa86.setContent(html_0edc0c58d75ebd7edf66f284ec7b3def);
+                var html_ec61a6c7b8cd0100e2678497b3ed92eb = $(`<div id="html_ec61a6c7b8cd0100e2678497b3ed92eb" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-basel' target='_blank'>PyData Basel</a></div>`)[0];
+                popup_c87568ac80d2ba21ffb29525b787addf.setContent(html_ec61a6c7b8cd0100e2678497b3ed92eb);
             
         
 
-        circle_marker_b084ccdf55bbca273eb1ecaadf64b4f6.bindPopup(popup_d861aabbac9f9e94c8806a017196fa86)
+        circle_marker_38910560884cd24c2f5c9ad9fd04633e.bindPopup(popup_c87568ac80d2ba21ffb29525b787addf)
         ;
 
         
     
     
-            circle_marker_b084ccdf55bbca273eb1ecaadf64b4f6.bindTooltip(
+            circle_marker_38910560884cd24c2f5c9ad9fd04633e.bindTooltip(
                 `<div>
                      PyData Basel
                  </div>`,
@@ -1894,30 +2008,30 @@
             );
         
     
-            var circle_marker_927865cc5bf9d6f97ceff0b7583a2acc = L.circleMarker(
+            var circle_marker_3ac441bce6fcefc024ad0a4fd45c9dc4 = L.circleMarker(
                 [46.5218269, 6.6327025],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_6b5848b37c2aaede1408cbf411532d40 = L.popup({
+        var popup_b85d22d51913ddf3cecf20c67176398d = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_d49a5da6b3a1cfaaec4cca56b9fd889f = $(`<div id="html_d49a5da6b3a1cfaaec4cca56b9fd889f" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-lausanne/' target='_blank'>PyData Lausanne</a></div>`)[0];
-                popup_6b5848b37c2aaede1408cbf411532d40.setContent(html_d49a5da6b3a1cfaaec4cca56b9fd889f);
+                var html_972c0ed4febd00b0c7e14b4c07eac71f = $(`<div id="html_972c0ed4febd00b0c7e14b4c07eac71f" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-lausanne/' target='_blank'>PyData Lausanne</a></div>`)[0];
+                popup_b85d22d51913ddf3cecf20c67176398d.setContent(html_972c0ed4febd00b0c7e14b4c07eac71f);
             
         
 
-        circle_marker_927865cc5bf9d6f97ceff0b7583a2acc.bindPopup(popup_6b5848b37c2aaede1408cbf411532d40)
+        circle_marker_3ac441bce6fcefc024ad0a4fd45c9dc4.bindPopup(popup_b85d22d51913ddf3cecf20c67176398d)
         ;
 
         
     
     
-            circle_marker_927865cc5bf9d6f97ceff0b7583a2acc.bindTooltip(
+            circle_marker_3ac441bce6fcefc024ad0a4fd45c9dc4.bindTooltip(
                 `<div>
                      PyData Lausanne
                  </div>`,
@@ -1927,30 +2041,30 @@
             );
         
     
-            var circle_marker_5a6f858fca4fac674ff13da0785adb68 = L.circleMarker(
+            var circle_marker_d77d63981340aaa345f5fb0003a9b4fa = L.circleMarker(
                 [44.4759, -73.2121],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_3ef84473cf989b201859283da2a36636 = L.popup({
+        var popup_70ebea34c534779fbe967e55a5ce7ca5 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_68ee39361ad3dab7aa21cb5b8f512ade = $(`<div id="html_68ee39361ad3dab7aa21cb5b8f512ade" style="width: 100.0%; height: 100.0%;"><a href='https://pydata.org/vermont2025' target='_blank'>PyData Vermont</a></div>`)[0];
-                popup_3ef84473cf989b201859283da2a36636.setContent(html_68ee39361ad3dab7aa21cb5b8f512ade);
+                var html_0331263e8d5b4744369336f6d3c69060 = $(`<div id="html_0331263e8d5b4744369336f6d3c69060" style="width: 100.0%; height: 100.0%;"><a href='https://pydata.org/vermont2025' target='_blank'>PyData Vermont</a></div>`)[0];
+                popup_70ebea34c534779fbe967e55a5ce7ca5.setContent(html_0331263e8d5b4744369336f6d3c69060);
             
         
 
-        circle_marker_5a6f858fca4fac674ff13da0785adb68.bindPopup(popup_3ef84473cf989b201859283da2a36636)
+        circle_marker_d77d63981340aaa345f5fb0003a9b4fa.bindPopup(popup_70ebea34c534779fbe967e55a5ce7ca5)
         ;
 
         
     
     
-            circle_marker_5a6f858fca4fac674ff13da0785adb68.bindTooltip(
+            circle_marker_d77d63981340aaa345f5fb0003a9b4fa.bindTooltip(
                 `<div>
                      PyData Vermont
                  </div>`,
@@ -1960,30 +2074,30 @@
             );
         
     
-            var circle_marker_0e0514691af7a9a41d0ee0fa4ded6c69 = L.circleMarker(
+            var circle_marker_96d3224a8bb4051091040bc050687ee0 = L.circleMarker(
                 [34.6937, 135.5023],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_0d24a5a3ee15a0551476025b71857c0f = L.popup({
+        var popup_49c3d1b85cc4906002b79b28a9d390bd = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_ad79705f4ce4499917cfef120aa3ead9 = $(`<div id="html_ad79705f4ce4499917cfef120aa3ead9" style="width: 100.0%; height: 100.0%;"><a href='https://osaka.pydata.org/' target='_blank'>PyData Osaka</a><br>🔗 Also: <a href='https://pydata.org/osaka' target='_blank'>pydata.org</a></div>`)[0];
-                popup_0d24a5a3ee15a0551476025b71857c0f.setContent(html_ad79705f4ce4499917cfef120aa3ead9);
+                var html_0a85cec72a39220d18271f43404dec7a = $(`<div id="html_0a85cec72a39220d18271f43404dec7a" style="width: 100.0%; height: 100.0%;"><a href='https://osaka.pydata.org/' target='_blank'>PyData Osaka</a><br>🔗 Also: <a href='https://pydata.org/osaka' target='_blank'>pydata.org</a></div>`)[0];
+                popup_49c3d1b85cc4906002b79b28a9d390bd.setContent(html_0a85cec72a39220d18271f43404dec7a);
             
         
 
-        circle_marker_0e0514691af7a9a41d0ee0fa4ded6c69.bindPopup(popup_0d24a5a3ee15a0551476025b71857c0f)
+        circle_marker_96d3224a8bb4051091040bc050687ee0.bindPopup(popup_49c3d1b85cc4906002b79b28a9d390bd)
         ;
 
         
     
     
-            circle_marker_0e0514691af7a9a41d0ee0fa4ded6c69.bindTooltip(
+            circle_marker_96d3224a8bb4051091040bc050687ee0.bindTooltip(
                 `<div>
                      PyData Osaka
                  </div>`,
@@ -1993,30 +2107,30 @@
             );
         
     
-            var circle_marker_eae2a5982499e285ad43cfb87a3ea62b = L.circleMarker(
+            var circle_marker_4c8059ba9cdd8a9f8fbede28e25dda3d = L.circleMarker(
                 [-3.119, -60.0217],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_32832aff0f8de0a71b4ac533d6c155ae = L.popup({
+        var popup_94ccfc4dfa6b473a1909575cd7390ca6 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_6a4668fe5197160692b679521b5484cd = $(`<div id="html_6a4668fe5197160692b679521b5484cd" style="width: 100.0%; height: 100.0%;"><a href='https://github.com/pydatamanaus' target='_blank'>PyData Manaus</a></div>`)[0];
-                popup_32832aff0f8de0a71b4ac533d6c155ae.setContent(html_6a4668fe5197160692b679521b5484cd);
+                var html_6cae7225be0d13a2608c547cca365b6c = $(`<div id="html_6cae7225be0d13a2608c547cca365b6c" style="width: 100.0%; height: 100.0%;"><a href='https://github.com/pydatamanaus' target='_blank'>PyData Manaus</a></div>`)[0];
+                popup_94ccfc4dfa6b473a1909575cd7390ca6.setContent(html_6cae7225be0d13a2608c547cca365b6c);
             
         
 
-        circle_marker_eae2a5982499e285ad43cfb87a3ea62b.bindPopup(popup_32832aff0f8de0a71b4ac533d6c155ae)
+        circle_marker_4c8059ba9cdd8a9f8fbede28e25dda3d.bindPopup(popup_94ccfc4dfa6b473a1909575cd7390ca6)
         ;
 
         
     
     
-            circle_marker_eae2a5982499e285ad43cfb87a3ea62b.bindTooltip(
+            circle_marker_4c8059ba9cdd8a9f8fbede28e25dda3d.bindTooltip(
                 `<div>
                      PyData Manaus
                  </div>`,
@@ -2026,32 +2140,131 @@
             );
         
     
-            var circle_marker_4dba3e7368bc2b61d4db9d3aeedc13e1 = L.circleMarker(
-                [41.7369, -111.8338],
+            var circle_marker_1063f36d0edf4251981ddca66d2c7341 = L.circleMarker(
+                [31.1667049, 36.941628],
                 {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
-            ).addTo(map_73efb3b7319de9c183b36c83f90249df);
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
         
     
-        var popup_e4cf84d1faea8676040ad115bf4ed212 = L.popup({
+        var popup_3d234f3cb7f1fe227f7ecdee9da43c2b = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_27e879b82904458f04c71a87d868c572 = $(`<div id="html_27e879b82904458f04c71a87d868c572" style="width: 100.0%; height: 100.0%;"><a href='https://huntsman.usu.edu/clubs/pydata' target='_blank'>PyData Northen Utah</a></div>`)[0];
-                popup_e4cf84d1faea8676040ad115bf4ed212.setContent(html_27e879b82904458f04c71a87d868c572);
+                var html_a75c5234e66f3c5a8d6d8d868641d1aa = $(`<div id="html_a75c5234e66f3c5a8d6d8d868641d1aa" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/meetup-group-arbwxxjd' target='_blank'>PyData Jordan</a></div>`)[0];
+                popup_3d234f3cb7f1fe227f7ecdee9da43c2b.setContent(html_a75c5234e66f3c5a8d6d8d868641d1aa);
             
         
 
-        circle_marker_4dba3e7368bc2b61d4db9d3aeedc13e1.bindPopup(popup_e4cf84d1faea8676040ad115bf4ed212)
+        circle_marker_1063f36d0edf4251981ddca66d2c7341.bindPopup(popup_3d234f3cb7f1fe227f7ecdee9da43c2b)
         ;
 
         
     
     
-            circle_marker_4dba3e7368bc2b61d4db9d3aeedc13e1.bindTooltip(
+            circle_marker_1063f36d0edf4251981ddca66d2c7341.bindTooltip(
+                `<div>
+                     PyData Jordan
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bff2ff68262896cb653a5bdecfb688a9 = L.circleMarker(
+                [41.7369, -111.8338],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
+        
+    
+        var popup_c55a8b4b97012ed4fe24d670e6542dec = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4dfb9300baa24825d3c9d4685777833d = $(`<div id="html_4dfb9300baa24825d3c9d4685777833d" style="width: 100.0%; height: 100.0%;"><a href='https://huntsman.usu.edu/clubs/pydata' target='_blank'>PyData Northen Utah</a></div>`)[0];
+                popup_c55a8b4b97012ed4fe24d670e6542dec.setContent(html_4dfb9300baa24825d3c9d4685777833d);
+            
+        
+
+        circle_marker_bff2ff68262896cb653a5bdecfb688a9.bindPopup(popup_c55a8b4b97012ed4fe24d670e6542dec)
+        ;
+
+        
+    
+    
+            circle_marker_bff2ff68262896cb653a5bdecfb688a9.bindTooltip(
                 `<div>
                      PyData Northen Utah
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fde297455711bb586465b53150108a73 = L.circleMarker(
+                [36.7213028, -4.4216366],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
+        
+    
+        var popup_ebf0442eb417197ab854d7664f6b8274 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_60023d4b8f3a83a5ce5ffe756bec6f97 = $(`<div id="html_60023d4b8f3a83a5ce5ffe756bec6f97" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/ai-professionals-malaga' target='_blank'>AI Professionals Malaga</a></div>`)[0];
+                popup_ebf0442eb417197ab854d7664f6b8274.setContent(html_60023d4b8f3a83a5ce5ffe756bec6f97);
+            
+        
+
+        circle_marker_fde297455711bb586465b53150108a73.bindPopup(popup_ebf0442eb417197ab854d7664f6b8274)
+        ;
+
+        
+    
+    
+            circle_marker_fde297455711bb586465b53150108a73.bindTooltip(
+                `<div>
+                     AI Professionals Malaga
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_72b1bcb46cc0d7e8006488f668013880 = L.circleMarker(
+                [-34.9586779, -71.2238118],
+                {"bubblingMouseEvents": true, "color": "#ee9041", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ee9041", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0}
+            ).addTo(map_5ede6902ed882eb80b92ad6cc5aca9c4);
+        
+    
+        var popup_888679ee1bee9c0550c8fdd09151f67e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_635540ed4d9c9754e0fc5d0814819364 = $(`<div id="html_635540ed4d9c9754e0fc5d0814819364" style="width: 100.0%; height: 100.0%;"><a href='https://www.meetup.com/pydata-managua' target='_blank'>PyData Managua / AI & ML Meetup</a></div>`)[0];
+                popup_888679ee1bee9c0550c8fdd09151f67e.setContent(html_635540ed4d9c9754e0fc5d0814819364);
+            
+        
+
+        circle_marker_72b1bcb46cc0d7e8006488f668013880.bindPopup(popup_888679ee1bee9c0550c8fdd09151f67e)
+        ;
+
+        
+    
+    
+            circle_marker_72b1bcb46cc0d7e8006488f668013880.bindTooltip(
+                `<div>
+                     PyData Managua / AI & ML Meetup
                  </div>`,
                 {
   "sticky": true,
