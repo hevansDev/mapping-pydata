@@ -242,10 +242,14 @@ async def scrape_meetup_pro_network(pro_network_url, network_key):
         if api_nodes:
             by_key = {g['url'].rstrip('/').lower(): g for g in all_groups.values()}
             groups = []
+            seen = set()
             for n in api_nodes:
                 url = (n.get('link') or '').split('?')[0]
-                if not url:
+                # The page can issue the groups query more than once (PSF returned
+                # 256 = 2 x 128), so de-duplicate by URL.
+                if not url or url.rstrip('/').lower() in seen:
                     continue
+                seen.add(url.rstrip('/').lower())
                 rendered = by_key.get(url.rstrip('/').lower(), {})
                 groups.append({
                     'name': n.get('name') or rendered.get('name', ''),
